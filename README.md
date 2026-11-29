@@ -8,6 +8,12 @@ Python · pandas · openpyxl · GitHub Actions (free, scheduled) · Groq or Gemi
 
 ![The Brief sheet](docs/brief-preview.png)
 
+## ▶ Demo video (under 1 minute, captioned, no sound)
+[![sa-macro-brief demo video](docs/demo-poster.jpg)](docs/demo.mp4)
+
+Click the image to play it on GitHub, or [download it](https://github.com/sihlangu-mthembu/sa-macro-brief/raw/main/docs/demo.mp4). Everything shown comes from real runs.
+
+
 ---
 
 ## The problem
