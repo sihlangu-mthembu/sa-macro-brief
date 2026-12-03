@@ -1,33 +1,31 @@
 {
-  "run": "2026-12-03T13:18:27+02:00",
+  "run": "2026-12-03T13:19:50+02:00",
   "brief": {
-    "headline": "USD/ZAR at 17.3057 R/$, down 0.6% on the day indicating a stronger rand but up 4.2% month\u2010to\u2010month",
+    "headline": "Rand steadies as current\u2011account surplus widens and commodities show mixed moves",
     "what_moved": [
-      "USD/ZAR at 17.3057 R/$, down 0.6% on the day indicating a stronger rand but up 4.2% month\u2010to\u2010month",
-      "Copper at $5.66/lb, up 1.3% on the day and 6.1% week\u2010to\u2010week",
-      "JSE Top 40 at R102.99, up 0.4% on the day and 3.7% week\u2010to\u2010week",
-      "South Africa's current account moved to a surplus, trade surplus widened (Bloomberg)"
+      "USD/ZAR fell 0.6% on the day to 17.3078 R/$, indicating a stronger rand (Reuters reports current\u2010account balance).",
+      "JSE Top 40 rose 0.4% on the day to R102.99, reflecting modest equity gains.",
+      "Brent crude fell 4.3% on the day to $91.19/bbl but is up 49.9% YTD, showing strong longer\u2010term price support.",
+      "Copper rose 1.2% on the day to $5.66/lb, extending a weekly gain of 6.1%."
     ],
     "so_what": [
-      "Importers face slightly higher costs as the rand weakens versus the dollar over the month",
-      "Exporters, especially miners, benefit from a stronger dollar and copper price gains",
-      "Deal teams should note tighter financing conditions as SARB policy rate sits at 7.25%",
-      "Borrowers face higher prime rate of 10.75% affecting loan costs"
+      "Exporters, especially miners, face mixed signals: a stronger rand hurts dollar earnings while higher copper and gold prices support margins.",
+      "Deal teams should note stable financing costs as the SARB policy rate remains at 7.25%, keeping prime at 10.75%.",
+      "Equity investors see modest upside in the JSE Top 40, driven by miner exposure to commodity trends."
     ],
     "watch": [
-      "Further movements in USD/ZAR could impact import costs and export margins",
-      "Copper price trends may affect mining profitability and trade balance",
-      "Any policy shift by SARB on rates (currently 7.25%)"
+      "Potential shifts in the current\u2010account balance if oil prices reverse (see Bloomberg report).",
+      "Further movements in copper and Brent could sway miner profitability and trade\u2010balance dynamics."
     ],
     "headline_refs": [
       4,
       5,
-      0
+      6
     ],
     "fact_check": [
       {
-        "field": "headline",
-        "text": "Rand weaker as USD/ZAR rises, copper rallies and current\u2010account surplus widens",
+        "field": "so_what",
+        "text": "Importers benefit from a stronger rand, lowering foreign\u2010currency costs for fuel and inputs.",
         "reason": "says down for usdzar (1D) but the data moved the other way"
       }
     ],
@@ -172,16 +170,6 @@
     },
     {
       "index": 13,
-      "title": "IDC not seeking long-term control of ArcelorMittal South Africa, minister says",
-      "source": "CNBC Africa",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQko2WjNEbE9lQlUtT29HeEJQMjI3c093aHZwV20xeEFhUTlxaTRnVzdRdjIzTDZhVXpfRU95WThldHQtYUoyS1FrVEhIdHZyYkpfai1KdC0zR0ZyYjVDaERLM2t3aTNibGhfNlhvYXlodU5veEowLUZtcUdHdENXUXg4RUFPaTRhb1BUQUxEVC0zZk9xajRIbURUbTR2OUpqWlQ1eWxDMEhQUW9odmc?oc=5",
-      "published": "2026-12-02T19:00:00+02:00",
-      "tags": [
-        "Fiscal & policy"
-      ]
-    },
-    {
-      "index": 14,
       "title": "The electrical engineer who worked at Eskom and Transnet and now owns one of South Africa\u2019s busiest fish and chips chains",
       "source": "Daily Investor",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN0N4SDZ2WHJnWVc3Tm4tcm91X1R3cTd1blRETEZSNl9zZ1ZNakJjTlB5bHVqVkJCVThJUkFlVUVjUDFqT3BrU19DYkpodGtucld2bk5wdTNPZC1QWHlHTlg4Q0pIQlVaSzVSV2EtUmhLLVkxZjV0b2NsczNuWS0zYlB1Uy1RdXZTZ3VsU3h3aVg5OEZ0UlNKZ0lldVFCXzRvSThBb0pqU3pKRnU4YmY2Mm01Q3pFTlNwOHVXZGhxeEJkV29Na0xFUjM2UTBHSVlUT2ZYNXQxN09UR2lEbGdpYXFVZWhWNW5WTVdNZmJxNG1OQzV5WHc?oc=5",
@@ -191,7 +179,27 @@
       ]
     },
     {
+      "index": 14,
+      "title": "Dangote Refinery listing gives Nigeria two spots among Africa\u2019s 10 biggest firms",
+      "source": "Business News Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUU9MN19QS0tDWWduTjIxNlhuWG95dTlVMnA0bjkxQzlsQUpnNmNSRGF0bHZDcmJvZkpRYlRldVV4SGZyVE13cGhFWTI2TzVCc284bWU5TlVKZGRwel9JeWg4b2MxZm5LcmxmeXBwY1duanNfOTRQcDBGc3lvQ21wZHlRM0prNF9oejQtYnFwbU0zM1ZsQXpwN3RLcVZOd0VKLVBsSDdYQ25MLWpoaTN0TzRySGR4UzZrcmM0aVpaUQ?oc=5",
+      "published": "2026-12-02T16:36:51+02:00",
+      "tags": [
+        "Deals & companies"
+      ]
+    },
+    {
       "index": 15,
+      "title": "Nigeria 2026 results: every match and score | All Football",
+      "source": "\u61c2\u7403\u5e1d",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53Q1RsckowZHlfZ3pBUHpnaF9FRDlUZHFoNHFmYlhmMU1IWEk3RkZ2TTFnUUs0cjhVTTdEWHJEZldLRFJxb01BNFh1ZzNMQzhkbUdMcTREeDI?oc=5",
+      "published": "2026-12-02T15:16:38+02:00",
+      "tags": [
+        "Deals & companies"
+      ]
+    },
+    {
+      "index": 16,
       "title": "Toyota South Africa Motors leads South African market with 21.9% share in November",
       "source": "Novus Press Bulletin",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVW9laHJBM2x4YVZHOG5oMG1UTERFVjhsdTQ1WFRWWEJuZ0hOMngtNjMwQ2VGb25ZSm5uZXNfOWpTZjJFUEdzSFNQek5rb3lVWTktMTZEZmd5UVgzVDl3djBoTmVobkZqQWtMSXoyckpPWHBGVWdiLUVzbnBYQUVKVlhKdDl0eURERVhpSjhYYXh6Sjh0MkIwQ2NRVHYyUWZCcU1FMzJHelVFeTNwc1NsQ0ZkRVNSUW96WXRr?oc=5",
@@ -201,7 +209,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 17,
       "title": "Godongwana Says a More Stable Economy is Not Necessarily a",
       "source": "The Common Sense",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWGNkandHTi1SV3dKZXVJdGd5YWZORzU1UFdzRlRmX056dERSU0VQSkZQOGxQZGFSakRwSDB2enVYelFyY2dWcWIzUG1pS09raUQtNGZJeTFKcU92Y095cTVvN1VSQ3dyMUtPcE5XYjJxRWhCY3NhdWRLS2QtZzFzbVhJU1R4ZVgtRU5kVjBBQTRzclNGUWxNNXBwRmlkN25jb2pCUWtpQWp5ekZjRThYX0NvNA?oc=5",
@@ -211,7 +219,27 @@
       ]
     },
     {
-      "index": 17,
+      "index": 18,
+      "title": "South Africa in Australia Test Series 1931/32: Schedule, Results & Predictions",
+      "source": "AI11",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2dTbFctRm1oOTlzWVNhOHZIdW9KT2ptWUZqUXk2MDkyaXVxSXRDdGF6eHgtZk5ZWVdxaHhsb2toNjlMOEw4UzVnNXRILWg1a3kwbS1kYlZQUnB0U1JFQ3AtYXQ5VkhZajM1SmZsZGlMX0N0a3dhQkc4OXllUXNkbXhsajlTMjg?oc=5",
+      "published": "2026-12-02T11:20:54+02:00",
+      "tags": [
+        "Deals & companies"
+      ]
+    },
+    {
+      "index": 19,
+      "title": "Best Club: Full coverage, nominated teams and final results at CAF Awards 2026",
+      "source": "Foot-Africa.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcE1ueGFhelZrN1pMUVRGYlNYMW9BOXFDZnBaRkdZdzZJeHdCb2hhb281RkhkSWNvSWlTaGEtYjFwVVJtMmU3eGlzTlI5ZU5jS0lLTlNWVWtFUzB2dEFkOXItekZBazVDR2hYVTFjRzk2dDd1bVVMcnJGWHdWbzZLT2JmZDFncDFJdEhWMTZIc0laRy1JM0c1QUx2WFphUnFhckZuVGNKTi1DcUduRTJPbHVhRllEQnJM?oc=5",
+      "published": "2026-12-02T10:10:00+02:00",
+      "tags": [
+        "Deals & companies"
+      ]
+    },
+    {
+      "index": 20,
       "title": "South Africa\u2019s mining sector needs more than power",
       "source": "Mining Review Africa",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzd0MlpuZzU1elczbG5GN1JIOHd3U0FvUmJHc3cteEpqOU5aVkh3czBMd3FubV9HZHl4RkVLXzBWbDFUTU5DcmZxa1JqaWZJYTQ1X3hfOENRNUZLMmZpSEhZRXRsQW9pSmVBSFVDMmFGUmdwZjdYdHJ2b0tSeGFOaHM4MzdHenUwTE5HaNIBlAFBVV95cUxOWlQ5OGRHRXUtNm5ES05nQV9DdW9HNllGQVlZWERLZU05OXFmYVVQWlV6eENIRVlJeGdaTVQwU2NFWGgta3V0UkNWdG4tUUpxWlFvc1FwaXJnNEF2UTlPYU1ja2l2SkpPQjZLalk5UmVLV0dibGxBUGRUVU85X1pHaDg3MVFaMUVlUnZiR3lsM1pwU2tn?oc=5",
@@ -221,7 +249,7 @@
       ]
     },
     {
-      "index": 18,
+      "index": 21,
       "title": "One move the United States can make that can crush the South African rand",
       "source": "Daily Investor",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaldIV05NdGZUMFZSM2RDQ2gzZlpIYUlscTJOdmVndlJPdlpkNWxVYkJjT0trTkRmQjQ5LXRSdlhLMTlhSWZ0OGtPSElPZy1xbGdWUDZKeGdSZ1dQTnFoTWhxNDN6aGRYZmpROTJnM2VxalZqaDZGdG1rVGZXTnZkamRhT29GWHhrcW95QWNMVVVBNklieXpUMXNadHdrazhFTFJ1ZjlNZmtnNXpuTW91Y2haSTZfQQ?oc=5",
@@ -231,7 +259,7 @@
       ]
     },
     {
-      "index": 19,
+      "index": 22,
       "title": "Origin Enterprises plans JSE listing with acquisition pipeline in South Africa",
       "source": "Traders Union",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmF1aGZBTGlVeDdORkNCNkMyMnVUV2RVV0pHanBuYXdYdk5JV3Nka1dycUt3aXpWZG5nQ0NjZ0xhRkNkMWpEMHVOWU1zQklCU0p2RGFNX2JLVWQ4Rm9DdHRxZWhYTGdPNlFZM2d3UFhFY3lkekN2cE1JOGVqdDBMVUdUZUxtQjhCU1dMZGQ2Ujg0eDNENldRVG9uZlFQZw?oc=5",
@@ -242,7 +270,7 @@
       ]
     },
     {
-      "index": 20,
+      "index": 23,
       "title": "South Africa\u2019s current account deficit nearly disappears in third quarter",
       "source": "IOL",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR3BlMzZGUGlEQU1aQ25RR190bGVRZC0yUDhYVU53ZDBjN25IVlp2bU1GNTd1dWYyTGVRRHZHaWNGWXJTRnlHY3U4Zko1TDBzRzFzRDhXRWcweWJqci16WU5uWE44QjVOU3ZFVmtsa0ZsX09Nekc3SFlEdnNLSXBONTJaTHhiWkNYSExweVJVYV9UaVdxdVhDVU4yYlI0YUxib2ZxT3BYUmY1NVgzVnpMOVdrYm1PSjF4cWlFelZPUTQ4U1Jo?oc=5",
@@ -250,35 +278,11 @@
       "tags": []
     },
     {
-      "index": 21,
+      "index": 24,
       "title": "South Africa's water crisis threatens economic growth, World Bank warns",
       "source": "IOL",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaWo0TzR0czR1UTZoTDdGSHQ4eG44TmI3Z3ZDTGQ4djNNQjc1M3N5Nkh5d1dkZ1BVNjY5RTg3RkEyd1ZMbl9kMjFLcmZwYV9tWFF0WFB4UDI3bVNJN21wSTRTWE9yQlJQT2lQazFvcGk2NlA1dFYta1NlZGo4TllPMXU3Ul9sQUtxSjhGQXE2UjJKYzJMNndRclNGOGZhZWhGQlBBTG1nUHRzaTc1aVRwNl9zcl90ZVpjWFBMaDc4Q2Q?oc=5",
       "published": "2026-12-03T12:43:19+02:00",
-      "tags": []
-    },
-    {
-      "index": 22,
-      "title": "Singapore-based DayOne cuts ties with Megaspeed unit following US chip curbs",
-      "source": "Moneyweb",
-      "link": "https://www.moneyweb.co.za/news/international/singapore-based-dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs/",
-      "published": "2026-12-03T12:00:21+02:00",
-      "tags": []
-    },
-    {
-      "index": 23,
-      "title": "South Africa\u2019s quantified energy subsidies reached a record R220.3bn in 2026",
-      "source": "Engineering News",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2E5UGttOHpvUWplNzNjWXlhY2tXYktFcS1XUDV2eTFSeUVLLU12YUVYYXh0eE5DMnVhdGdiMDlsdFpQUWMyYzdmWUNWTm5oZnVDQlB6dkhtQkpRQ3lCMDgyYTg0elA4MDNyRFFRem9GVDJUZ2JsemF1eVc0THkxZmo4UURhczFkRWt6Qy1MM3NlNjBCTEprelBDS3ZhcVRTRF81WXpWd1pCQW1xejlRcTVWdzhCUXpZQ3BTTXhfUFdfb1V3WEE?oc=5",
-      "published": "2026-12-03T11:37:00+02:00",
-      "tags": []
-    },
-    {
-      "index": 24,
-      "title": "AI writes almost half of LinkedIn posts despite slop crackdown",
-      "source": "Moneyweb",
-      "link": "https://www.moneyweb.co.za/news-fast-news/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown/",
-      "published": "2026-12-03T11:30:02+02:00",
       "tags": []
     }
   ],
@@ -291,13 +295,13 @@
       "kind": "price",
       "group": "Rand",
       "date": "2026-12-03T00:00:00",
-      "value": 17.305700302124023,
+      "value": 17.30780029296875,
       "chg": {
-        "1D": -0.006150621042833149,
-        "1W": -0.013633624577529924,
-        "1M": 0.04246305260243188,
-        "YTD": 0.04342536532712149,
-        "1Y": 0.012424139360853514
+        "1D": -0.006030020630228616,
+        "1W": -0.01351393220323871,
+        "1M": 0.0425895521273405,
+        "YTD": 0.04355198162557161,
+        "1Y": 0.01254699376064794
       }
     },
     {
@@ -308,13 +312,13 @@
       "kind": "price",
       "group": "Rand",
       "date": "2026-12-03T00:00:00",
-      "value": 18.74864959716797,
+      "value": 18.74959945678711,
       "chg": {
-        "1D": -0.008811368271390507,
-        "1W": -0.02493999919651746,
-        "1M": 0.009097043376209868,
-        "YTD": -0.037890394566367114,
-        "1Y": -0.05727886478624833
+        "1D": -0.008761151851730431,
+        "1W": -0.02489059989891995,
+        "1M": 0.009148167086657777,
+        "YTD": -0.03784165137242923,
+        "1Y": -0.05723110386705199
       }
     },
     {
@@ -325,13 +329,13 @@
       "kind": "price",
       "group": "Rand",
       "date": "2026-12-03T00:00:00",
-      "value": 22.472129821777344,
+      "value": 22.47562026977539,
       "chg": {
-        "1D": -0.008829274776601337,
-        "1W": -0.02298271907237548,
-        "1M": 0.009527382173287746,
-        "YTD": 0.0063649753048320434,
-        "1Y": -0.006091574561935542
+        "1D": -0.008675322752426662,
+        "1W": -0.022830965409535442,
+        "1M": 0.009684185416150237,
+        "YTD": 0.006521287351852756,
+        "1Y": -0.00593719730880804
       }
     },
     {
@@ -393,13 +397,13 @@
       "kind": "price",
       "group": "Commodities",
       "date": "2026-12-03T00:00:00",
-      "value": 3759.199951171875,
+      "value": 3760.0,
       "chg": {
-        "1D": 0.021660538435079424,
-        "1W": 0.06318227819975042,
-        "1M": -0.04598516791762619,
-        "YTD": -0.1340443973633646,
-        "1Y": -0.11182517397002367
+        "1D": 0.021877972550618185,
+        "1W": 0.06340854914750671,
+        "1M": -0.04578213044733048,
+        "YTD": -0.13386010103060852,
+        "1Y": -0.1116361488481985
       }
     },
     {
@@ -427,13 +431,13 @@
       "kind": "price",
       "group": "Commodities",
       "date": "2026-12-03T00:00:00",
-      "value": 91.12999725341797,
+      "value": 91.19000244140625,
       "chg": {
-        "1D": -0.044057531700041674,
-        "1W": -0.03678261636701474,
-        "1M": -0.12036680892247398,
-        "YTD": 0.4976170836253129,
-        "1Y": 0.45412477925642203
+        "1D": -0.0434280846546653,
+        "1W": -0.03614837910244262,
+        "1M": -0.11978760825768564,
+        "YTD": 0.4986032001330034,
+        "1Y": 0.45508225795023827
       }
     },
     {
@@ -444,13 +448,13 @@
       "kind": "price",
       "group": "Commodities",
       "date": "2026-12-03T00:00:00",
-      "value": 5.659999847412109,
+      "value": 5.6579999923706055,
       "chg": {
-        "1D": 0.012703456698128557,
-        "1W": 0.06141582140778423,
-        "1M": -0.1126440603665303,
-        "YTD": 0.005328549264900007,
-        "1Y": 0.06631494985978303
+        "1D": 0.012345636880456201,
+        "1W": 0.06104078998750162,
+        "1M": -0.11295759098443237,
+        "YTD": 0.0049733352327769875,
+        "1Y": 0.06593818742412982
       }
     },
     {

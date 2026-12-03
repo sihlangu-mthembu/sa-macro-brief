@@ -1,37 +1,35 @@
 # SA Macro & Markets Brief: Thursday 03 December 2026
 
-**USD/ZAR at 17.3057 R/$, down 0.6% on the day indicating a stronger rand but up 4.2% month‐to‐month**
+**Rand steadies as current‑account surplus widens and commodities show mixed moves**
 
 ### What moved
-- USD/ZAR at 17.3057 R/$, down 0.6% on the day indicating a stronger rand but up 4.2% month‐to‐month
-- Copper at $5.66/lb, up 1.3% on the day and 6.1% week‐to‐week
-- JSE Top 40 at R102.99, up 0.4% on the day and 3.7% week‐to‐week
-- South Africa's current account moved to a surplus, trade surplus widened (Bloomberg)
+- USD/ZAR fell 0.6% on the day to 17.3078 R/$, indicating a stronger rand (Reuters reports current‐account balance).
+- JSE Top 40 rose 0.4% on the day to R102.99, reflecting modest equity gains.
+- Brent crude fell 4.3% on the day to $91.19/bbl but is up 49.9% YTD, showing strong longer‐term price support.
+- Copper rose 1.2% on the day to $5.66/lb, extending a weekly gain of 6.1%.
 
 ### So what for business
-- Importers face slightly higher costs as the rand weakens versus the dollar over the month
-- Exporters, especially miners, benefit from a stronger dollar and copper price gains
-- Deal teams should note tighter financing conditions as SARB policy rate sits at 7.25%
-- Borrowers face higher prime rate of 10.75% affecting loan costs
+- Exporters, especially miners, face mixed signals: a stronger rand hurts dollar earnings while higher copper and gold prices support margins.
+- Deal teams should note stable financing costs as the SARB policy rate remains at 7.25%, keeping prime at 10.75%.
+- Equity investors see modest upside in the JSE Top 40, driven by miner exposure to commodity trends.
 
 ### Watch
-- Further movements in USD/ZAR could impact import costs and export margins
-- Copper price trends may affect mining profitability and trade balance
-- Any policy shift by SARB on rates (currently 7.25%)
+- Potential shifts in the current‐account balance if oil prices reverse (see Bloomberg report).
+- Further movements in copper and Brent could sway miner profitability and trade‐balance dynamics.
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.3057 R per $ | 03 Dec | -0.6% | -1.4% | +4.2% | +4.3% | +1.2% |
-| EUR/ZAR | 18.7486 R per € | 03 Dec | -0.9% | -2.5% | +0.9% | -3.8% | -5.7% |
-| GBP/ZAR | 22.4721 R per £ | 03 Dec | -0.9% | -2.3% | +1.0% | +0.6% | -0.6% |
+| USD/ZAR (up = weaker rand) | 17.3078 R per $ | 03 Dec | -0.6% | -1.4% | +4.3% | +4.4% | +1.3% |
+| EUR/ZAR | 18.7496 R per € | 03 Dec | -0.9% | -2.5% | +0.9% | -3.8% | -5.7% |
+| GBP/ZAR | 22.4756 R per £ | 03 Dec | -0.9% | -2.3% | +1.0% | +0.7% | -0.6% |
 | JSE Top 40 (Satrix 40 ETF) | R102.99 (10,299c) | 03 Dec | +0.4% | +3.7% | +1.7% | -5.1% | -1.3% |
 | S&P 500 | 7,401 points | 02 Dec | -0.0% | +3.0% | -1.9% | +8.1% | +8.4% |
 | Emerging markets (MSCI EM ETF) | 59.96 $ | 02 Dec | -0.8% | +6.3% | -1.9% | +9.6% | +10.4% |
-| Gold | 3,759 $/oz | 03 Dec | +2.2% | +6.3% | -4.6% | -13.4% | -11.2% |
+| Gold | 3,760 $/oz | 03 Dec | +2.2% | +6.3% | -4.6% | -13.4% | -11.2% |
 | Platinum | 1,348 $/oz | 03 Dec | +1.9% | +8.5% | -5.9% | -33.8% | -18.7% |
-| Brent crude | 91.13 $/bbl | 03 Dec | -4.4% | -3.7% | -12.0% | +49.8% | +45.4% |
-| Copper | 5.66 $/lb | 03 Dec | +1.3% | +6.1% | -11.3% | +0.5% | +6.6% |
+| Brent crude | 91.19 $/bbl | 03 Dec | -4.3% | -3.6% | -12.0% | +49.9% | +45.5% |
+| Copper | 5.66 $/lb | 03 Dec | +1.2% | +6.1% | -11.3% | +0.5% | +6.6% |
 | US 10-year Treasury yield | 5.08 % | 02 Dec | +0.02 pp | +0.23 pp | +0.18 pp | +0.91 pp | +0.99 pp |
 
 ### SARB indicators
@@ -67,6 +65,6 @@ _AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 line(s) remo
 
 <details><summary>Lines removed by the fact-check</summary>
 
-- ~~Rand weaker as USD/ZAR rises, copper rallies and current‐account surplus widens~~ (says down for usdzar (1D) but the data moved the other way)
+- ~~Importers benefit from a stronger rand, lowering foreign‐currency costs for fuel and inputs.~~ (says down for usdzar (1D) but the data moved the other way)
 
 </details>
