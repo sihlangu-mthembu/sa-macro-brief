@@ -192,13 +192,13 @@ run_date,series,value
 2026-12-02,US 10-year Treasury yield,5.054
 2026-12-02,USD/ZAR (up = weaker rand),17.421
 2026-12-03,Brent crude,91.190002
-2026-12-03,Copper,5.658
-2026-12-03,EUR/ZAR,18.749599
+2026-12-03,Copper,5.6535
+2026-12-03,EUR/ZAR,18.75491
 2026-12-03,Emerging markets (MSCI EM ETF),59.959999
-2026-12-03,GBP/ZAR,22.47562
-2026-12-03,Gold,3760.0
+2026-12-03,GBP/ZAR,22.47868
+2026-12-03,Gold,3766.5
 2026-12-03,JSE Top 40 (Satrix 40 ETF),10299.0
-2026-12-03,Platinum,1347.5
+2026-12-03,Platinum,1348.0
 2026-12-03,S&P 500,7401.259766
 2026-12-03,SARB: 6.25% 2036 (R209) (closing yields),8.75
 2026-12-03,SARB: 8.00% 2030 (R2030) (closing yields),8.02
@@ -214,4 +214,4 @@ run_date,series,value
 2026-12-03,SARB: Sabor,7.25
 2026-12-03,SARB: Zaronia,7.104
 2026-12-03,US 10-year Treasury yield,5.076
-2026-12-03,USD/ZAR (up = weaker rand),17.3078
+2026-12-03,USD/ZAR (up = weaker rand),17.30825
