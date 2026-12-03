@@ -33,6 +33,16 @@ def test_numbers_tied_to_their_indicator():
     assert ok("South African mining giant ups bid to R486 billion")            # figure from a headline
 
 
+def test_period_and_subject_from_live_run():
+    # 3 Dec 13:18 run: USD/ZAR -0.6% on the day, +4.2% on the month
+    c = Checker([{**m, "value": 17.3057, "chg": {**m["chg"], "1D": -0.0062, "1M": 0.042}} if m["key"] == "usdzar" else m for m in FX["markets"]], FX["sarb"], HEADS)
+    assert c.check("USD/ZAR at 17.3057 R/$, down 0.6% on the day indicating a stronger rand but up 4.2% month\u2010to\u2010month") is None
+    assert c.check("USD/ZAR down 0.6% on the day but down 4.2% month-to-month") is not None   # wrong for the month
+    assert c.check("Exporters benefit from a stronger dollar") is not None                     # dollar weaker on the day
+    assert c.check("Exporters benefit from a stronger dollar this month") is None
+    assert c.check("The rand weakens against the dollar this month") is None
+
+
 def test_attributed_headline_claims():
     assert ok("Reuters reports the rand slipped as oil rebounded")             # a headline says so
     assert not ok("Reuters reports platinum slumped")                          # no headline says so

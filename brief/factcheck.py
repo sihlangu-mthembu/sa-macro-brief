@@ -19,8 +19,8 @@ import unicodedata
 PERIODS = [  # (regex, period key); first match wins, most specific first
     (r"year[- ]to[- ]date|\bytd\b|this year|so far in \d{4}", "YTD"),
     (r"over the (past )?year|year[- ]on[- ]year|\by/y\b|12 months|\b1y\b|annual", "1Y"),
-    (r"this month|over the month|past month|monthly|\b1m\b|in a month|month[- ]on[- ]month", "1M"),
-    (r"this week|over the week|past week|weekly|\b1w\b|week[- ]on[- ]week", "1W"),
+    (r"this month|over the month|past month|monthly|\b1m\b|in a month|month[- ](?:on|to)[- ]month", "1M"),
+    (r"this week|over the week|past week|weekly|\b1w\b|week[- ](?:on|to)[- ]week", "1W"),
     (r"today|on the day|daily|overnight|\b1d\b|session|yesterday", "1D"),
 ]
 UP = r"ris(?:e|es|ing)|rose|gain(?:s|ed|ing)?|\bup\b|higher|rall(?:y|ies|ied)|rebound(?:s|ed|ing)?|climb(?:s|ed|ing)?|jump(?:s|ed)?|surg(?:e|es|ed|ing)|firm(?:s|ed|er)|strengthen(?:s|ed|ing)?|stronger|advanc(?:e|es|ed)|recover(?:s|ed|y)?|soar(?:s|ed)?|lift(?:s|ed)?|increas(?:e|es|ed)"
@@ -30,7 +30,7 @@ CLAUSE_SPLIT = r"(?<!\d),|,(?!\d{3})|[;:()]|\bas\b|\band\b|\bbut\b|\bwhile\b|\bw
 
 # indicator key -> (regex for its names, sign): sign -1 means "this word moves opposite to the series"
 NAMES = {
-    "usdzar": [(r"usd/zar|dollar/rand|rand/dollar|r/\$|rand per dollar", 1), (r"\brand\b", -1)],
+    "usdzar": [(r"usd/zar|dollar/rand|rand/dollar|r/\$|rand per dollar", 1), (r"\brand\b", -1), (r"\b(?:us )?dollar\b|\bgreenback\b", 1)],
     "eurzar": [(r"eur/zar|euro/rand", 1)],
     "gbpzar": [(r"gbp/zar|pound/rand|sterling", 1)],
     "top40": [(r"\bjse\b|top ?40|satrix", 1)],
@@ -169,6 +169,7 @@ class Checker:
 
     def check(self, sentence):
         """Returns None if the sentence passes, otherwise the reason it fails."""
+        sentence = re.sub(r"[\u2010\u2011\u2012\u2212]", "-", unicodedata.normalize("NFKC", sentence))
         whole_period = _period(sentence)
         clauses = [c for c in re.split(CLAUSE_SPLIT, sentence, flags=re.I) if c and c.strip()]
         # numbers: judged against the indicators named in their own clause, else in the whole sentence
@@ -180,14 +181,14 @@ class Checker:
                     return f"number {x:g} does not match the data for {', '.join(k for k, _ in (keys or sent_keys)) or 'any SARB figure or headline'}"
         # directions: the direction word nearest each indicator name; a clause with no indicator
         # (", up 0.3% on the day") inherits the indicator named just before it
-        last_keys = []
+        subject = []                                   # first indicator named in the sentence
         for c in clauses:
             keys, _ = _named(c)
             if keys:
                 d = _nearest_direction(c)
-                last_keys = keys
-            elif last_keys:
-                keys, d = last_keys, _direction(c)
+                subject = subject or keys
+            elif subject:
+                keys, d = subject, _direction(c)
             else:
                 continue
             if d == 0:
