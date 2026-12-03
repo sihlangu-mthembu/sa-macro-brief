@@ -1,25 +1,26 @@
 {
-  "run": "2026-12-02T00:41:59+02:00",
+  "run": "2026-12-03T05:52:41+02:00",
   "brief": {
-    "headline": "Rand weaker and oil prices up, boosting exporters but raising costs for importers and miners",
+    "headline": "Rand slips as oil rebounds and gold softens, pressuring imports and miners",
     "what_moved": [
-      "USD/ZAR at 17.42 R/$, up 0.4% on the day and 4.9% this month, indicating a weaker rand",
-      "Brent crude at $92/bbl, down 3.8% on the day but up 51.2% YTD, lifting fuel and transport costs",
-      "Gold at $3,632/oz, down 0.9% on the day, signalling lower precious\u2011metal revenue potential"
+      "USD/ZAR at 17.36\u202fR/$, up 0.3% on the day, indicating a weaker rand",
+      "Brent crude at $92.59/bbl, down 2.3% on the day but up 52.2% YTD",
+      "Gold at $3,696/oz, up 1.9% on the day but down 14.9% YTD"
     ],
     "so_what": [
-      "Exporters gain more rand per dollar, improving margins on mineral sales abroad",
-      "Importers face higher costs as a weaker rand raises the price of imported inputs and fuel",
-      "Miners see mixed signals: higher metal prices aid revenue while higher oil costs squeeze operating expenses"
+      "Weaker rand raises import costs for fuel and inputs, squeezing margins for import\u2011dependent firms",
+      "Higher gold price today offers a short\u2011term boost to miners, yet YTD decline limits overall earnings",
+      "Oil price rebound keeps fuel costs elevated despite the daily dip, affecting transport and logistics costs"
     ],
     "watch": [
-      "Rand movement ahead of upcoming GDP data",
-      "Potential impact of record R3.52\u2011per\u2011litre petrol price cut on transport costs"
+      "US jobs data could further move the rand",
+      "Oil price trends remain volatile after the rebound",
+      "Potential petrol price cuts may affect fuel margins"
     ],
     "headline_refs": [
-      8,
-      20,
-      24
+      13,
+      14,
+      20
     ],
     "engine": "AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 unsupported line(s) removed"
   },
@@ -32,14 +33,14 @@
       "unit": "R per $",
       "kind": "price",
       "group": "Rand",
-      "date": "2026-12-01T00:00:00",
-      "value": 17.42099952697754,
+      "date": "2026-12-03T00:00:00",
+      "value": 17.36376953125,
       "chg": {
-        "1D": 0.004235688745265698,
-        "1W": 0.0009537619954502752,
-        "1M": 0.04904072649831326,
-        "YTD": 0.050377186618048686,
-        "1Y": 0.018210946745826018
+        "1D": -0.00281576222199198,
+        "1W": -0.010323874954191292,
+        "1M": 0.04596103446968436,
+        "YTD": 0.04692657623203922,
+        "1Y": 0.015821325738454295
       }
     },
     {
@@ -49,14 +50,14 @@
       "unit": "R per \u20ac",
       "kind": "price",
       "group": "Rand",
-      "date": "2026-12-01T00:00:00",
-      "value": 18.842500686645508,
+      "date": "2026-12-03T00:00:00",
+      "value": 18.782400131225586,
       "chg": {
-        "1D": -0.005657014020996276,
-        "1W": -0.007082263876041939,
-        "1M": 0.014881905100823545,
-        "YTD": -0.03307431252276272,
-        "1Y": -0.05065713297002494
+        "1D": -0.007027071994514467,
+        "1W": -0.02318473700577761,
+        "1M": 0.010913577625964788,
+        "YTD": -0.03615844513517963,
+        "1Y": -0.05558181766741621
       }
     },
     {
@@ -66,14 +67,14 @@
       "unit": "R per \u00a3",
       "kind": "price",
       "group": "Rand",
-      "date": "2026-12-01T00:00:00",
-      "value": 22.593040466308594,
+      "date": "2026-12-03T00:00:00",
+      "value": 22.50528907775879,
       "chg": {
-        "1D": -0.005439192022932637,
-        "1W": -0.003904490959275697,
-        "1M": 0.01646595801937578,
-        "YTD": 0.011779692946764841,
-        "1Y": -0.002512988941063443
+        "1D": -0.007366730546941924,
+        "1W": -0.02154105927539529,
+        "1M": 0.011017012980480967,
+        "YTD": 0.007849939751528812,
+        "1Y": -0.00462499065722366
       }
     },
     {
@@ -83,14 +84,14 @@
       "unit": "ZAc",
       "kind": "price",
       "group": "Equities",
-      "date": "2026-11-30T00:00:00",
-      "value": 10166.0,
+      "date": "2026-12-01T00:00:00",
+      "value": 10216.0,
       "chg": {
-        "1D": 0.0035538005923001492,
-        "1W": 0.02500504133897974,
-        "1M": 0.012549800796812782,
-        "YTD": -0.06286873156342188,
-        "1Y": -0.022029822029822066
+        "1D": 0.004918355301986921,
+        "1W": 0.029112521406265746,
+        "1M": 0.017529880478087678,
+        "YTD": -0.05825958702064893,
+        "1Y": -0.0236069960814298
       }
     },
     {
@@ -100,14 +101,14 @@
       "unit": "points",
       "kind": "price",
       "group": "Equities",
-      "date": "2026-12-01T00:00:00",
-      "value": 7404.2001953125,
+      "date": "2026-12-02T00:00:00",
+      "value": 7401.259765625,
       "chg": {
-        "1D": 0.008096991312396051,
-        "1W": 0.028205501662888377,
-        "1M": -0.023201584284136323,
-        "YTD": 0.08161568845409395,
-        "1Y": 0.08683435364549386
+        "1D": -0.00039712995461160805,
+        "1W": 0.030417190419822493,
+        "1M": -0.018582774887086484,
+        "YTD": 0.08118614646483091,
+        "1Y": 0.08373973567463033
       }
     },
     {
@@ -117,14 +118,14 @@
       "unit": "$",
       "kind": "price",
       "group": "Equities",
-      "date": "2026-12-01T00:00:00",
-      "value": 60.41999816894531,
+      "date": "2026-12-02T00:00:00",
+      "value": 59.959999084472656,
       "chg": {
-        "1D": 0.01104417446367778,
-        "1W": 0.06579643028036641,
-        "1M": -0.01015731876282322,
-        "YTD": 0.10436847340568178,
-        "1Y": 0.11311716152783546
+        "1D": -0.007613358133285897,
+        "1W": 0.06312052238084176,
+        "1M": -0.01881854875458966,
+        "YTD": 0.09596052070653416,
+        "1Y": 0.10423572609461607
       }
     },
     {
@@ -134,14 +135,14 @@
       "unit": "$/oz",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-01T00:00:00",
-      "value": 3632.0,
+      "date": "2026-12-02T00:00:00",
+      "value": 3695.60009765625,
       "chg": {
-        "1D": -0.009220374373373197,
-        "1W": 0.01968053555073901,
-        "1M": -0.06845518198179645,
-        "YTD": -0.1633457146125452,
-        "1Y": -0.1503695691158783
+        "1D": 0.018717134106540634,
+        "1W": 0.04519487714840875,
+        "1M": -0.06902458516206111,
+        "YTD": -0.14869502786828248,
+        "1Y": -0.12443132376190369
       }
     },
     {
@@ -151,14 +152,14 @@
       "unit": "$/oz",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-01T00:00:00",
-      "value": 1290.699951171875,
+      "date": "2026-12-02T00:00:00",
+      "value": 1347.300048828125,
       "chg": {
-        "1D": -0.007230231974911017,
-        "1W": 0.025423056519710885,
-        "1M": -0.10243396997783383,
-        "YTD": -0.365593535919452,
-        "1Y": -0.2271720435664062
+        "1D": 0.04054680106593733,
+        "1W": 0.08530692954033658,
+        "1M": -0.07655925371615835,
+        "YTD": -0.33777338469986484,
+        "1Y": -0.18047442285393855
       }
     },
     {
@@ -168,14 +169,14 @@
       "unit": "$/bbl",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-01T00:00:00",
-      "value": 92.0,
+      "date": "2026-12-02T00:00:00",
+      "value": 92.58999633789062,
       "chg": {
-        "1D": -0.03826054277644875,
-        "1W": 0.0065645346182101605,
-        "1M": -0.2179530731271373,
-        "YTD": 0.5119145818734359,
-        "1Y": 0.45638756793929525
+        "1D": -0.02320924735085994,
+        "1W": -0.021350853603524067,
+        "1M": -0.11625465968726689,
+        "YTD": 0.5216104956398353,
+        "1Y": 0.48262602412708944
       }
     },
     {
@@ -185,14 +186,14 @@
       "unit": "$/lb",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-01T00:00:00",
-      "value": 5.593500137329102,
+      "date": "2026-12-02T00:00:00",
+      "value": 5.698500156402588,
       "chg": {
-        "1D": 0.024075475414163883,
-        "1W": 0.043076911585635314,
-        "1M": -0.133931994020284,
-        "YTD": -0.006483121912945311,
-        "1Y": 0.07175709609360803
+        "1D": 0.035337929301789694,
+        "1W": 0.06863575748433148,
+        "1M": -0.12913575259238075,
+        "YTD": 0.01216696990573185,
+        "1Y": 0.10414656169534875
       }
     },
     {
@@ -202,14 +203,14 @@
       "unit": "%",
       "kind": "yield",
       "group": "Global rates",
-      "date": "2026-12-01T00:00:00",
-      "value": 5.053999900817871,
+      "date": "2026-12-02T00:00:00",
+      "value": 5.075999736785889,
       "chg": {
-        "1D": 0.13100004196166992,
-        "1W": 0.15000009536743164,
-        "1M": 0.125,
-        "YTD": 0.8909997940063477,
-        "1Y": 0.9579997062683105
+        "1D": 0.021999835968017578,
+        "1W": 0.22799968719482422,
+        "1M": 0.18199968338012695,
+        "YTD": 0.9129996299743652,
+        "1Y": 0.9899997711181641
       }
     }
   ],
@@ -233,7 +234,7 @@
     {
       "name": "SARB Policy Rate",
       "value": 7.25,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "section": "Interest rates",
       "code": "MMRD002A",
       "unit": "%"
@@ -241,79 +242,79 @@
     {
       "name": "Prime lending rate",
       "value": 10.75,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "section": "Interest rates",
       "code": "MMRD000A",
       "unit": "%"
     },
     {
       "name": "8.00% 2030 (R2030) (closing yields)",
-      "value": 7.95,
-      "date": "2026-11-30",
+      "value": 8.0,
+      "date": "2026-12-01",
       "section": "Interest rates",
       "code": "MMRD708A",
       "unit": "%"
     },
     {
       "name": "6.25% 2036 (R209) (closing yields)",
-      "value": 8.68,
-      "date": "2026-11-30",
+      "value": 8.715,
+      "date": "2026-12-01",
       "section": "Interest rates",
       "code": "MMRD709A",
       "unit": "%"
     },
     {
       "name": "Sabor",
-      "value": 7.235,
-      "date": "2026-11-30",
+      "value": 7.242,
+      "date": "2026-12-01",
       "section": "Interest rates",
       "code": "MMRD851A",
       "unit": "%"
     },
     {
       "name": "Zaronia",
-      "value": 7.118,
-      "date": "2026-11-30",
+      "value": 7.113,
+      "date": "2026-12-01",
       "section": "Interest rates",
       "code": "MMRD855A",
       "unit": "%"
     },
     {
       "name": "Rand per US Dollar",
-      "value": 17.3128,
-      "date": "2026-12-01",
+      "value": 17.4166,
+      "date": "2026-12-02",
       "section": "Exchange rates",
       "code": "EXCX135D",
       "unit": "R"
     },
     {
       "name": "Rand per British Pound",
-      "value": 22.6287,
-      "date": "2026-12-01",
+      "value": 22.6808,
+      "date": "2026-12-02",
       "section": "Exchange rates",
       "code": "EXCZ001D",
       "unit": "R"
     },
     {
       "name": "Rand per Euro",
-      "value": 18.8995,
-      "date": "2026-12-01",
+      "value": 18.9197,
+      "date": "2026-12-02",
       "section": "Exchange rates",
       "code": "EXCZ002D",
       "unit": "R"
     },
     {
       "name": "Rand per Japanese Yen",
-      "value": 0.1084,
-      "date": "2026-12-01",
+      "value": 0.1082,
+      "date": "2026-12-02",
       "section": "Exchange rates",
       "code": "EXCZ120D",
       "unit": "R"
     },
     {
       "name": "Nominal effective exchange rate",
-      "value": 96.3534,
-      "date": "2026-12-01",
+      "value": 96.0769,
+      "date": "2026-12-02",
       "section": "Nominal Effective",
       "code": "EER5504A",
       "unit": "index"

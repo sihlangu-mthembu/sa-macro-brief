@@ -1,63 +1,64 @@
-# SA Macro & Markets Brief: Wednesday 02 December 2026
+# SA Macro & Markets Brief: Thursday 03 December 2026
 
-**Rand weaker and oil prices up, boosting exporters but raising costs for importers and miners**
+**Rand slips as oil rebounds and gold softens, pressuring imports and miners**
 
 ### What moved
-- USD/ZAR at 17.42 R/$, up 0.4% on the day and 4.9% this month, indicating a weaker rand
-- Brent crude at $92/bbl, down 3.8% on the day but up 51.2% YTD, lifting fuel and transport costs
-- Gold at $3,632/oz, down 0.9% on the day, signalling lower precious‑metal revenue potential
+- USD/ZAR at 17.36 R/$, up 0.3% on the day, indicating a weaker rand
+- Brent crude at $92.59/bbl, down 2.3% on the day but up 52.2% YTD
+- Gold at $3,696/oz, up 1.9% on the day but down 14.9% YTD
 
 ### So what for business
-- Exporters gain more rand per dollar, improving margins on mineral sales abroad
-- Importers face higher costs as a weaker rand raises the price of imported inputs and fuel
-- Miners see mixed signals: higher metal prices aid revenue while higher oil costs squeeze operating expenses
+- Weaker rand raises import costs for fuel and inputs, squeezing margins for import‑dependent firms
+- Higher gold price today offers a short‑term boost to miners, yet YTD decline limits overall earnings
+- Oil price rebound keeps fuel costs elevated despite the daily dip, affecting transport and logistics costs
 
 ### Watch
-- Rand movement ahead of upcoming GDP data
-- Potential impact of record R3.52‑per‑litre petrol price cut on transport costs
+- US jobs data could further move the rand
+- Oil price trends remain volatile after the rebound
+- Potential petrol price cuts may affect fuel margins
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.42 R per $ | 01 Dec | +0.4% | +0.1% | +4.9% | +5.0% | +1.8% |
-| EUR/ZAR | 18.84 R per € | 01 Dec | -0.6% | -0.7% | +1.5% | -3.3% | -5.1% |
-| GBP/ZAR | 22.59 R per £ | 01 Dec | -0.5% | -0.4% | +1.6% | +1.2% | -0.3% |
-| JSE Top 40 (Satrix 40 ETF) | 1.017e+04 ZAc | 30 Nov | +0.4% | +2.5% | +1.3% | -6.3% | -2.2% |
-| S&P 500 | 7,404 points | 01 Dec | +0.8% | +2.8% | -2.3% | +8.2% | +8.7% |
-| Emerging markets (MSCI EM ETF) | 60.42 $ | 01 Dec | +1.1% | +6.6% | -1.0% | +10.4% | +11.3% |
-| Gold | 3,632 $/oz | 01 Dec | -0.9% | +2.0% | -6.8% | -16.3% | -15.0% |
-| Platinum | 1,291 $/oz | 01 Dec | -0.7% | +2.5% | -10.2% | -36.6% | -22.7% |
-| Brent crude | 92 $/bbl | 01 Dec | -3.8% | +0.7% | -21.8% | +51.2% | +45.6% |
-| Copper | 5.594 $/lb | 01 Dec | +2.4% | +4.3% | -13.4% | -0.6% | +7.2% |
-| US 10-year Treasury yield | 5.054 % | 01 Dec | +0.13 pp | +0.15 pp | +0.12 pp | +0.89 pp | +0.96 pp |
+| USD/ZAR (up = weaker rand) | 17.36 R per $ | 03 Dec | -0.3% | -1.0% | +4.6% | +4.7% | +1.6% |
+| EUR/ZAR | 18.78 R per € | 03 Dec | -0.7% | -2.3% | +1.1% | -3.6% | -5.6% |
+| GBP/ZAR | 22.51 R per £ | 03 Dec | -0.7% | -2.2% | +1.1% | +0.8% | -0.5% |
+| JSE Top 40 (Satrix 40 ETF) | 1.022e+04 ZAc | 01 Dec | +0.5% | +2.9% | +1.8% | -5.8% | -2.4% |
+| S&P 500 | 7,401 points | 02 Dec | -0.0% | +3.0% | -1.9% | +8.1% | +8.4% |
+| Emerging markets (MSCI EM ETF) | 59.96 $ | 02 Dec | -0.8% | +6.3% | -1.9% | +9.6% | +10.4% |
+| Gold | 3,696 $/oz | 02 Dec | +1.9% | +4.5% | -6.9% | -14.9% | -12.4% |
+| Platinum | 1,347 $/oz | 02 Dec | +4.1% | +8.5% | -7.7% | -33.8% | -18.0% |
+| Brent crude | 92.59 $/bbl | 02 Dec | -2.3% | -2.1% | -11.6% | +52.2% | +48.3% |
+| Copper | 5.699 $/lb | 02 Dec | +3.5% | +6.9% | -12.9% | +1.2% | +10.4% |
+| US 10-year Treasury yield | 5.076 % | 02 Dec | +0.02 pp | +0.23 pp | +0.18 pp | +0.91 pp | +0.99 pp |
 
 ### SARB indicators
 | Indicator | Value | As of |
 |---|---:|---|
 | CPI | 5.2 | 2026-10-31 |
 | PPI | 8.1238 | 2026-10-31 |
-| SARB Policy Rate | 7.25 | 2026-12-01 |
-| Prime lending rate | 10.75 | 2026-12-01 |
-| 8.00% 2030 (R2030) (closing yields) | 7.95 | 2026-11-30 |
-| 6.25% 2036 (R209) (closing yields) | 8.68 | 2026-11-30 |
-| Sabor | 7.235 | 2026-11-30 |
-| Zaronia | 7.118 | 2026-11-30 |
-| Rand per US Dollar | 17.3128 | 2026-12-01 |
-| Rand per British Pound | 22.6287 | 2026-12-01 |
-| Rand per Euro | 18.8995 | 2026-12-01 |
-| Rand per Japanese Yen | 0.1084 | 2026-12-01 |
-| Nominal effective exchange rate | 96.3534 | 2026-12-01 |
+| SARB Policy Rate | 7.25 | 2026-12-02 |
+| Prime lending rate | 10.75 | 2026-12-02 |
+| 8.00% 2030 (R2030) (closing yields) | 8 | 2026-12-01 |
+| 6.25% 2036 (R209) (closing yields) | 8.715 | 2026-12-01 |
+| Sabor | 7.242 | 2026-12-01 |
+| Zaronia | 7.113 | 2026-12-01 |
+| Rand per US Dollar | 17.4166 | 2026-12-02 |
+| Rand per British Pound | 22.6808 | 2026-12-02 |
+| Rand per Euro | 18.9197 | 2026-12-02 |
+| Rand per Japanese Yen | 0.1082 | 2026-12-02 |
+| Nominal effective exchange rate | 96.0769 | 2026-12-02 |
 
 ### Headlines
-- [PowerBall & PowerBall Xtra results: Tuesday, December 1, 2026 | South Africa](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFY2ZC1fLTc1ZVpSaHlvTFdOOGNFNjRTYllDTUY0b0NjaUdGckpvRW1FMUxidkFySG9sZHBqaFpEbmtVeDNkUVJtUWFXYWNpbThBWVNER2ZmR2JjQjU0V3hybmlqVnFJRzAyUlVVb2FwM0phRmxsNEp5cW1XZmlUalpRQQ?oc=5) (NOWinSA)
-- [Daily Lotto results: Tuesday, December 1, 2026 winning numbers | South Africa](https://news.google.com/rss/articles/CBMif0FVX3lxTE9Lb1Z3TFQtMzF3MWNaMVBFbi1fcnRqckdNQTdsLTMzRU9ueUNJZFI3OEl5aTdLaVVuSWZ4QW9lMTI1aThXenVDMkQydUwyMHRRSXMtU281bnVPbk9kRFhJZ2pkUUhRbFRvaXhWWnp1dDItV21UZ2VRbjAtZmZLOVk?oc=5) (NOWinSA)
-- [The Daily Lotto results for Tuesday, 1 December 2026](https://news.google.com/rss/articles/CBMirwFBVV95cUxONEpUa3A2dnNZZHdRbk5YRHdRSHBSVGk5NGlON254eXZ4aVlTYWYzRUliUmhZaTNFR1dKcFM0dmFHTndHMkdtVXc1TnU5bkk3WGVTQTdodDg2dC1EWEhIUE5LVDZRNGNLZ3NCY0RVaWc5aFd5dUxSdE9rRTVDVEdXajBHYjIyQmYwWlRac1AzNE83LW9yMlJhLTZPNTM2NHFwUzFVaWtXUm9WQU9NZ0lJ?oc=5) (The South African)
-- [The PowerBall and PowerBall XTRA results for Tuesday, 1 December 2026](https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmtDNDd6MHlhVGo5TlEtaW9PVHJYNUFTbGpobWRpS0E4V1pHbWlMeDdZd1Rya2QtTVFEUGNhS294MENFR3kxcFVhN2dlUjkxQUs5YVZpNEwxZExaTDQ4alZEa3VtakVaSDBYV1ZTbld0aUV3dE1EclFlQnJzTVhyMGwtblRNZDQ3TFVWbzJkLWl3WkZqb3hFV0thUnJMQmlGUkRTaEpDcTNHWE9PaDAwV1hGZmRReklITVFQZXBaQ2tFVnhxZVZwbXBBZHMxQQ?oc=5) (The South African)
-- [PowerBall and PowerBall Xtra results: Tuesday, 1 December 2026 [WATCH]](https://news.google.com/rss/articles/CBMioAFBVV95cUxNYzlveE1OdWRmSXdwU3RFNS1ka2N0SGkzX2pJNV9ocXRKcEZvdk1FQUVRNkdjR3E2aVZncmtib0FEY1lqX3dqOS1PWGM1WDRmRmFLYUxmN1pmZjBjVm1sZU50UnpfS1l3aXhiVVFEUnJoRHNQUFFvR2FlNHRTdld3YnJiRHJIOC1HWS1VRG5sUnpqY09VUVdWRXY5ajNUY2ZG?oc=5) (The Citizen)
-- [IDC not seeking long-term control of ArcelorMittal South Africa, minister says](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0lMOFNyLUJRWi1NU3ByUDJRd3FOMDJHWHRLcmMxWHhiODlUeXZwcjV2TFdXVnl4cFJqVTNKUkRBd3FrN3V3ZE5qNHpJdUdra2NFM2hVY3ZrT3k0VF8ySXF4ZktYdXR6aVp6WW5IMUY3TXVWd3BuT0wyRnZVVVhyM3U1djF4U2pCOVB5TlhsWFc2SmVmZW0ycUdGak5MMnZHeTFHM09ha18?oc=5) (Mining.com)
-- [‘Eskom needs to fend for itself going forward’](https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/eskom-needs-to-fend-for-itself-going-forward/) (Moneyweb)
-- [TeamSA in Davos 2027, Eskom’s interim results, and festive travel](https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/teamsa-in-davos-2027-eskoms-interim-results-and-festive-travel/) (Moneyweb)
-- [South African rand edges up ahead of GDP data](https://news.google.com/rss/articles/CBMigwFBVV95cUxPc0N6RVl5bjgxZGRubE1kbkpZNkNUUGhLVnBZN1p4MGdRa3dhR2ZnakxGT0FDQThiUU1NU013dk9qb1kzQ1RGWndLSUZtXzFpQUlodFNkZHY5OEJBU0hpUjBrM2lsekVlc0diUmhpZGl4N2pJRjhVd0Q3WUdwOTRMb2M4MA?oc=5) (CNBC Africa)
-- [Billionaire Enrique Razon's ICTSI backed for SA port deal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnVHMWdLTUZDS0dDU0Etdm4xLXh5STNUWGxFa1FYd0dnaGlFT0pXUGlsdWxJMFFLbzZxX3lFWW5CdlNVRkNybE5mZ0gyeGMycTZsR2Z0cUFDNnhPajZmZmpmckNpZ0Y3NVNNUEVwNmJxbTJrWXNkTXpMakctN09ESzZfTjF6eVdEMjNWeUNESklTc1pMRXlEcnctWUEtbXM3U05JekxGdmJKSFRZSjhRVzNlem03MUNXSzlqay1zQ3FCNXFkZGxYejlGVzZWSGtX?oc=5) (Billionaires.Africa)
+- [Should I move my PPS profit-share investment to a taxable but higher-growth option?](https://www.moneyweb.co.za/qa/should-i-move-my-pps-profit-share-investment-to-a-taxable-but-higher-growth-option/) (Moneyweb)
+- [JSE expands SME support programme to help 24 businesses access funding and new markets](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnpkd2t2a2ZjRGpvUk43S0F5QU15eGRBRGlXYXRrdlZCNms2R1Z1VzRMN3RHRmtXbEpJOVFwc3FTbDR0anRCaE9GYnMtVlZjb09oRW9FcThVNkdDbUpWd1VaSW5xVE10V041cGVQSTRrQkRLSU9wS0dxOWZ1NldSZi11V3MyMU1lN2pXOTFFUFFfYmlqMmFKVktkUXVPaU1GVUQwSUN1bDRYWWh2NkNLcDk2Tk5jRjVNbndzMDl5Ym1XNzk3a0dZSQ?oc=5) (thenational.co.za)
+- [NTPC signs technical services agreement with Eskom in South Africa](https://news.google.com/rss/articles/CBMitgFBVV95cUxORE1STVh2S2NYOEx0YS14NzBYcTAweklhMV9QZnR0VDFEbWlrd2lkUG1WLUMzVmhwTnE3a0tZUnVzd05HZGpWUkV3cmZLVmNENnZFQUc1dlZrc2Z5TGVwdlFmOEFrVzRjRWdORnNaZ21LcHJXcEVzTS1wSXpCX0doZjBqbU5RTDNOeVVTVFZ5U0JFMV84cVZGeTV4Xy1RSDVxWktSNFdrVXdZQ0lnYm1tdVFFUHpfUQ?oc=5) (scanx.trade)
+- [Daily Lotto results: Wednesday, December 2, 2026 winning numbers | South Africa](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PQThVZ3k1RXFiWk4xQVdneHk4V05mQ0JWYnhzRktQVWd3VHExN3JSczBESFI4VnA0Y2U0THFnTHNPeE5CbTRUVWpwZENvaGctMkNMamlrRE5lYldYcDhQeC1yNzVZYU5FUkxvLWlWTDBMQjNwNENMSVRob1RNX0E?oc=5) (NOWinSA)
+- [Behind Eskom’s coal contracts lie costly commitments that could undermine the energy transition](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVVpMlRjNmRJalA4NnJvQmxENWJBY3VySU9rN014aGhWdGlMUkczNlc0TFZQTmpvRlY0aTRPMGxHUzhrc3lpYmNDVG5YSHVia1haekdDRUVuakh5N0w1bmhVY1VQdkR0cnpzZ0pMQm04OXc1alZXV2FJMkxxX1YyY1FzWjBKaW9HTWZIZ0p0VnNzQ1BRWlBWZTFaOVNzZVBVd1VuS2Y5ZG9IZ1UyZlpuSERrWUdaR3RGVWdpRFk2RTdCUHp4TEExYjU4a1BCbl8xQnVBV21oQlFnZGRXY1hz?oc=5) (Daily Maverick)
+- [From Eskom to the City of Cape Town: Meet the National Energy Award-winners](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZG1NRHRidTloZFJQOTBqaTJzQXBYQjZXZTJGTlZVT3NRYjRjSDZ1OHV3TUJSUkRyOTNhSnVrRVdMYjRQYnNPUkVxTFFlWnhRTlFNRzhaZWFQb25abDRVajFTZjQ0VFhZQ1JZNkJuYlhGZk9uNDRuNEMxWGQtdmY4X29acHJabFRwSnl4VXlnVTZXMnV4d2RGN0cwOGRodkdjdkJsQWNCUGhzTW1weEZIbDFBaEtYemFFRjdZ?oc=5) (Bizcommunity)
+- [NTPC signs technical services agreement with South Africa’s ESKOM](https://news.google.com/rss/articles/CBMingFBVV95cUxOR3pZRXd4UUlTN2NiclFUaGIxNFJtTEZlaUhzRFNLS004UzJCalF1MmV2cFJQX3pDQ0J1cUhuX0JNdHMtNURJckFQLURzQlpVeVVZNC1jdkJ6dXEtVXFKdnJjd1g3M3BTNWNSVnk3ZVR5ZXlWYlVRZUxVMnlETWwtUWRrTEZ3Q2M4b0dwcU1ic2t3U2tKRktiV256cE0yd9IBqwFBVV95cUxQS05DSXBZVGpCNEZHZzA1RnhzNnB2QWt4c1JxVmR3VWN0MXNlX01vcE02RTl0b29LRVJBWnY0eGtoMmN1MERJMEUxQS03eW0xdGNpdEM1NUotdGRkbGRzRmpYYVVHeldhbEJOc1NXeFdzdVFjSTZaMGp6Z1lPXzM1WnR4cENvbl9nemlsbHZhYUR0NDNrMTdZZ1JEaEhKX01UOGN5LWVwN2p0blE?oc=5) (PSU Watch)
+- [The electrical engineer who worked at Eskom and Transnet and now owns one of South Africa’s busiest fish and chips chains](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN0N4SDZ2WHJnWVc3Tm4tcm91X1R3cTd1blRETEZSNl9zZ1ZNakJjTlB5bHVqVkJCVThJUkFlVUVjUDFqT3BrU19DYkpodGtucld2bk5wdTNPZC1QWHlHTlg4Q0pIQlVaSzVSV2EtUmhLLVkxZjV0b2NsczNuWS0zYlB1Uy1RdXZTZ3VsU3h3aVg5OEZ0UlNKZ0lldVFCXzRvSThBb0pqU3pKRnU4YmY2Mm01Q3pFTlNwOHVXZGhxeEJkV29Na0xFUjM2UTBHSVlUT2ZYNXQxN09UR2lEbGdpYXFVZWhWNW5WTVdNZmJxNG1OQzV5WHc?oc=5) (Daily Investor)
+- [Toyota South Africa Motors leads South African market with 21.9% share in November](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVW9laHJBM2x4YVZHOG5oMG1UTERFVjhsdTQ1WFRWWEJuZ0hOMngtNjMwQ2VGb25ZSm5uZXNfOWpTZjJFUEdzSFNQek5rb3lVWTktMTZEZmd5UVgzVDl3djBoTmVobkZqQWtMSXoyckpPWHBGVWdiLUVzbnBYQUVKVlhKdDl0eURERVhpSjhYYXh6Sjh0MkIwQ2NRVHYyUWZCcU1FMzJHelVFeTNwc1NsQ0ZkRVNSUW96WXRr?oc=5) (Novus Press Bulletin)
+- [South African mining giant ups bid to R486 billion for Australia’s biggest gold miner](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaU52UWdSX09sSkRHYWRlbm9aWFA4b1ZGLTNmNjE2ei1OSldPaFpCZVkwX2V2M01zT3QtVm1ZSWhWRUlkeFNENmJwM1ZLREFKU2pjZy0zSHN1R2hRMUNyVnVrTFk4cklXMGotUzFLM2Jtc2RuQXNvQkVvejBUempmOEttaHhRMld5b0ZhMmVKYXFVa1VuOFFhMGNpRC1FZXUtOC1tTjY1eXliYVFBOGNqdXh3b3dnejRqYWt4U2hTa29jZm8?oc=5) (Daily Investor)
 
 _AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 unsupported line(s) removed. Not investment advice._
