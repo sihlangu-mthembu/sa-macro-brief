@@ -11,7 +11,8 @@ import time
 import requests
 
 from . import config
-from .analyse import fmt_change
+from .analyse import fmt_change, fmt_value
+from .factcheck import fact_check as verify
 
 SYSTEM = (
     "You are a South African macro and markets analyst at a consulting firm. "
@@ -19,9 +20,12 @@ SYSTEM = (
     "Rules: use ONLY the numbers and headlines provided and copy numbers exactly as given. "
     "Never invent figures, dates, events or policy decisions; only say the SARB moved or held rates "
     "if a headline says so. Do not call a level high or low unless the changes show it. "
-    "Never refer to headlines by their [index] in the text. Each bullet must agree with the numbers: "
-    "before saying a price is higher or lower, check the sign of its change for the period you mean, "
-    "and name that period (on the day, this week, this month, year to date). "
+    "Never refer to headlines by their [index] in the text. "
+    "EVERY statement about a move must name its period: 'on the day', 'this week', 'this month', "
+    "'year to date' or 'over the year', and its direction must match the sign of THAT period's change. "
+    "Describe market moves from the MARKETS data, not from headlines. If you repeat a claim from a "
+    "headline, attribute it ('Reuters reports ...'). Only quote a number next to the indicator it "
+    "belongs to. The rand is the mirror of USD/ZAR: USD/ZAR down = rand stronger. "
     "No investment advice. South African English. Reply with JSON only."
 )
 
@@ -45,7 +49,7 @@ def _facts(snap, sarb, news) -> str:
     lines = ["MARKETS (latest close; changes over 1 day, 1 week, 1 month, year-to-date, 1 year):"]
     for r in snap:
         ch = ", ".join(f"{p} {fmt_change(r['chg'][p], r['kind'])}" for p in r["chg"])
-        lines.append(f"- {r['label']}: {r['value']:.4g} {r['unit']} on {r['date']:%d %b %Y} ({ch})")
+        lines.append(f"- {r['label']}: {fmt_value(r['value'], r['unit'])} on {r['date']:%d %b %Y} ({ch})")
     lines.append("\nSARB INDICATORS:")
     for x in sarb:
         lines.append(f"- {x['name']}: {x['value']:g} (as of {x['date']})")
@@ -65,51 +69,11 @@ def _parse(text: str) -> dict:
     return data
 
 
-NUM = re.compile(r"(?<![\w.])[-+]?\d+(?:[.,]\d+)*(?:\.\d+)?")
-
-
-def _numbers(text: str) -> list[float]:
-    out = []
-    for m in NUM.findall(text):
-        try:
-            out.append(abs(float(m.replace(",", ""))))
-        except ValueError:
-            pass
-    return out
-
-
-def fact_check(brief: dict, facts: str) -> int:
-    """Remove any bullet that quotes a number not found in the source facts (within rounding).
-    Small counts (1-12, e.g. "3 bullets", "10-year") are allowed. Returns bullets removed."""
-    known = _numbers(facts)
-
-    def supported(x):
-        if x <= 12 and float(x).is_integer():
-            return True
-        return any(abs(x - k) <= max(0.051, abs(k) * 0.002) for k in known)
-
-    removed = 0
-    for key in ("what_moved", "so_what", "watch"):
-        keep = []
-        for b in brief.get(key, []):
-            if all(supported(x) for x in _numbers(str(b))):
-                keep.append(str(b))
-            else:
-                removed += 1
-        brief[key] = keep
-    if not all(supported(x) for x in _numbers(brief.get("headline", ""))):
-        brief["headline"] = brief["what_moved"][0] if brief["what_moved"] else "Markets data updated"
-        removed += 1
-    for key in ("what_moved", "so_what", "watch"):  # strip any stray [12] style references
-        brief[key] = [re.sub(r"\s*\((?:see )?headlines? [\d, ]+\)|\s*\[\d+\]", "", b) for b in brief[key]]
-    return removed
-
-
 def rule_based(snap, sarb) -> dict:
     by = {r["key"]: r for r in snap}
     movers = sorted([r for r in snap if r["chg"]["1D"] is not None and r["kind"] == "price"],
                     key=lambda r: abs(r["chg"]["1D"]), reverse=True)
-    moved = [f"{r['label']} {fmt_change(r['chg']['1D'], 'price')} on the day to {r['value']:.4g} {r['unit']}."
+    moved = [f"{r['label']} {fmt_change(r['chg']['1D'], 'price')} on the day to {fmt_value(r['value'], r['unit'])}."
              for r in movers[:4]]
     head = moved[0].rstrip(".") if moved else "Markets data updated"
     so = []
@@ -120,7 +84,7 @@ def rule_based(snap, sarb) -> dict:
     rate = next((x for x in sarb if "policy" in x["name"].lower() or "repo" in x["name"].lower()), None)
     if rate:
         so.append(f"The SARB policy rate is {rate['value']:g}% (prime {next((x['value'] for x in sarb if 'prime' in x['name'].lower()), 'n/a')}%): the base for borrowing costs and deal financing.")
-    return {"headline": head, "what_moved": moved, "so_what": so, "watch": [], "headline_refs": [],
+    return {"headline": head, "what_moved": moved, "so_what": so, "watch": [], "headline_refs": [], "fact_check": [],
             "engine": "Rule-based fallback (AI unavailable)"}
 
 
@@ -169,9 +133,13 @@ def write_brief(snap, sarb, news, errors: list[str]) -> dict:
                 continue
             content = re.sub(r"^```(?:json)?|```$", "", content).strip()
             data = _parse(content)
-            removed = fact_check(data, _facts(snap, sarb, news))
+            report = verify(data, snap, sarb, [n["title"] for n in news])
+            data["fact_check"] = report
+            nd = sum("moved the other way" in r["reason"] for r in report)
+            nn = len(report) - nd
             data["engine"] = f"AI analyst ({model} via {label}), fact-checked by code" + (
-                f": {removed} unsupported line(s) removed" if removed else ": all figures matched the source data")
+                f": {len(report)} line(s) removed ({nn} unsupported number(s), {nd} wrong direction)" if report
+                else ": every figure and direction matched the source data")
             return data
         except Exception as e:
             last = f"{type(e).__name__}: {e}"[:200]

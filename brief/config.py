@@ -38,4 +38,13 @@ NEWS_TAGS = {
     "Trade & global": ["tariff", "tariffs", "agoa", "exports", "imports", "trade", "china", "fed", "federal reserve"],
 }
 
+# Headlines to drop: lotteries, sport, personal-finance reader columns (regex, case-insensitive).
+NEWS_EXCLUDE = [
+    r"\blotto\b", r"lotter(?:y|ies)", r"powerball", r"winning numbers", r"\bjackpot\b",
+    r"^should (?:i|we|you)\b", r"\bask (?:the|an|our) (?:expert|adviser|advisor)\b", r"\bq\s*&\s*a\b", r"\bdear \w+\b",
+    r"reader(?:'s)? question", r"\bhoroscope", r"\bfixtures\b", r"\bsupersport\b", r"\bpsl\b", r"\bkick-?off\b",
+]
+# Two headlines are the same story if this share of the shorter one's key words also appear in the other.
+DUPLICATE_OVERLAP = 0.6
+
 MAX_HEADLINES = 25

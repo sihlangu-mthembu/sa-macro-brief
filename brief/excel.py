@@ -329,6 +329,8 @@ def build(path, run_ts: dt.datetime, markets: pd.DataFrame, snap, sarb, news, br
 
     note = f"Written by: {brief.get('engine', '')}. Figures come from the linked sheets; nothing here is investment advice."
     row = para_rows(ws, row, note, size=8, color=GREY)
+    for r in brief.get("fact_check", []):
+        row = para_rows(ws, row, f"Removed by the fact-check: \"{r['text']}\" ({r['reason']})", size=8, color="B45309")
     if errors:
         row = para_rows(ws, row, "Data issues this run: " + "; ".join(errors), size=8, color=RED)
     ws.freeze_panes = "A4"

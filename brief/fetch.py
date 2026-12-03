@@ -128,14 +128,34 @@ def _tags(title: str) -> list[str]:
             if any(re.search(rf"(?<![a-z]){re.escape(w)}(?![a-z])", t) for w in words)]
 
 
-def _norm(title: str) -> str:
-    return re.sub(r"[^a-z0-9 ]", "", title.lower())[:70]
+STOP = set("the a an and or of to in for on with as at by from its it is are be will that this than into over after amid new says said".split())
+
+
+def _words(title: str) -> set:
+    t = re.sub(r"['’]s\b", "", title.lower())
+    t = re.sub(r"\bsouth african?\b|\bsa\b", "southafrica", t)
+    return {w for w in re.findall(r"[a-z0-9]+", t) if w not in STOP and len(w) > 1}
+
+
+def is_duplicate(title: str, seen: list) -> bool:
+    """Same story if most of the shorter headline's key words appear in an earlier one."""
+    a = _words(title)
+    for b in seen:
+        small = min(len(a), len(b))
+        if small >= 3 and len(a & b) / small >= config.DUPLICATE_OVERLAP:
+            return True
+    return False
+
+
+def excluded(title: str, source: str = "") -> bool:
+    text = f"{title} {source}"
+    return any(re.search(rx, title.strip(), re.I) or re.search(rx, text, re.I) for rx in config.NEWS_EXCLUDE)
 
 
 def fetch_news(now: dt.datetime, errors: list[str], hours: int = 36) -> list[dict]:
     import feedparser
 
-    seen, out = set(), []
+    seen, out, dropped = [], [], 0
     for source, url in config.NEWS_FEEDS:
         try:
             feed = feedparser.parse(_get(url).content)
@@ -153,12 +173,13 @@ def fetch_news(now: dt.datetime, errors: list[str], hours: int = 36) -> list[dic
                 continue
             if (now - ts).total_seconds() > hours * 3600 or not title:
                 continue
-            k = _norm(title)
-            if k in seen:
+            if excluded(title, src) or is_duplicate(title, seen):
+                dropped += 1
                 continue
-            seen.add(k)
+            seen.append(_words(title))
             out.append({"published": ts, "source": src, "title": title,
                         "link": e.get("link", ""), "tags": _tags(title)})
     # tagged (relevant) stories first, then newest
     out.sort(key=lambda x: (len(x["tags"]) == 0, -x["published"].timestamp()))
+    print(f"  news: kept {len(out)}, dropped {dropped} (off-topic or duplicate)")
     return out[: config.MAX_HEADLINES]

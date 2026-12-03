@@ -1,0 +1,424 @@
+{
+ "note": "Real data and headlines from the 3 Dec 2026 brief, used as a regression fixture.",
+ "markets": [
+  {
+   "key": "usdzar",
+   "label": "USD/ZAR (up = weaker rand)",
+   "ticker": "ZAR=X",
+   "unit": "R per $",
+   "kind": "price",
+   "group": "Rand",
+   "date": "2026-12-03T00:00:00",
+   "value": 17.36376953125,
+   "chg": {
+    "1D": -0.00281576222199198,
+    "1W": -0.010323874954191292,
+    "1M": 0.04596103446968436,
+    "YTD": 0.04692657623203922,
+    "1Y": 0.015821325738454295
+   }
+  },
+  {
+   "key": "eurzar",
+   "label": "EUR/ZAR",
+   "ticker": "EURZAR=X",
+   "unit": "R per \u20ac",
+   "kind": "price",
+   "group": "Rand",
+   "date": "2026-12-03T00:00:00",
+   "value": 18.782400131225586,
+   "chg": {
+    "1D": -0.007027071994514467,
+    "1W": -0.02318473700577761,
+    "1M": 0.010913577625964788,
+    "YTD": -0.03615844513517963,
+    "1Y": -0.05558181766741621
+   }
+  },
+  {
+   "key": "gbpzar",
+   "label": "GBP/ZAR",
+   "ticker": "GBPZAR=X",
+   "unit": "R per \u00a3",
+   "kind": "price",
+   "group": "Rand",
+   "date": "2026-12-03T00:00:00",
+   "value": 22.50528907775879,
+   "chg": {
+    "1D": -0.007366730546941924,
+    "1W": -0.02154105927539529,
+    "1M": 0.011017012980480967,
+    "YTD": 0.007849939751528812,
+    "1Y": -0.00462499065722366
+   }
+  },
+  {
+   "key": "top40",
+   "label": "JSE Top 40 (Satrix 40 ETF)",
+   "ticker": "STX40.JO",
+   "unit": "ZAc",
+   "kind": "price",
+   "group": "Equities",
+   "date": "2026-12-01T00:00:00",
+   "value": 10216.0,
+   "chg": {
+    "1D": 0.004918355301986921,
+    "1W": 0.029112521406265746,
+    "1M": 0.017529880478087678,
+    "YTD": -0.05825958702064893,
+    "1Y": -0.0236069960814298
+   }
+  },
+  {
+   "key": "sp500",
+   "label": "S&P 500",
+   "ticker": "^GSPC",
+   "unit": "points",
+   "kind": "price",
+   "group": "Equities",
+   "date": "2026-12-02T00:00:00",
+   "value": 7401.259765625,
+   "chg": {
+    "1D": -0.00039712995461160805,
+    "1W": 0.030417190419822493,
+    "1M": -0.018582774887086484,
+    "YTD": 0.08118614646483091,
+    "1Y": 0.08373973567463033
+   }
+  },
+  {
+   "key": "em",
+   "label": "Emerging markets (MSCI EM ETF)",
+   "ticker": "EEM",
+   "unit": "$",
+   "kind": "price",
+   "group": "Equities",
+   "date": "2026-12-02T00:00:00",
+   "value": 59.959999084472656,
+   "chg": {
+    "1D": -0.007613358133285897,
+    "1W": 0.06312052238084176,
+    "1M": -0.01881854875458966,
+    "YTD": 0.09596052070653416,
+    "1Y": 0.10423572609461607
+   }
+  },
+  {
+   "key": "gold",
+   "label": "Gold",
+   "ticker": "GC=F",
+   "unit": "$/oz",
+   "kind": "price",
+   "group": "Commodities",
+   "date": "2026-12-02T00:00:00",
+   "value": 3695.60009765625,
+   "chg": {
+    "1D": 0.018717134106540634,
+    "1W": 0.04519487714840875,
+    "1M": -0.06902458516206111,
+    "YTD": -0.14869502786828248,
+    "1Y": -0.12443132376190369
+   }
+  },
+  {
+   "key": "platinum",
+   "label": "Platinum",
+   "ticker": "PL=F",
+   "unit": "$/oz",
+   "kind": "price",
+   "group": "Commodities",
+   "date": "2026-12-02T00:00:00",
+   "value": 1347.300048828125,
+   "chg": {
+    "1D": 0.04054680106593733,
+    "1W": 0.08530692954033658,
+    "1M": -0.07655925371615835,
+    "YTD": -0.33777338469986484,
+    "1Y": -0.18047442285393855
+   }
+  },
+  {
+   "key": "brent",
+   "label": "Brent crude",
+   "ticker": "BZ=F",
+   "unit": "$/bbl",
+   "kind": "price",
+   "group": "Commodities",
+   "date": "2026-12-02T00:00:00",
+   "value": 92.58999633789062,
+   "chg": {
+    "1D": -0.02320924735085994,
+    "1W": -0.021350853603524067,
+    "1M": -0.11625465968726689,
+    "YTD": 0.5216104956398353,
+    "1Y": 0.48262602412708944
+   }
+  },
+  {
+   "key": "copper",
+   "label": "Copper",
+   "ticker": "HG=F",
+   "unit": "$/lb",
+   "kind": "price",
+   "group": "Commodities",
+   "date": "2026-12-02T00:00:00",
+   "value": 5.698500156402588,
+   "chg": {
+    "1D": 0.035337929301789694,
+    "1W": 0.06863575748433148,
+    "1M": -0.12913575259238075,
+    "YTD": 0.01216696990573185,
+    "1Y": 0.10414656169534875
+   }
+  },
+  {
+   "key": "us10y",
+   "label": "US 10-year Treasury yield",
+   "ticker": "^TNX",
+   "unit": "%",
+   "kind": "yield",
+   "group": "Global rates",
+   "date": "2026-12-02T00:00:00",
+   "value": 5.075999736785889,
+   "chg": {
+    "1D": 0.021999835968017578,
+    "1W": 0.22799968719482422,
+    "1M": 0.18199968338012695,
+    "YTD": 0.9129996299743652,
+    "1Y": 0.9899997711181641
+   }
+  }
+ ],
+ "sarb": [
+  {
+   "name": "CPI",
+   "value": 5.2,
+   "date": "2026-10-31",
+   "section": "Inflation rates",
+   "code": "CPI1000F",
+   "unit": "%"
+  },
+  {
+   "name": "PPI",
+   "value": 8.1238,
+   "date": "2026-10-31",
+   "section": "Inflation rates",
+   "code": "PPI1000F",
+   "unit": "%"
+  },
+  {
+   "name": "SARB Policy Rate",
+   "value": 7.25,
+   "date": "2026-12-02",
+   "section": "Interest rates",
+   "code": "MMRD002A",
+   "unit": "%"
+  },
+  {
+   "name": "Prime lending rate",
+   "value": 10.75,
+   "date": "2026-12-02",
+   "section": "Interest rates",
+   "code": "MMRD000A",
+   "unit": "%"
+  },
+  {
+   "name": "8.00% 2030 (R2030) (closing yields)",
+   "value": 8.0,
+   "date": "2026-12-01",
+   "section": "Interest rates",
+   "code": "MMRD708A",
+   "unit": "%"
+  },
+  {
+   "name": "6.25% 2036 (R209) (closing yields)",
+   "value": 8.715,
+   "date": "2026-12-01",
+   "section": "Interest rates",
+   "code": "MMRD709A",
+   "unit": "%"
+  },
+  {
+   "name": "Sabor",
+   "value": 7.242,
+   "date": "2026-12-01",
+   "section": "Interest rates",
+   "code": "MMRD851A",
+   "unit": "%"
+  },
+  {
+   "name": "Zaronia",
+   "value": 7.113,
+   "date": "2026-12-01",
+   "section": "Interest rates",
+   "code": "MMRD855A",
+   "unit": "%"
+  },
+  {
+   "name": "Rand per US Dollar",
+   "value": 17.4166,
+   "date": "2026-12-02",
+   "section": "Exchange rates",
+   "code": "EXCX135D",
+   "unit": "R"
+  },
+  {
+   "name": "Rand per British Pound",
+   "value": 22.6808,
+   "date": "2026-12-02",
+   "section": "Exchange rates",
+   "code": "EXCZ001D",
+   "unit": "R"
+  },
+  {
+   "name": "Rand per Euro",
+   "value": 18.9197,
+   "date": "2026-12-02",
+   "section": "Exchange rates",
+   "code": "EXCZ002D",
+   "unit": "R"
+  },
+  {
+   "name": "Rand per Japanese Yen",
+   "value": 0.1082,
+   "date": "2026-12-02",
+   "section": "Exchange rates",
+   "code": "EXCZ120D",
+   "unit": "R"
+  },
+  {
+   "name": "Nominal effective exchange rate",
+   "value": 96.0769,
+   "date": "2026-12-02",
+   "section": "Nominal Effective",
+   "code": "EER5504A",
+   "unit": "index"
+  }
+ ],
+ "brief": {
+  "headline": "Rand slips as oil rebounds and gold softens, pressuring imports and miners",
+  "what_moved": [
+   "USD/ZAR at 17.36\u202fR/$, up 0.3% on the day, indicating a weaker rand",
+   "Brent crude at $92.59/bbl, down 2.3% on the day but up 52.2% YTD",
+   "Gold at $3,696/oz, up 1.9% on the day but down 14.9% YTD"
+  ],
+  "so_what": [
+   "Weaker rand raises import costs for fuel and inputs, squeezing margins for import\u2011dependent firms",
+   "Higher gold price today offers a short\u2011term boost to miners, yet YTD decline limits overall earnings",
+   "Oil price rebound keeps fuel costs elevated despite the daily dip, affecting transport and logistics costs"
+  ],
+  "watch": [
+   "US jobs data could further move the rand",
+   "Oil price trends remain volatile after the rebound",
+   "Potential petrol price cuts may affect fuel margins"
+  ],
+  "headline_refs": [
+   13,
+   14,
+   20
+  ],
+  "engine": "AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 unsupported line(s) removed"
+ },
+ "headlines": [
+  [
+   "Should I move my PPS profit-share investment to a taxable but higher-growth option?",
+   "Moneyweb"
+  ],
+  [
+   "JSE expands SME support programme to help 24 businesses access funding and new markets",
+   "thenational.co.za"
+  ],
+  [
+   "NTPC signs technical services agreement with Eskom in South Africa",
+   "scanx.trade"
+  ],
+  [
+   "Daily Lotto results: Wednesday, December 2, 2026 winning numbers | South Africa",
+   "NOWinSA"
+  ],
+  [
+   "Behind Eskom\u2019s coal contracts lie costly commitments that could undermine the energy transition",
+   "Daily Maverick"
+  ],
+  [
+   "From Eskom to the City of Cape Town: Meet the National Energy Award-winners",
+   "Bizcommunity"
+  ],
+  [
+   "NTPC signs technical services agreement with South Africa\u2019s ESKOM",
+   "PSU Watch"
+  ],
+  [
+   "The electrical engineer who worked at Eskom and Transnet and now owns one of South Africa\u2019s busiest fish and chips chains",
+   "Daily Investor"
+  ],
+  [
+   "Toyota South Africa Motors leads South African market with 21.9% share in November",
+   "Novus Press Bulletin"
+  ],
+  [
+   "South African mining giant ups bid to R486 billion for Australia\u2019s biggest gold miner",
+   "Daily Investor"
+  ],
+  [
+   "Godongwana Says a More Stable Economy is Not Necessarily a",
+   "The Common Sense"
+  ],
+  [
+   "Sports video, fixtures, results and news",
+   "supersport.com"
+  ],
+  [
+   "State-owned petrol stations coming to South Africa, and Nvidia CEO denies giving alleged spy sensitive information",
+   "Daily Investor"
+  ],
+  [
+   "South Africa\u2019s Rand Slipped As Traders Waited For US Jobs Data",
+   "Finimize"
+  ],
+  [
+   "South African rand slips as oil rebounds and gold softens",
+   "Reuters"
+  ],
+  [
+   "Prominent JSE-listed company paid R136.9 million to break down and move a production line from Angola to South Africa",
+   "Daily Investor"
+  ],
+  [
+   "One move the United States can make that can crush the South African rand",
+   "Daily Investor"
+  ],
+  [
+   "Government coming after Engen, Astron, and BP with its own petrol stations in South Africa, and DStv cutting more channels",
+   "BusinessTech"
+  ],
+  [
+   "Origin Enterprises plans JSE listing with acquisition pipeline in South Africa",
+   "Traders Union"
+  ],
+  [
+   "PowerBall and PowerBall Xtra results: Tuesday, 1 December 2026 [WATCH]",
+   "The Citizen"
+  ],
+  [
+   "South Africa Sees Biggest Petrol Price Drop in 14 Years",
+   "Briefs Finance"
+  ],
+  [
+   "South Africa Central Bank Plans to Free Hundreds of Billions of Rand for Short-Term Funding",
+   "TradingView"
+  ],
+  [
+   "PowerBall & PowerBall Xtra results: Tuesday, December 1, 2026 | South Africa",
+   "NOWinSA"
+  ],
+  [
+   "Daily Lotto results: Tuesday, December 1, 2026 winning numbers | South Africa",
+   "NOWinSA"
+  ],
+  [
+   "Daily Lotto results: Tuesday, 1 December 2026",
+   "The Citizen"
+  ]
+ ]
+}

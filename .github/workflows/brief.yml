@@ -29,6 +29,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Fact-check regression tests
+        run: python tests/test_factcheck.py
+
       - name: Build the brief
         env:
           # Free AI analyst: add ONE of these as a repository secret (Groq recommended).

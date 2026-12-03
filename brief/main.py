@@ -14,6 +14,7 @@ import numpy as np
 import pandas as pd
 
 from . import ai, analyse, config, excel, fetch
+from .analyse import fmt_value
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -49,7 +50,7 @@ def to_markdown(run_ts, snap, sarb, news, brief, errors) -> str:
             out += [f"### {h}"] + [f"- {x}" for x in items] + [""]
     out += ["### Markets", "| Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |", "|---|---:|---|---:|---:|---:|---:|---:|"]
     for r in snap:
-        out.append(f"| {r['label']} | {r['value']:,.4g} {r['unit']} | {r['date']:%d %b} | "
+        out.append(f"| {r['label']} | {fmt_value(r['value'], r['unit'])} | {r['date']:%d %b} | "
                    + " | ".join(analyse.fmt_change(r["chg"][p], r["kind"]) for p in analyse.PERIODS) + " |")
     if sarb:
         out += ["", "### SARB indicators", "| Indicator | Value | As of |", "|---|---:|---|"]
@@ -57,6 +58,9 @@ def to_markdown(run_ts, snap, sarb, news, brief, errors) -> str:
     if news:
         out += ["", "### Headlines"] + [f"- [{n['title']}]({n['link']}) ({n['source']})" for n in news[:10]]
     out += ["", f"_{brief.get('engine', '')}. Not investment advice._"]
+    if brief.get("fact_check"):
+        out += ["", "<details><summary>Lines removed by the fact-check</summary>", ""]
+        out += [f"- ~~{r['text']}~~ ({r['reason']})" for r in brief["fact_check"]] + ["", "</details>"]
     if errors:
         out += ["", "<details><summary>Data issues this run</summary>", ""] + [f"- {e}" for e in errors] + ["", "</details>"]
     return "\n".join(out) + "\n"
@@ -114,6 +118,8 @@ def run(offline=False):
         f.write(md)
     with open(os.path.join(data_dir, "latest.json"), "w") as f:
         json.dump({"run": now.isoformat(), "brief": brief, "errors": errors,
+                   "headlines_sent_to_ai": [{"index": i, "title": n["title"], "source": n["source"], "link": n["link"],
+                                             "published": n["published"].isoformat(), "tags": n["tags"]} for i, n in enumerate(news)],
                    "markets": [{k: (v.isoformat() if hasattr(v, "isoformat") else v) for k, v in r.items() if k not in ("refs",)} for r in snap],
                    "sarb": sarb}, f, indent=2, default=str)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

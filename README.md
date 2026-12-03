@@ -58,7 +58,12 @@ Built like an analyst's model: blue = source data, black = formulas, green = cro
 
 ## Design decisions
 - **Rules and code do the maths, AI does the words.** The AI only sees numbers the code has already computed, plus a short brief on how SA's economy works (net oil importer, metals exporter, what a weaker rand means). If it fails, a rule-based brief still goes out.
-- **The AI is fact-checked by code.** Every number the AI quotes is matched against the source data; any bullet with a figure that isn't there is removed, and the brief says how many were removed.
+- **The AI is fact-checked by code, claim by claim** ([`brief/factcheck.py`](brief/factcheck.py)):
+  - *Numbers are tied to their indicator.* "Gold up 2.3%" fails if 2.3% was Brent's move. A figure with no indicator must come from the SARB data or a headline the AI was given.
+  - *Directions are checked.* "Oil rebounds" or "rand slips" fails if that indicator moved the other way over the period the sentence names ("today", "this month", "YTD"; "today" if none).
+  - *News claims must be attributed.* "Reuters reports the rand slipped" passes only if a headline actually says so.
+  - Every removed line and the reason is listed under the brief, and every headline sent to the AI is saved in `data/latest.json`, so any figure can be traced to its source.
+- **Clean news.** Lottery results, sport, reader Q&A columns and the same story from two outlets are filtered out before the AI sees them.
 - **No silent failures.** Each source is retried and wrapped separately. Anything that fails is listed under "Data issues this run" at the bottom of the brief, and the run only stops if there is no market data at all.
 - **Free data is messy.** Free price feeds sometimes contain a one-day zero or spike, so the pipeline removes ticks that jump more than 25% and reverse the next day, and it logs how many it removed.
 - **Zero cost, zero servers.** GitHub Actions is free for public repos, every data source is key-less, and the AI uses a free tier with one call a day.
@@ -82,6 +87,8 @@ Everything lives in [`brief/config.py`](brief/config.py): the tickers, news quer
 | `brief/fetch.py` | Data collection with retries and bad-tick cleaning |
 | `brief/analyse.py` | Snapshot, change maths, history |
 | `brief/ai.py` | AI analyst prompt, provider choice, rule-based fallback |
+| `brief/factcheck.py` | Claim-level fact-check: numbers tied to indicators, direction vs. data, attribution |
+| `tests/test_factcheck.py` | Regression tests built from the real 3 Dec 2026 brief (run before every brief) |
 | `brief/excel.py` | Workbook builder (openpyxl) |
 | `brief/main.py` | Orchestration, Markdown brief, optional email |
 | `.github/workflows/brief.yml` | Weekday schedule and commit-back |

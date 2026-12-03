@@ -69,3 +69,14 @@ def fmt_change(c, kind):
     if c is None:
         return "n/a"
     return f"{c:+.2f} pp" if kind == "yield" else f"{c * 100:+.1f}%"
+
+
+def fmt_value(v, unit):
+    """Human-readable level: thousands separators, ZAc shown in rand, FX to 4 decimals."""
+    if unit == "ZAc":
+        return f"R{v / 100:,.2f} ({v:,.0f}c)"
+    if unit.startswith("R per"):
+        return f"{v:,.4f} {unit}"
+    if abs(v) >= 1000:
+        return f"{v:,.0f} {unit}"
+    return f"{v:,.2f} {unit}"
