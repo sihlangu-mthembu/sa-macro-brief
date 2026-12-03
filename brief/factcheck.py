@@ -77,8 +77,8 @@ def _period(text):
 
 def _direction(text):
     t = text.lower()
-    up = bool(re.search(rf"\b(?:{UP})", t))
-    down = bool(re.search(rf"\b(?:{DOWN})", t))
+    up = bool(re.search(rf"\b(?:{UP})\b", t))
+    down = bool(re.search(rf"\b(?:{DOWN})\b", t))
     return 1 if up and not down else -1 if down and not up else 0
 
 
@@ -187,8 +187,8 @@ class Checker:
             if keys:
                 d = _nearest_direction(c)
                 subject = subject or keys
-            elif subject:
-                keys, d = subject, _direction(c)
+            elif subject and _nums(c):                     # ", up 0.3% on the day" refers back to the subject;
+                keys, d = subject, _direction(c)           # ", lowering costs" (no figure) does not
             else:
                 continue
             if d == 0:

@@ -41,6 +41,7 @@ def test_period_and_subject_from_live_run():
     assert c.check("Exporters benefit from a stronger dollar") is not None                     # dollar weaker on the day
     assert c.check("Exporters benefit from a stronger dollar this month") is None
     assert c.check("The rand weakens against the dollar this month") is None
+    assert c.check("Importers benefit from a stronger rand, lowering foreign-currency costs for fuel and inputs") is None
 
 
 def test_attributed_headline_claims():
