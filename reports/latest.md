@@ -1,33 +1,37 @@
 # SA Macro & Markets Brief: Thursday 03 December 2026
 
-**JSE Top 40 (Satrix 40 ETF) closed at R102.99, up 0.4% on the day**
+**Rand strengthens on the day as JSE Top 40 nudges higher**
 
 ### What moved
-- JSE Top 40 (Satrix 40 ETF) closed at R102.99, up 0.4% on the day
-- Copper rose to $5.65/lb, up 1.2% on the day
-- Brent crude fell to $91.19/bbl, down 4.3% on the day
+- USD/ZAR fell 0.6% on the day to 17.3052 R/$, indicating a stronger rand
+- Rand mirrored the move, stronger 1‐day
+- JSE Top 40 (Satrix 40 ETF) rose 0.4% on the day to 102.99 R
+- Brent crude slipped 4.3% on the day to $91.21/bbl
 
 ### So what for business
-- Miners see a modest copper price lift, supporting revenue, but lower Brent pressures coal exporters
-- Deal teams note stable SARB policy rate at 7.25%, keeping financing costs unchanged
+- Importers benefit from a stronger rand lowering the cost of dollar‐priced inputs
+- Exporters face tighter margins as a stronger rand reduces rand earnings per dollar
+- Miners see mixed signals: metal prices are softer month‐on‐month while the rand’s strength may dampen export gains
+- Borrowers see no immediate rate change; SARB policy rate remains at 7.25 %
+- Deal teams may find lower foreign‐exchange risk but must watch commodity price trends
 
 ### Watch
-- Potential fuel levy increase could raise transport costs
-- Eskom’s technical partnership with NTPC may affect power reliability for miners
-- JSE’s SME support programme could boost small‐cap activity
+- Eskom’s technical partnership with NTPC could affect power reliability – see headlines 0 and 7
+- Potential fuel levy increase could raise transport costs – see headline 9
+- Current‐account balance improvement may support rand – see headline 3
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.3083 R per $ | 03 Dec | -0.6% | -1.3% | +4.3% | +4.4% | +1.3% |
-| EUR/ZAR | 18.7549 R per € | 03 Dec | -0.8% | -2.5% | +0.9% | -3.8% | -5.7% |
-| GBP/ZAR | 22.4787 R per £ | 03 Dec | -0.9% | -2.3% | +1.0% | +0.7% | -0.6% |
+| USD/ZAR (up = weaker rand) | 17.3052 R per $ | 03 Dec | -0.6% | -1.4% | +4.2% | +4.3% | +1.2% |
+| EUR/ZAR | 18.7522 R per € | 03 Dec | -0.9% | -2.5% | +0.9% | -3.8% | -5.7% |
+| GBP/ZAR | 22.4772 R per £ | 03 Dec | -0.9% | -2.3% | +1.0% | +0.7% | -0.6% |
 | JSE Top 40 (Satrix 40 ETF) | R102.99 (10,299c) | 03 Dec | +0.4% | +3.7% | +1.7% | -5.1% | -1.3% |
 | S&P 500 | 7,401 points | 02 Dec | -0.0% | +3.0% | -1.9% | +8.1% | +8.4% |
 | Emerging markets (MSCI EM ETF) | 59.96 $ | 02 Dec | -0.8% | +6.3% | -1.9% | +9.6% | +10.4% |
-| Gold | 3,766 $/oz | 03 Dec | +2.4% | +6.5% | -4.4% | -13.2% | -11.0% |
-| Platinum | 1,348 $/oz | 03 Dec | +1.9% | +8.6% | -5.9% | -33.7% | -18.6% |
-| Brent crude | 91.19 $/bbl | 03 Dec | -4.3% | -3.6% | -12.0% | +49.9% | +45.5% |
+| Gold | 3,768 $/oz | 03 Dec | +2.4% | +6.6% | -4.4% | -13.2% | -11.0% |
+| Platinum | 1,350 $/oz | 03 Dec | +2.0% | +8.7% | -5.8% | -33.7% | -18.5% |
+| Brent crude | 91.21 $/bbl | 03 Dec | -4.3% | -3.6% | -12.0% | +49.9% | +45.5% |
 | Copper | 5.65 $/lb | 03 Dec | +1.2% | +6.0% | -11.4% | +0.4% | +6.5% |
 | US 10-year Treasury yield | 5.08 % | 02 Dec | +0.02 pp | +0.23 pp | +0.18 pp | +0.91 pp | +0.99 pp |
 
@@ -60,14 +64,4 @@
 - [NTPC to provide technical support to South Africa's Eskom under $10 million deal](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd0hoeU1IOUNKQm1UNGVpVzdDeVVPR0dvMDNIbEJSMVlIVkxKMXctd2g2VHVuMm9ZV2hldmk4cFlwYllYWmFKbzlCZWpaSlZmeHhHWGNtZy1LaS1NdkdrVWFPN3k5RjZ3Tk5YVERZQ3NZcld6UUtrdHpxYnhROEZGbGhZc2RtRDZQMHZCM2lrMVRoZ3RfYWlYRFFFTHc2UXNjdUg1c2FEakxrbEZJZkhuRUhqV2NNMnZOeDNrM0RINGotVVd4TDkxdVJ3T2F1cGZGRy1Dd3N1Nk9sUnppZ1pnME00Z2NRMmdFdl91ay1PcVg5bGFLSGVr0gH8AUFVX3lxTE1yNjJzVGpFOFhzTzFqaG9icm1qQ0RvUW9fd2xaaFdjV19RUm1teTRxN0ppb3IyR29Md0llS3VicUFuTld1akpmWHA1d2lueWJZMDAtbXBZcmlPT3kyMUpUX2t3eXdWRGstc2V4YndDQjhVMkJpcWJaeWpBM0JWbWt1cUZiTDJRcmlyZUVQaWhzamk5ZTJLMnJ5S3o4Q2Q1dzg1RTVEOHhQTjZERm9pVmZjMVBBRm5GSEJYRHVPRVYyMGtVYnAwZWhXNjBZNUY4V3BKbmdiRnpYWHBCUWNpSkk3RF9FTmdkNDBEMkdRQ0NNVWVnRnE1SGo4NHhUNQ?oc=5) (The Times of India)
 - [Top South African economist says he would increase the fuel levy to avoid damaging tax hikes](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQnNMRUVrcDZyZ1JFV0JnOGFaV0JGUjYzWHR6N2V2ejQ1VnlLalRIZnBoSjFlRmVPRWFrTkN4dms0VGR0TkRSTXp1YnBSaWVoZkphdzZSeWNuVUwwNy1BM2dGd24tM05aSUNYSE9Xa3JnTjVXejZzNm02SzNXaTBpc0JrWmE5QW9BeklJYnR4LU94VHhZaGRyZkEtZzJ2eWdWX1JESUNiV2p2SlVnZTJpS1M4TEkzTW5ab21fQUNocG14ak1zVWJzdGFSdE9JWWhWcmZqWg?oc=5) (Daily Investor)
 
-_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 5 line(s) removed (0 unsupported number(s), 5 wrong direction). Not investment advice._
-
-<details><summary>Lines removed by the fact-check</summary>
-
-- ~~USD/ZAR at 17.3083 R/$ slipped 0.6% on the day, indicating a weaker rand~~ (says down for usdzar (1D) but the data moved the other way)
-- ~~Importers face higher dollar costs as the rand weakens, squeezing margins~~ (says up for usdzar (1D) but the data moved the other way)
-- ~~Exporters benefit from a stronger dollar, improving rand earnings on overseas sales~~ (says up for usdzar (1D) but the data moved the other way)
-- ~~Borrowers face unchanged prime rate of 10.75%, but a weaker rand may raise foreign‐currency loan costs~~ (says down for usdzar (1D) but the data moved the other way)
-- ~~Rand weaker as USD/ZAR rises, JSE Top 40 nudges up, copper gains, Brent falls~~ (says down for usdzar (1D) but the data moved the other way)
-
-</details>
+_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: every figure and direction matched the source data. Not investment advice._
