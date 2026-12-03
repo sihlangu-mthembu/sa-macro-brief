@@ -1,64 +1,72 @@
 # SA Macro & Markets Brief: Thursday 03 December 2026
 
-**Rand slips as oil rebounds and gold softens, pressuring imports and miners**
+**USD/ZAR at 17.3057 R/$, down 0.6% on the day indicating a stronger rand but up 4.2% month‐to‐month**
 
 ### What moved
-- USD/ZAR at 17.36 R/$, up 0.3% on the day, indicating a weaker rand
-- Brent crude at $92.59/bbl, down 2.3% on the day but up 52.2% YTD
-- Gold at $3,696/oz, up 1.9% on the day but down 14.9% YTD
+- USD/ZAR at 17.3057 R/$, down 0.6% on the day indicating a stronger rand but up 4.2% month‐to‐month
+- Copper at $5.66/lb, up 1.3% on the day and 6.1% week‐to‐week
+- JSE Top 40 at R102.99, up 0.4% on the day and 3.7% week‐to‐week
+- South Africa's current account moved to a surplus, trade surplus widened (Bloomberg)
 
 ### So what for business
-- Weaker rand raises import costs for fuel and inputs, squeezing margins for import‑dependent firms
-- Higher gold price today offers a short‑term boost to miners, yet YTD decline limits overall earnings
-- Oil price rebound keeps fuel costs elevated despite the daily dip, affecting transport and logistics costs
+- Importers face slightly higher costs as the rand weakens versus the dollar over the month
+- Exporters, especially miners, benefit from a stronger dollar and copper price gains
+- Deal teams should note tighter financing conditions as SARB policy rate sits at 7.25%
+- Borrowers face higher prime rate of 10.75% affecting loan costs
 
 ### Watch
-- US jobs data could further move the rand
-- Oil price trends remain volatile after the rebound
-- Potential petrol price cuts may affect fuel margins
+- Further movements in USD/ZAR could impact import costs and export margins
+- Copper price trends may affect mining profitability and trade balance
+- Any policy shift by SARB on rates (currently 7.25%)
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.36 R per $ | 03 Dec | -0.3% | -1.0% | +4.6% | +4.7% | +1.6% |
-| EUR/ZAR | 18.78 R per € | 03 Dec | -0.7% | -2.3% | +1.1% | -3.6% | -5.6% |
-| GBP/ZAR | 22.51 R per £ | 03 Dec | -0.7% | -2.2% | +1.1% | +0.8% | -0.5% |
-| JSE Top 40 (Satrix 40 ETF) | 1.022e+04 ZAc | 01 Dec | +0.5% | +2.9% | +1.8% | -5.8% | -2.4% |
+| USD/ZAR (up = weaker rand) | 17.3057 R per $ | 03 Dec | -0.6% | -1.4% | +4.2% | +4.3% | +1.2% |
+| EUR/ZAR | 18.7486 R per € | 03 Dec | -0.9% | -2.5% | +0.9% | -3.8% | -5.7% |
+| GBP/ZAR | 22.4721 R per £ | 03 Dec | -0.9% | -2.3% | +1.0% | +0.6% | -0.6% |
+| JSE Top 40 (Satrix 40 ETF) | R102.99 (10,299c) | 03 Dec | +0.4% | +3.7% | +1.7% | -5.1% | -1.3% |
 | S&P 500 | 7,401 points | 02 Dec | -0.0% | +3.0% | -1.9% | +8.1% | +8.4% |
 | Emerging markets (MSCI EM ETF) | 59.96 $ | 02 Dec | -0.8% | +6.3% | -1.9% | +9.6% | +10.4% |
-| Gold | 3,696 $/oz | 02 Dec | +1.9% | +4.5% | -6.9% | -14.9% | -12.4% |
-| Platinum | 1,347 $/oz | 02 Dec | +4.1% | +8.5% | -7.7% | -33.8% | -18.0% |
-| Brent crude | 92.59 $/bbl | 02 Dec | -2.3% | -2.1% | -11.6% | +52.2% | +48.3% |
-| Copper | 5.699 $/lb | 02 Dec | +3.5% | +6.9% | -12.9% | +1.2% | +10.4% |
-| US 10-year Treasury yield | 5.076 % | 02 Dec | +0.02 pp | +0.23 pp | +0.18 pp | +0.91 pp | +0.99 pp |
+| Gold | 3,759 $/oz | 03 Dec | +2.2% | +6.3% | -4.6% | -13.4% | -11.2% |
+| Platinum | 1,348 $/oz | 03 Dec | +1.9% | +8.5% | -5.9% | -33.8% | -18.7% |
+| Brent crude | 91.13 $/bbl | 03 Dec | -4.4% | -3.7% | -12.0% | +49.8% | +45.4% |
+| Copper | 5.66 $/lb | 03 Dec | +1.3% | +6.1% | -11.3% | +0.5% | +6.6% |
+| US 10-year Treasury yield | 5.08 % | 02 Dec | +0.02 pp | +0.23 pp | +0.18 pp | +0.91 pp | +0.99 pp |
 
 ### SARB indicators
 | Indicator | Value | As of |
 |---|---:|---|
 | CPI | 5.2 | 2026-10-31 |
 | PPI | 8.1238 | 2026-10-31 |
-| SARB Policy Rate | 7.25 | 2026-12-02 |
-| Prime lending rate | 10.75 | 2026-12-02 |
-| 8.00% 2030 (R2030) (closing yields) | 8 | 2026-12-01 |
-| 6.25% 2036 (R209) (closing yields) | 8.715 | 2026-12-01 |
-| Sabor | 7.242 | 2026-12-01 |
-| Zaronia | 7.113 | 2026-12-01 |
-| Rand per US Dollar | 17.4166 | 2026-12-02 |
-| Rand per British Pound | 22.6808 | 2026-12-02 |
-| Rand per Euro | 18.9197 | 2026-12-02 |
-| Rand per Japanese Yen | 0.1082 | 2026-12-02 |
-| Nominal effective exchange rate | 96.0769 | 2026-12-02 |
+| SARB Policy Rate | 7.25 | 2026-12-03 |
+| Prime lending rate | 10.75 | 2026-12-03 |
+| 8.00% 2030 (R2030) (closing yields) | 8.02 | 2026-12-02 |
+| 6.25% 2036 (R209) (closing yields) | 8.75 | 2026-12-02 |
+| Sabor | 7.25 | 2026-12-02 |
+| Zaronia | 7.104 | 2026-12-02 |
+| Rand per US Dollar | 17.4059 | 2026-12-03 |
+| Rand per British Pound | 22.5729 | 2026-12-03 |
+| Rand per Euro | 18.8262 | 2026-12-03 |
+| Rand per Japanese Yen | 0.1082 | 2026-12-03 |
+| Nominal effective exchange rate | 96.263 | 2026-12-03 |
 
 ### Headlines
-- [Should I move my PPS profit-share investment to a taxable but higher-growth option?](https://www.moneyweb.co.za/qa/should-i-move-my-pps-profit-share-investment-to-a-taxable-but-higher-growth-option/) (Moneyweb)
-- [JSE expands SME support programme to help 24 businesses access funding and new markets](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnpkd2t2a2ZjRGpvUk43S0F5QU15eGRBRGlXYXRrdlZCNms2R1Z1VzRMN3RHRmtXbEpJOVFwc3FTbDR0anRCaE9GYnMtVlZjb09oRW9FcThVNkdDbUpWd1VaSW5xVE10V041cGVQSTRrQkRLSU9wS0dxOWZ1NldSZi11V3MyMU1lN2pXOTFFUFFfYmlqMmFKVktkUXVPaU1GVUQwSUN1bDRYWWh2NkNLcDk2Tk5jRjVNbndzMDl5Ym1XNzk3a0dZSQ?oc=5) (thenational.co.za)
-- [NTPC signs technical services agreement with Eskom in South Africa](https://news.google.com/rss/articles/CBMitgFBVV95cUxORE1STVh2S2NYOEx0YS14NzBYcTAweklhMV9QZnR0VDFEbWlrd2lkUG1WLUMzVmhwTnE3a0tZUnVzd05HZGpWUkV3cmZLVmNENnZFQUc1dlZrc2Z5TGVwdlFmOEFrVzRjRWdORnNaZ21LcHJXcEVzTS1wSXpCX0doZjBqbU5RTDNOeVVTVFZ5U0JFMV84cVZGeTV4Xy1RSDVxWktSNFdrVXdZQ0lnYm1tdVFFUHpfUQ?oc=5) (scanx.trade)
-- [Daily Lotto results: Wednesday, December 2, 2026 winning numbers | South Africa](https://news.google.com/rss/articles/CBMif0FVX3lxTE5PQThVZ3k1RXFiWk4xQVdneHk4V05mQ0JWYnhzRktQVWd3VHExN3JSczBESFI4VnA0Y2U0THFnTHNPeE5CbTRUVWpwZENvaGctMkNMamlrRE5lYldYcDhQeC1yNzVZYU5FUkxvLWlWTDBMQjNwNENMSVRob1RNX0E?oc=5) (NOWinSA)
-- [Behind Eskom’s coal contracts lie costly commitments that could undermine the energy transition](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVVpMlRjNmRJalA4NnJvQmxENWJBY3VySU9rN014aGhWdGlMUkczNlc0TFZQTmpvRlY0aTRPMGxHUzhrc3lpYmNDVG5YSHVia1haekdDRUVuakh5N0w1bmhVY1VQdkR0cnpzZ0pMQm04OXc1alZXV2FJMkxxX1YyY1FzWjBKaW9HTWZIZ0p0VnNzQ1BRWlBWZTFaOVNzZVBVd1VuS2Y5ZG9IZ1UyZlpuSERrWUdaR3RGVWdpRFk2RTdCUHp4TEExYjU4a1BCbl8xQnVBV21oQlFnZGRXY1hz?oc=5) (Daily Maverick)
-- [From Eskom to the City of Cape Town: Meet the National Energy Award-winners](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZG1NRHRidTloZFJQOTBqaTJzQXBYQjZXZTJGTlZVT3NRYjRjSDZ1OHV3TUJSUkRyOTNhSnVrRVdMYjRQYnNPUkVxTFFlWnhRTlFNRzhaZWFQb25abDRVajFTZjQ0VFhZQ1JZNkJuYlhGZk9uNDRuNEMxWGQtdmY4X29acHJabFRwSnl4VXlnVTZXMnV4d2RGN0cwOGRodkdjdkJsQWNCUGhzTW1weEZIbDFBaEtYemFFRjdZ?oc=5) (Bizcommunity)
-- [NTPC signs technical services agreement with South Africa’s ESKOM](https://news.google.com/rss/articles/CBMingFBVV95cUxOR3pZRXd4UUlTN2NiclFUaGIxNFJtTEZlaUhzRFNLS004UzJCalF1MmV2cFJQX3pDQ0J1cUhuX0JNdHMtNURJckFQLURzQlpVeVVZNC1jdkJ6dXEtVXFKdnJjd1g3M3BTNWNSVnk3ZVR5ZXlWYlVRZUxVMnlETWwtUWRrTEZ3Q2M4b0dwcU1ic2t3U2tKRktiV256cE0yd9IBqwFBVV95cUxQS05DSXBZVGpCNEZHZzA1RnhzNnB2QWt4c1JxVmR3VWN0MXNlX01vcE02RTl0b29LRVJBWnY0eGtoMmN1MERJMEUxQS03eW0xdGNpdEM1NUotdGRkbGRzRmpYYVVHeldhbEJOc1NXeFdzdVFjSTZaMGp6Z1lPXzM1WnR4cENvbl9nemlsbHZhYUR0NDNrMTdZZ1JEaEhKX01UOGN5LWVwN2p0blE?oc=5) (PSU Watch)
-- [The electrical engineer who worked at Eskom and Transnet and now owns one of South Africa’s busiest fish and chips chains](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPN0N4SDZ2WHJnWVc3Tm4tcm91X1R3cTd1blRETEZSNl9zZ1ZNakJjTlB5bHVqVkJCVThJUkFlVUVjUDFqT3BrU19DYkpodGtucld2bk5wdTNPZC1QWHlHTlg4Q0pIQlVaSzVSV2EtUmhLLVkxZjV0b2NsczNuWS0zYlB1Uy1RdXZTZ3VsU3h3aVg5OEZ0UlNKZ0lldVFCXzRvSThBb0pqU3pKRnU4YmY2Mm01Q3pFTlNwOHVXZGhxeEJkV29Na0xFUjM2UTBHSVlUT2ZYNXQxN09UR2lEbGdpYXFVZWhWNW5WTVdNZmJxNG1OQzV5WHc?oc=5) (Daily Investor)
-- [Toyota South Africa Motors leads South African market with 21.9% share in November](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVW9laHJBM2x4YVZHOG5oMG1UTERFVjhsdTQ1WFRWWEJuZ0hOMngtNjMwQ2VGb25ZSm5uZXNfOWpTZjJFUEdzSFNQek5rb3lVWTktMTZEZmd5UVgzVDl3djBoTmVobkZqQWtMSXoyckpPWHBGVWdiLUVzbnBYQUVKVlhKdDl0eURERVhpSjhYYXh6Sjh0MkIwQ2NRVHYyUWZCcU1FMzJHelVFeTNwc1NsQ0ZkRVNSUW96WXRr?oc=5) (Novus Press Bulletin)
-- [South African mining giant ups bid to R486 billion for Australia’s biggest gold miner](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaU52UWdSX09sSkRHYWRlbm9aWFA4b1ZGLTNmNjE2ei1OSldPaFpCZVkwX2V2M01zT3QtVm1ZSWhWRUlkeFNENmJwM1ZLREFKU2pjZy0zSHN1R2hRMUNyVnVrTFk4cklXMGotUzFLM2Jtc2RuQXNvQkVvejBUempmOEttaHhRMld5b0ZhMmVKYXFVa1VuOFFhMGNpRC1FZXUtOC1tTjY1eXliYVFBOGNqdXh3b3dnejRqYWt4U2hTa29jZm8?oc=5) (Daily Investor)
+- [NTPC Signs Technical Services Agreement With South Africa’s ESKOM To Strengthen Power Generation Operations](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSTgtTVRtUUx5YklvU3dZMEZ1MWJ6UkUwbllkQWV1WWFreUpGWFBqZFhGMVhkN2tpa1pWalhqTm9WZXhaem5obFBBcFlLS09rcmVrTkFKUG5NLWZqTUd5WUo0c1lKMzhKaDg3cG0zMGVxMm92dDg4dXlCaUxuTVZ1Y0YwRW1lQ0phel9TVXhLdlRjcVBONGFQUmZqQVZfdm5Tcnc3TDBkYktoNGhfdk96eV9qQXpoX0NOMTNUUjh0X1J2YmQyQmR4dXp0eDZrakpzaWwyY3pOX3pVQjg?oc=5) (SolarQuarter)
+- [Big upgrade for Eskom after raking in R25 billion profit](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWVmVklrYnFwRjV3Y2JCMWtfaUVZemdFa2tpeWlWNEhWUUpSU3NHR0RtbDBHMUJ3SDBUUWRuWDVJSFFvS291Nkg2V01naFFoTWVVdUtCazBGNmFCOU9Mb1VXbk9SN2xQeUtOSXNER01qUWVXbHhYQWtHRUFDMFREdkJ5MjZoTVd2TGIwRmwwSElhVkdUNEVuU0VRY0RXTnlES2Z3TEx0N3k?oc=5) (BusinessTech)
+- [South African Mortgages: SARB Review and House Prices](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHRlNjBwYXp1VHctUkdkX1UzRjhlLWVGcmdMLVhTVnRxV1BSRGp1VXBteFNWOTBUVm9iT0YzSW5PM3dERHFNYTA4YTloQldLdTJoN2dHSEN1enZlU2k1TzRXMklkUGhiT0NWZVdXZUNRenhPLXA3R3BUNTdTRGM0SEMyaTB3c0otSWxNdUlnanR1elc1MXUxR0tBbG1MMDYzSDE0VFN1QVplQQ?oc=5) (businessnewssouthafrica.co.za)
+- [Eskom’s financial numbers tell a different story about its recovery](https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTljOEh5Qzhna2lfeGstdkNla09wY1VwbmFtQ1lGQzVTdkFiVXhwQUN6NjJEeXFpSFplOFJVbDJxZ2ZZQ2dTcXR0SW1BUV9WZWM1QW56Qy1NT21NdjhTZXR2Y2ozWlFTbWZjdjRkZGhDZS01a2RrWVc1SlBjX1JNQ3REeVA3Ulc2a0xySXNVQ1N4cjBDYXdZcUdlbTE1dloxWnQzQ0N3SXBIcWJraDU2a21fS2JSc28?oc=5) (South African Daily)
+- [South Africa Current Account Balanced, Trade Surplus Widens](https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlhuZHlEdkVtRWVGbWtWUS1QMDR1MlozdUNsa0tuTGhmZWlpb3V0c2N6V2hpUHVKQ2ZJUGpKMkVnWGR5WG5QUmdEUUZvaEhEYVdwSmlhUnVSQ1R5UUdmUWV1MGd0RVFjQjNPMU1DUDBfWEROa291RVRFMFR4MHE0a2tLQU1wWGNMeUwwQnk3aERVSjZBTEVvc2d4RVFmS2pZLWF5MUdqR3ZPZkY1cjV4bGxTR1U0UQ?oc=5) (Bloomberg.com)
+- [Copper advances for third day as AI trade regains momentum](https://www.moneyweb.co.za/mineweb/copper-advances-for-third-day-as-ai-trade-regains-momentum/) (Moneyweb)
+- [South African rand little changed before PMI, current account data](https://news.google.com/rss/articles/CBMingFBVV95cUxNN2NrUWhWR3NwU09RTTliaENzbWJMNGc5bFlEY0ZTQ3ZVcHZOeVYwUEhtLUc3TjNJSUVTalQ5OEZzY0RnR05obS1WVDAxcEw5NUU4dmZBWlJvdFJueV9vWnVLV21wc1ZiZkRMMzRSNHVla0l5eDl0b1ZJbC1oSm42RnkxZk4ydFZGZENxSGdGamFFYlFCQWl0ZFB1WFJjQQ?oc=5) (CNBC Africa)
+- [South Africa's Eskom Turns to India's NTPC for Power Plant Expertise](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWt5eGN4d0ZJb3VpZ2FGZmVhWElXeG4wN0JGeW5jS1A2UW5wQTJWdmhIOXFvSlQxZTZ5NXlhNmlLVjFIcjZjQWFSclRGY1ZzX3BjTXJlVnhseU4zNGo3eVBRQlFSVEpPcURDRm5Lcmk3ZmNkX3pCNTZsQVl4cTBRREtJZHRVU1V2Nk82NnY1WVVvQTBMMEhia3I0RF9xSVRKcU12U0NieU5YMnBE?oc=5) (Industry Odisha)
+- [South Africa to pay R2.09bn interest on inflation-linked bond](https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmZrQUF5WWFXNkxYY00zY1RTRWE4MnFINklmNm1jUmwzNWo1ZjQtVVdjdFY4b3doRTM0SW9PZFVoNHBpampMeEVNcFBURVpyZlk1RWhuZmlsSEtuUXdjRHkzbG9MMm9RUmNXMGhWTTVSdWUzbkZGSEJpdTc2ZG9heE5sc3g3amJBZFp0SERpNlJNUQ?oc=5) (Windhoek Observer)
+- [NTPC to provide technical support to South Africa's Eskom under $10 million deal](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd0hoeU1IOUNKQm1UNGVpVzdDeVVPR0dvMDNIbEJSMVlIVkxKMXctd2g2VHVuMm9ZV2hldmk4cFlwYllYWmFKbzlCZWpaSlZmeHhHWGNtZy1LaS1NdkdrVWFPN3k5RjZ3Tk5YVERZQ3NZcld6UUtrdHpxYnhROEZGbGhZc2RtRDZQMHZCM2lrMVRoZ3RfYWlYRFFFTHc2UXNjdUg1c2FEakxrbEZJZkhuRUhqV2NNMnZOeDNrM0RINGotVVd4TDkxdVJ3T2F1cGZGRy1Dd3N1Nk9sUnppZ1pnME00Z2NRMmdFdl91ay1PcVg5bGFLSGVr0gH8AUFVX3lxTE1yNjJzVGpFOFhzTzFqaG9icm1qQ0RvUW9fd2xaaFdjV19RUm1teTRxN0ppb3IyR29Md0llS3VicUFuTld1akpmWHA1d2lueWJZMDAtbXBZcmlPT3kyMUpUX2t3eXdWRGstc2V4YndDQjhVMkJpcWJaeWpBM0JWbWt1cUZiTDJRcmlyZUVQaWhzamk5ZTJLMnJ5S3o4Q2Q1dzg1RTVEOHhQTjZERm9pVmZjMVBBRm5GSEJYRHVPRVYyMGtVYnAwZWhXNjBZNUY4V3BKbmdiRnpYWHBCUWNpSkk3RF9FTmdkNDBEMkdRQ0NNVWVnRnE1SGo4NHhUNQ?oc=5) (The Times of India)
 
-_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 unsupported line(s) removed. Not investment advice._
+_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 line(s) removed (0 unsupported number(s), 1 wrong direction). Not investment advice._
+
+<details><summary>Lines removed by the fact-check</summary>
+
+- ~~Rand weaker as USD/ZAR rises, copper rallies and current‐account surplus widens~~ (says down for usdzar (1D) but the data moved the other way)
+
+</details>
