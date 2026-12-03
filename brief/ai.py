@@ -50,6 +50,9 @@ def _facts(snap, sarb, news) -> str:
     for r in snap:
         ch = ", ".join(f"{p} {fmt_change(r['chg'][p], r['kind'])}" for p in r["chg"])
         lines.append(f"- {r['label']}: {fmt_value(r['value'], r['unit'])} on {r['date']:%d %b %Y} ({ch})")
+        if r["key"] == "usdzar":                       # the model kept getting the mirror backwards
+            plain = ", ".join(f"{p} {'STRONGER' if v < 0 else 'WEAKER'}" for p, v in r["chg"].items() if v)
+            lines.append(f"  RAND (mirror of USD/ZAR, already worked out for you): {plain}")
     lines.append("\nSARB INDICATORS:")
     for x in sarb:
         lines.append(f"- {x['name']}: {x['value']:g} (as of {x['date']})")

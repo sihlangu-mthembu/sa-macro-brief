@@ -26,6 +26,7 @@ PERIODS = [  # (regex, period key); first match wins, most specific first
 UP = r"ris(?:e|es|ing)|rose|gain(?:s|ed|ing)?|\bup\b|higher|rall(?:y|ies|ied)|rebound(?:s|ed|ing)?|climb(?:s|ed|ing)?|jump(?:s|ed)?|surg(?:e|es|ed|ing)|firm(?:s|ed|er)|strengthen(?:s|ed|ing)?|stronger|advanc(?:e|es|ed)|recover(?:s|ed|y)?|soar(?:s|ed)?|lift(?:s|ed)?|increas(?:e|es|ed)"
 DOWN = r"fall(?:s|ing)?|fell|drop(?:s|ped)?|slip(?:s|ped)?|\bdown\b|lower|declin(?:e|es|ed|ing)|slid(?:e|es)?|soft(?:en|ens|ened|er)|weak(?:en|ens|ened|er)|eas(?:e|es|ed|ing)|dip(?:s|ped)?|plung(?:e|es|ed)|tumbl(?:e|es|ed)|retreat(?:s|ed)?|shed(?:s)?|los(?:e|es|t)|slump(?:s|ed)?|decreas(?:e|es|ed)"
 ATTRIBUTION = r"according to|\breports?\b|\breported\b|\bsaid\b|\bsays\b|\bheadlines?\b"
+PERIOD_WORDS = {"1D": "on the day", "1W": "this week", "1M": "this month", "YTD": "year to date", "1Y": "over the year"}
 CLAUSE_SPLIT = r"(?<!\d),|,(?!\d{3})|[;:()]|\bas\b|\band\b|\bbut\b|\bwhile\b|\bwhereas\b|\byet\b|\bdespite\b|\bafter\b|\bwith\b|–|—"
 
 # indicator key -> (regex for its names, sign): sign -1 means "this word moves opposite to the series"
@@ -116,6 +117,17 @@ def _named(text):
 
 
 class Checker:
+    def _why(self, key, sign, d, per):
+        """Plain-language reason, e.g. 'says the rand weakened on the day, but USD/ZAR fell 0.6% (rand stronger)'."""
+        r = self.ind[key]
+        ch = r["chg"][per]
+        when = PERIOD_WORDS.get(per, per)
+        move = (f"{ch * 100:+.2f} pp" if r["kind"] == "yield" else f"{ch * 100:+.1f}%")
+        if key == "usdzar":                              # always explain in rand terms
+            return (f"says the rand {'weakened' if d * sign > 0 else 'strengthened'} {when}, but USD/ZAR moved {move} "
+                    f"(rand {'stronger' if ch < 0 else 'weaker'})")
+        return f"says {r['label']} {'rose' if d * sign > 0 else 'fell'} {when}, but it moved {move}"
+
     def __init__(self, snap, sarb, headlines):
         self.ind = {r["key"]: r for r in snap}
         self.sarb = {}
@@ -202,10 +214,9 @@ class Checker:
                     continue                               # flat or unknown: nothing to contradict
                 votes.append((k, (1 if ch > 0 else -1) * sign == d))
             if votes and sum(ok for _, ok in votes) * 2 < len(votes) + (1 if len(votes) > 1 else 0):
-                wrong = ", ".join(k for k, ok in votes if not ok)
                 if re.search(ATTRIBUTION, sentence, re.I) and all(self._headline_says(k, d * sign) for k, sign in keys):
                     continue                               # an attributed news report that a headline backs up
-                return f"says {'up' if d > 0 else 'down'} for {wrong} ({per}) but the data moved the other way"
+                return "; ".join(self._why(k, sign, d, per) for (k, ok), (_, sign) in zip(votes, keys) if not ok)
         return None
 
 
