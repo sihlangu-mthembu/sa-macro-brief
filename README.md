@@ -50,10 +50,9 @@ Yahoo Finance (total-return closes, 11 JSE ETFs)       analytics/ingest.py
 | **AI with healthy scepticism** | The model only sees computed facts. Code removes any sentence whose number isn't in the data, is attached to the wrong thing (fund vs benchmark, wrong asset class), has the wrong sign, says "outperformed" when the fund lagged, or says a limit was breached when it passed. Removed lines are shown in the report with the reason |
 | **Tested against known-good results** | [`tests/test_fund_analytics.py`](tests/test_fund_analytics.py): a hand-worked Brinson-Fachler example, fund returns from drifting weights, BREACH/WARN/PASS on drifted weights, Carino linking, bad-tick cleaning, and 7 commentary-check cases. They run before every report |
 
-**First live run (7 Dec 2026):** 5,379 prices → 22 tables; the controls caught a real one-day bad tick and a missing
+**First live run (7 Dec 2026):** 5,379 prices → 18 lineage-tracked tables; the controls caught a real one-day bad tick and a missing
 price in the free feed; YTD the fund returned 1.89% vs the benchmark's −0.06%; 1-year tracking error 3.3%,
 information ratio 0.41; the offshore mandate limit (28%) was breached on 32 days as weights drifted between rebalances.
-The AI's first draft had numbers it couldn't support in 2 sentences; the check caught and removed them.
 
 **Why SQL in layers:** the transformations are plain SQL files that run unchanged on DuckDB (free, on GitHub Actions)
 and on **Databricks** (Delta tables in Unity Catalog, run through the SQL Statement Execution API). After each
