@@ -1,0 +1,74 @@
+{
+ "engine": "Databricks SQL (serverless warehouse)",
+ "catalog": "workspace.fund_analytics",
+ "tables_built": 17,
+ "reconciliation": [
+  {
+   "table": "gold_performance",
+   "rows_duckdb": 5,
+   "rows_databricks": 5,
+   "rows_matched": 5,
+   "max_abs_difference": 6.661338147750939e-16,
+   "status": "PASS"
+  },
+  {
+   "table": "gold_risk",
+   "rows_duckdb": 2,
+   "rows_databricks": 2,
+   "rows_matched": 2,
+   "max_abs_difference": 3.3306690738754696e-16,
+   "status": "PASS"
+  },
+  {
+   "table": "gold_attribution_monthly",
+   "rows_duckdb": 144,
+   "rows_databricks": 144,
+   "rows_matched": 144,
+   "max_abs_difference": 1.2576745200831851e-17,
+   "status": "PASS"
+  },
+  {
+   "table": "gold_returns_monthly",
+   "rows_duckdb": 24,
+   "rows_databricks": 24,
+   "rows_matched": 24,
+   "max_abs_difference": 2.220446049250313e-16,
+   "status": "PASS"
+  }
+ ],
+ "dq_on_databricks": [
+  {
+   "check_name": "Daily returns reconcile to monthly holdings x weights",
+   "status": "PASS"
+  },
+  {
+   "check_name": "Attribution effects add up to active return",
+   "status": "PASS"
+  },
+  {
+   "check_name": "Extreme daily moves after cleaning",
+   "status": "PASS"
+  },
+  {
+   "check_name": "Weights sum to 100% every day",
+   "status": "PASS"
+  },
+  {
+   "check_name": "Latest price for every holding",
+   "status": "PASS"
+  },
+  {
+   "check_name": "Missing prices filled with last good price",
+   "status": "WARN"
+  },
+  {
+   "check_name": "Stale prices (more than 3 days unchanged by a fill)",
+   "status": "PASS"
+  },
+  {
+   "check_name": "Bad ticks removed",
+   "status": "WARN"
+  }
+ ],
+ "run_at": "2026-12-07T20:22:54Z"
+}
