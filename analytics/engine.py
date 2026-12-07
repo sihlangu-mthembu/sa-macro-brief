@@ -22,7 +22,7 @@ SQL_DIR = Path(__file__).parent / "sql"
 LAKE = Path("lake")
 OUT = Path("reports/fund")
 GOLD_EXPORTS = ["gold_performance", "gold_risk", "gold_attribution_monthly", "gold_attribution_linked",
-                "gold_returns_monthly", "gold_compliance_latest", "gold_compliance_events", "dq_results",
+                "gold_returns_monthly", "gold_compliance_latest", "gold_compliance_events", "dq_results", "dq_exceptions",
                 "gold_holdings_latest", "lineage"]
 
 

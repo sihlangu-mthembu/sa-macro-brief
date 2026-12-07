@@ -37,3 +37,11 @@ UNION ALL
 SELECT 'Extreme daily moves after cleaning', CASE WHEN COUNT(*) = 0 THEN 'PASS' ELSE 'WARN' END, CAST(COUNT(*) AS DOUBLE),
   'instrument-days with a move over 15% (check against news before reporting)'
 FROM silver_returns WHERE ABS(ret) > 0.15;
+
+-- Exception list for analysts: every price that was removed or filled, so it can be checked at source.
+CREATE OR REPLACE TABLE dq_exceptions AS
+SELECT price_date, instrument_id,
+  CASE WHEN is_bad_tick THEN 'Bad tick removed' ELSE 'Missing price filled' END AS issue,
+  raw_close, close AS used_close, stale_days
+FROM silver_prices
+WHERE (is_bad_tick OR is_filled) AND instrument_id <> 'CASH';

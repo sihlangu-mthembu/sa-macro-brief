@@ -232,7 +232,16 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
         ws.cell(i, 3, float(r.measured)).number_format = "0.###E+0" if abs(r.measured) and abs(r.measured) < 1e-3 else "0"
         ws.cell(i, 4, r.detail)
     _status_colours(ws, f"B4:B{3 + len(q)}")
+    ex = engine.df("SELECT * FROM dq_exceptions ORDER BY price_date, instrument_id")
     r0 = 6 + len(q)
+    ws.cell(r0, 1, "Exceptions to check at source").font = Font(bold=True, color=NAVY)
+    _header(ws, r0 + 1, ["Date / instrument", "Issue", "Raw price", "Price used"])
+    for i, r in enumerate(ex.itertuples(), r0 + 2):
+        ws.cell(i, 1, f"{pd.Timestamp(r.price_date).date()} · {r.instrument_id}")
+        ws.cell(i, 2, r.issue)
+        ws.cell(i, 3, None if pd.isna(r.raw_close) else float(r.raw_close))
+        ws.cell(i, 4, float(r.used_close))
+    r0 = r0 + 3 + max(len(ex), 1)
     ws.cell(r0, 1, "Lineage: which code built each table, from what").font = Font(bold=True, color=NAVY)
     ln = engine.df("SELECT * FROM lineage")
     _header(ws, r0 + 1, ["Table", "Built by", "Depends on", "Rows", "Code/data hash"])
