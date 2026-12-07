@@ -53,6 +53,9 @@ Yahoo Finance (total-return closes, 11 JSE ETFs)       analytics/ingest.py
 **First live run (7 Dec 2026):** 5,379 prices → 18 lineage-tracked tables; the controls caught a real one-day bad tick and a missing
 price in the free feed; YTD the fund returned 1.89% vs the benchmark's −0.06%; 1-year tracking error 3.3%,
 information ratio 0.41; the offshore mandate limit (28%) was breached on 32 days as weights drifted between rebalances.
+**On Databricks (Free Edition, serverless SQL warehouse):** the same SQL files built 17 Delta tables in
+`workspace.fund_analytics` in 73 s; 175 performance, risk, monthly-return and attribution rows reconciled with the
+DuckDB run to a largest difference of 6.7 × 10⁻¹⁶ ([`databricks_check.json`](reports/fund/data/databricks_check.json)).
 
 **Why SQL in layers:** the transformations are plain SQL files that run unchanged on DuckDB (free, on GitHub Actions)
 and on **Databricks** (Delta tables in Unity Catalog, run through the SQL Statement Execution API). After each
