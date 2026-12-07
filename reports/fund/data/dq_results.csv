@@ -4,7 +4,7 @@ Bad ticks removed,WARN,1.0,one-day jumps over 25% that reversed next day
 Stale prices (more than 3 days unchanged by a fill),PASS,1.0,longest fill in trading days
 Latest price for every holding,PASS,0.0,holdings priced from an earlier day on the valuation date
 Weights sum to 100% every day,PASS,4.440892098500626e-16,"largest gap from 100% across portfolio and benchmark, start and end of day"
-Daily returns reconcile to monthly holdings x weights,PASS,7.563394355258879e-16,compounded daily fund return vs sum of month-start weight x holding return
-Attribution effects add up to active return,PASS,9.540979117872439e-18,"allocation + selection + interaction vs fund minus benchmark, each month"
+Daily returns reconcile to monthly holdings x weights,PASS,9.367506770274758e-16,compounded daily fund return vs sum of month-start weight x holding return
+Attribution effects add up to active return,PASS,1.1275702593849246e-17,"allocation + selection + interaction vs fund minus benchmark, each month"
 Extreme daily moves after cleaning,PASS,0.0,instrument-days with a move over 15% (check against news before reporting)
-Linked attribution matches YTD and since-inception active return,PASS,2.1163626406917047e-15,Carino-linked effects vs compounded fund minus benchmark
+Linked attribution matches YTD and since-inception active return,PASS,9.853229343548264e-16,Carino-linked effects vs compounded fund minus benchmark
