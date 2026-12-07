@@ -1,8 +1,8 @@
 price_date,limit_id,regime,rule_name,kind,limit_value,exposure,status
 2026-12-07,1,REG28,Offshore assets,max,0.45,0.26524565460203336,PASS
-2026-12-07,7,MANDATE,Cash (fund mandate),min,0.02,0.04996751033967324,PASS
-2026-12-07,5,MANDATE,Offshore assets (fund mandate),max,0.28,0.26524565460203336,PASS
+2026-12-07,2,REG28,Equities (SA + offshore),max,0.75,0.67026059159742,PASS
 2026-12-07,3,REG28,Property,max,0.25,0.049506451183330295,PASS
 2026-12-07,4,REG28,Commodities,max,0.1,0.03106689596211061,PASS
+2026-12-07,5,MANDATE,Offshore assets (fund mandate),max,0.28,0.26524565460203336,PASS
 2026-12-07,6,MANDATE,SA equity (fund mandate),min,0.35,0.4050149369953867,PASS
-2026-12-07,2,REG28,Equities (SA + offshore),max,0.75,0.6702605915974201,PASS
+2026-12-07,7,MANDATE,Cash (fund mandate),min,0.02,0.04996751033967324,PASS

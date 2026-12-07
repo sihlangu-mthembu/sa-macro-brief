@@ -2,21 +2,37 @@
  "month": "November 2026",
  "source": "AI (openai/gpt-oss-120b via Groq), checked by code",
  "commentary": {
-  "headline": "Demo Balanced Fund outperformed its benchmark in November 2026 and YTD.",
+  "headline": "Demo Balanced Fund outperformed its benchmark in November and year\u2011to\u2011date.",
   "performance": [
-   "In November 2026 the fund returned 0.71% versus the benchmark 0.53%, giving an active return of +0.18 percentage points.",
-   "Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering an active return of +1.86 percentage points."
+   "In November 2026 the fund returned 0.71% versus the benchmark\u2019s 0.53%, delivering an active return of +0.18 percentage points.",
+   "Year to date the fund returned 1.70% against a benchmark decline of -0.16%, generating an active return of +1.86 percentage points."
   ],
   "attribution": [
-   "In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13), SA equity added +0.08 (allocation -0.04, selection +0.13) and SA property added +0.09 (selection +0.09).",
-   "Commodities detracted -0.12 (allocation -0.12) and offshore equity detracted -0.02 (allocation +0.01, selection -0.02)."
+   "In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13) and SA equity contributed +0.08 points (allocation -0.04, selection +0.13), while SA property added +0.09 points via selection.",
+   "Offshore equity detracted -0.02 points (allocation +0.01, selection -0.02) and commodities detracted -0.12 points through allocation.",
+   ""
   ],
   "risk_and_compliance": [
-   "Tracking error (1 year annualised) was 3.26% and maximum drawdown (1 year) was -7.04%; all Regulation 28 and mandate limits are within limits (PASS)."
+   "The 1\u2011year annualised tracking error is 3.26% and the maximum drawdown over the same period is -7.04%.",
+   "All Regulation\u202f28 and mandate limits are within bounds, with offshore assets at 26.97% of a 45% cap and SA equity at 40.33% above its 35% minimum."
   ]
  },
  "removed": [],
  "compliance": [
+  {
+   "rule_name": "Offshore assets",
+   "kind": "max",
+   "status": "PASS",
+   "exposure": 0.2697066854632125,
+   "limit_value": 0.45
+  },
+  {
+   "rule_name": "Equities (SA + offshore)",
+   "kind": "max",
+   "status": "PASS",
+   "exposure": 0.6730167198527379,
+   "limit_value": 0.75
+  },
   {
    "rule_name": "Property",
    "kind": "max",
@@ -32,6 +48,13 @@
    "limit_value": 0.1
   },
   {
+   "rule_name": "Offshore assets (fund mandate)",
+   "kind": "max",
+   "status": "PASS",
+   "exposure": 0.2697066854632125,
+   "limit_value": 0.28
+  },
+  {
    "rule_name": "SA equity (fund mandate)",
    "kind": "min",
    "status": "PASS",
@@ -39,32 +62,11 @@
    "limit_value": 0.35
   },
   {
-   "rule_name": "Equities (SA + offshore)",
-   "kind": "max",
-   "status": "PASS",
-   "exposure": 0.6730167198527379,
-   "limit_value": 0.75
-  },
-  {
-   "rule_name": "Offshore assets",
-   "kind": "max",
-   "status": "PASS",
-   "exposure": 0.2697066854632125,
-   "limit_value": 0.45
-  },
-  {
    "rule_name": "Cash (fund mandate)",
    "kind": "min",
    "status": "PASS",
    "exposure": 0.04992347473234165,
    "limit_value": 0.02
-  },
-  {
-   "rule_name": "Offshore assets (fund mandate)",
-   "kind": "max",
-   "status": "PASS",
-   "exposure": 0.2697066854632125,
-   "limit_value": 0.28
   }
  ]
 }

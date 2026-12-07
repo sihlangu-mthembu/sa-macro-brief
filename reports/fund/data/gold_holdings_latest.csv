@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.0498008780546195
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.14939767286284622
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09829822617192312
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.049506451183330295
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.03106689596211061
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26524565460203336
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04996751033967324
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14624782083138607
 portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.1604688899920775
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.049984227948149926
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09829822617192312
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14624782083138607
 benchmark,STX40,Satrix 40,SA equity,0.45,0.45267631784464374
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05001113475730046
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.049506451183330295
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.049984227948149926
 benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.2193078878414718
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.0498008780546195
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26524565460203336
 benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.22802043160843416
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.03106689596211061
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05001113475730046
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.14939767286284622
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04996751033967324
