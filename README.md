@@ -16,6 +16,51 @@ Click the image to play it on GitHub, or [download it](https://github.com/sihlan
 
 ---
 
+## 🆕 Fund analytics: an automated monthly fund report you can audit
+
+A second pipeline ([`analytics/`](analytics/)) runs every weekday at 06:40 and produces a client-style report for a
+demo **Regulation 28 balanced fund** built from JSE-listed ETFs (Satrix, CoreShares, NewGold) against a composite
+benchmark: performance, risk, attribution, compliance, data quality and lineage, with AI-drafted commentary
+that code checks sentence by sentence.
+
+📥 **Latest report:** [`reports/fund/latest.xlsx`](reports/fund/latest.xlsx) · 📄 [`reports/fund/latest.md`](reports/fund/latest.md) · 🗃 gold tables for Power BI: [`reports/fund/data/`](reports/fund/data/)
+
+```
+Yahoo Finance (total-return closes, 11 JSE ETFs)       analytics/ingest.py
+   ▼  BRONZE  raw prices as received + manifest (source, rows, SHA-256)
+   ▼  SILVER  JSE calendar, bad ticks removed, gaps filled and flagged, daily returns      sql/10, 20
+   ▼  GOLD    drifting daily weights, fund vs benchmark returns, monthly asset-class      sql/30-60
+              returns, Brinson-Fachler attribution, performance by period, ex-post risk,
+              Reg 28 + mandate compliance on every day's weights
+   ▼  CONTROLS 9 data-quality checks; any FAIL stops the report going out                   sql/90
+   ▼  Carino linking of attribution over YTD and since inception; lineage table             engine.py
+   ▼  AI commentary (Groq / Gemini), every number and claim checked against gold            commentary.py
+   ▼  Excel client report (formulas, chart, status colours) + Markdown + CSV gold tables    report.py
+   ▼  Same SQL on Databricks (serverless SQL warehouse), reconciled against DuckDB           databricks.py
+```
+
+| What a performance & risk team needs | How it's done here |
+|---|---|
+| **Performance** | Daily returns from start-of-day weights that drift between month-start rebalances; MTD, QTD, YTD, 1 year, since inception |
+| **Attribution** | Brinson-Fachler (allocation, selection, interaction) by asset class each month; Carino-linked over longer periods so effects add up exactly to the compounded active return |
+| **Risk** | Volatility, tracking error, information ratio, beta, 1-day 95% historical VaR, maximum drawdown |
+| **Compliance** | Regulation 28 (offshore 45%, equities 75%, property 25%, commodities 10%) and tighter mandate limits (e.g. offshore ≤ 28%, SA equity ≥ 35%) checked daily: PASS / WARN / BREACH, plus a history of every warning and breach |
+| **Data quality** | Missing and stale prices, one-day bad ticks, weights summing to 100%, daily returns reconciling to monthly holdings × weights, attribution adding up, extreme moves |
+| **Lineage & audit trail** | Every gold table lists the SQL file that built it, its inputs, row count and code hash; each run records source, data SHA-256 and git commit |
+| **AI with healthy scepticism** | The model only sees computed facts. Code removes any sentence whose number isn't in the data, is attached to the wrong thing (fund vs benchmark, wrong asset class), has the wrong sign, says "outperformed" when the fund lagged, or says a limit was breached when it passed. Removed lines are shown in the report with the reason |
+| **Tested against known-good results** | [`tests/test_fund_analytics.py`](tests/test_fund_analytics.py): a hand-worked Brinson-Fachler example, fund returns from drifting weights, BREACH/WARN/PASS on drifted weights, Carino linking, bad-tick cleaning, and 7 commentary-check cases. They run before every report |
+
+**First live run (7 Dec 2026):** 5,379 prices → 22 tables; the controls caught a real one-day bad tick and a missing
+price in the free feed; YTD the fund returned 1.89% vs the benchmark's −0.06%; 1-year tracking error 3.3%,
+information ratio 0.41; the offshore mandate limit (28%) was breached on 32 days as weights drifted between rebalances.
+The AI's first draft had numbers it couldn't support in 2 sentences; the check caught and removed them.
+
+**Why SQL in layers:** the transformations are plain SQL files that run unchanged on DuckDB (free, on GitHub Actions)
+and on **Databricks** (Delta tables in Unity Catalog, run through the SQL Statement Execution API). After each
+Databricks run the gold results are compared with DuckDB's to 1e-9, so moving engines can't silently change a number.
+
+*Demo fund for illustration: not a real fund, not investment advice. Cash accrues at an assumed 6.75% a year.*
+
 ## The problem
 Strategy, M&A and finance teams start the day by checking the rand, the JSE, commodities, the SARB's rates and the news, across five or six sites. Each person does it by hand, the numbers end up in slides with no audit trail, and nobody keeps a history.
 
