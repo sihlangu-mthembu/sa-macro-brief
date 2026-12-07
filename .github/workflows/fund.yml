@@ -1,0 +1,51 @@
+name: Fund analytics
+
+# Weekday fund report: JSE prices -> bronze/silver/gold SQL lakehouse -> controls -> AI commentary checked by code
+# -> client workbook. Runs after the 06:15 macro brief.
+on:
+  schedule:
+    - cron: "40 4 * * 1-5"   # 06:40 SAST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["analytics/**", "tests/test_fund_analytics.py", ".github/workflows/fund.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fund
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+      DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt pytest
+      - name: Known-good tests (attribution, compliance, cleaning, commentary checks)
+        run: python -m pytest -q tests/test_fund_analytics.py
+      - name: Build the fund report
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m analytics.main
+      - name: Same SQL on Databricks (when its secrets are set)
+        if: env.DATABRICKS_TOKEN != ''
+        run: python -m analytics.databricks
+      - name: Save the report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/fund
+          git commit -m "Fund report $(TZ=Africa/Johannesburg date +%Y-%m-%d)" || echo "Nothing new"
+          git pull --rebase --autostash
+          git push
+      - uses: actions/upload-artifact@v4
+        with: { name: fund-report, path: "reports/fund/latest.xlsx", retention-days: 30 }

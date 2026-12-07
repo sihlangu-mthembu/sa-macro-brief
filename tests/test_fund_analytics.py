@@ -1,0 +1,123 @@
+"""Known-good tests for the fund analytics SQL. Run: python -m pytest tests/test_fund_analytics.py
+
+The attribution test feeds the real SQL a two-asset-class fund whose answer was worked out by hand:
+
+  Fund:      Equity A1 60%, Bonds B 40%      February returns: A1 +10%, A2 +5%, B +2%
+  Benchmark: Equity A2 50%, Bonds B 50%
+  Rp = .6*.10 + .4*.02 = 6.8%    Rb = .5*.05 + .5*.02 = 3.5%    active = 3.3%
+  Equity:  allocation (.6-.5)*(.05-.035) = 0.15%   selection .5*(.10-.05) = 2.5%   interaction .1*.05 = 0.5%
+  Bonds:   allocation (.4-.5)*(.02-.035) = 0.15%   selection 0                    interaction 0
+  Effects sum: 0.15 + 2.5 + 0.5 + 0.15 = 3.3% = active return
+"""
+import math
+from datetime import date
+
+import pandas as pd
+import pytest
+
+from analytics import engine
+
+
+def tiny_engine(limits=None):
+    e = engine.DuckDB()
+    prices = [(date(2025, 1, 31), "STX40", 100.0), (date(2025, 1, 31), "A1", 100.0), (date(2025, 1, 31), "B", 100.0),
+              (date(2025, 2, 3), "STX40", 105.0), (date(2025, 2, 3), "A1", 110.0), (date(2025, 2, 3), "B", 102.0)]
+    e.put("bronze_prices", pd.DataFrame(prices, columns=["price_date", "instrument_id", "close"]))
+    e.put("ref_instruments", pd.DataFrame([
+        {"instrument_id": "A1", "name": "A1", "ticker": None, "asset_class": "Equity", "reg28_category": "Equity", "is_offshore": False},
+        {"instrument_id": "STX40", "name": "A2", "ticker": None, "asset_class": "Equity", "reg28_category": "Equity", "is_offshore": False},
+        {"instrument_id": "B", "name": "B", "ticker": None, "asset_class": "Bonds", "reg28_category": "Debt", "is_offshore": False}]))
+    e.put("ref_weights", pd.DataFrame([("portfolio", "A1", .6), ("portfolio", "B", .4), ("benchmark", "STX40", .5),
+                                       ("benchmark", "B", .5)], columns=["side", "instrument_id", "target_weight"]))
+    e.put("ref_limits", pd.DataFrame(limits or [(1, "REG28", "Equities", "Equity", "max", 0.75, 0.02)],
+                                     columns=["limit_id", "regime", "rule_name", "dimension", "kind", "limit_value", "warn_buffer"]))
+    engine.build(e, inception="2025-01-31")
+    return e
+
+
+def test_brinson_fachler_matches_hand_worked_example():
+    a = tiny_engine().df("SELECT * FROM gold_attribution_monthly WHERE month_start = DATE '2025-02-01'").set_index("asset_class")
+    assert a.rp_total.iloc[0] == pytest.approx(0.068) and a.rb_total.iloc[0] == pytest.approx(0.035)
+    assert a.loc["Equity", "allocation"] == pytest.approx(0.0015)
+    assert a.loc["Equity", "selection"] == pytest.approx(0.025)
+    assert a.loc["Equity", "interaction"] == pytest.approx(0.005)
+    assert a.loc["Bonds", "allocation"] == pytest.approx(0.0015)
+    assert a.loc["Bonds", "selection"] == pytest.approx(0) and a.loc["Bonds", "interaction"] == pytest.approx(0)
+    assert a.total_effect.sum() == pytest.approx(0.033)
+
+
+def test_fund_return_from_daily_weights_matches_hand_calc():
+    r = tiny_engine().df("SELECT * FROM gold_returns_daily WHERE price_date = DATE '2025-02-03'")
+    assert r.port_ret[0] == pytest.approx(0.068) and r.bench_ret[0] == pytest.approx(0.035)
+
+
+def test_compliance_flags_breach_and_warning_on_drifted_weights():
+    # after Feb 3 the fund holds 0.6*1.10 / 1.068 = 61.8% equity
+    lim = [(1, "MANDATE", "Equity max 60%", "Equity", "max", 0.60, 0.02),
+           (2, "MANDATE", "Equity max 63%", "Equity", "max", 0.63, 0.02),
+           (3, "MANDATE", "Equity max 70%", "Equity", "max", 0.70, 0.02)]
+    c = tiny_engine(lim).df("SELECT rule_name, exposure, status FROM gold_compliance_daily WHERE price_date = DATE '2025-02-03'")
+    c = c.set_index("rule_name")
+    assert c.loc["Equity max 60%", "exposure"] == pytest.approx(0.66 / 1.068)
+    assert c.status.to_dict() == {"Equity max 60%": "BREACH", "Equity max 63%": "WARN", "Equity max 70%": "PASS"}
+
+
+def test_carino_linking_adds_up_to_compounded_active_return():
+    m = pd.DataFrame([
+        {"month_start": date(2025, 1, 1), "asset_class": "X", "rp_total": .05, "rb_total": .02, "allocation": .01, "selection": .015, "interaction": .005},
+        {"month_start": date(2025, 2, 1), "asset_class": "X", "rp_total": -.03, "rb_total": .01, "allocation": -.02, "selection": -.01, "interaction": -.01},
+    ])
+    out = engine.carino(m, "2025-01-01")
+    rp, rb = 1.05 * .97 - 1, 1.02 * 1.01 - 1
+    assert out.total_effect.sum() == pytest.approx(rp - rb, abs=1e-14)
+    assert out.active_ret[0] == pytest.approx(rp - rb)
+
+
+def test_bad_tick_removed_and_gap_filled():
+    e = tiny_engine()
+    e.put("bronze_prices", pd.DataFrame(
+        [(date(2025, 1, d), "STX40", 100.0) for d in (27, 28, 29, 30, 31)] +
+        [(date(2025, 1, 27), "A1", 100.0), (date(2025, 1, 28), "A1", 1000.0), (date(2025, 1, 29), "A1", 101.0),
+         (date(2025, 1, 31), "A1", 102.0)] + [(date(2025, 1, d), "B", 100.0) for d in (27, 28, 29, 30, 31)],
+        columns=["price_date", "instrument_id", "close"]))
+    engine.build(e, inception="2025-01-27")
+    p = e.df("SELECT * FROM silver_prices WHERE instrument_id = 'A1' ORDER BY price_date")
+    assert p.is_bad_tick.tolist() == [False, True, False, False, False]
+    assert p.close.tolist() == [100.0, 100.0, 101.0, 101.0, 102.0]       # tick replaced, Jan 30 gap filled
+    assert p.is_filled.tolist() == [False, True, False, True, False]
+
+
+# ------------------------------------------------------------------ commentary fact-check
+from analytics.commentary import check_sentence  # noqa: E402
+
+FACTS = [
+    {"id": "fund_month", "value": 0.0164, "keys": ["fund", "portfolio"], "unit": "%"},
+    {"id": "bench_month", "value": -0.0022, "keys": ["benchmark"], "unit": "%"},
+    {"id": "active_month", "value": 0.0186, "keys": ["active", "fund", "benchmark", "outperform", "lag"], "unit": "pp"},
+    {"id": "active_ytd", "value": -0.1182, "keys": ["active", "fund", "benchmark"], "unit": "pp"},
+    {"id": "total_effect_month_SA equity", "value": -0.0071, "keys": ["sa equity", "equity"], "unit": "pp"},
+    {"id": "te_1y", "value": 0.0312, "keys": ["tracking error"], "unit": "%"},
+]
+
+
+def test_true_sentences_pass():
+    assert check_sentence("In November 2026 the fund returned 1.64% against the benchmark's -0.22%.", FACTS) is None
+    assert check_sentence("Over one year the tracking error was 3.12%.", FACTS) is None
+    assert check_sentence("In November 2026 SA equity detracted 0.71 percentage points.", FACTS) is None
+
+
+def test_invented_number_fails():
+    assert "not in the data" in check_sentence("In November 2026 the fund returned 2.10%.", FACTS)
+
+
+def test_right_number_wrong_label_fails():
+    assert "not for what" in check_sentence("Over one year the tracking error was 1.64%.", FACTS)
+
+
+def test_wrong_direction_fails():
+    assert "lagged" in check_sentence("Year to date the fund outperformed its benchmark.", FACTS)
+    assert "detracted" in check_sentence("In November 2026 SA equity added to returns.", FACTS)
+
+
+def test_wrong_sign_fails():
+    assert "sign" in check_sentence("In November 2026 the fund returned -1.64%.", FACTS)

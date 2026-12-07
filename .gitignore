@@ -3,3 +3,7 @@ __pycache__/
 reports/offline/
 data/offline/
 .venv/
+
+# raw market data stays out of git
+lake/
+__pycache__/
