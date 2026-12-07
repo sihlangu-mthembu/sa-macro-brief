@@ -23,7 +23,7 @@ LAKE = Path("lake")
 OUT = Path("reports/fund")
 GOLD_EXPORTS = ["gold_performance", "gold_risk", "gold_attribution_monthly", "gold_attribution_linked",
                 "gold_returns_monthly", "gold_compliance_latest", "gold_compliance_events", "dq_results", "dq_exceptions",
-                "gold_holdings_latest", "lineage"]
+                "gold_holdings_latest", "lineage", "gold_index_daily", "gold_compliance_daily"]
 
 
 def ref_frames() -> dict[str, pd.DataFrame]:
