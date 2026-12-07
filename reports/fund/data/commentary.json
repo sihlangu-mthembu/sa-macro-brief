@@ -1,0 +1,71 @@
+{
+ "month": "November 2026",
+ "source": "AI (openai/gpt-oss-120b via Groq), checked by code",
+ "commentary": {
+  "headline": "Demo Balanced Fund outperformed its benchmark in November and YTD.",
+  "performance": [
+   "In November 2026 the fund returned 0.71% versus the benchmark\u2019s 0.53%, delivering an active return of +0.18 percentage points.",
+   "Year to date the fund returned 1.70% against a benchmark decline of -0.16%, giving an active return of +1.86 percentage points."
+  ],
+  "attribution": [],
+  "risk_and_compliance": [
+   "Tracking error over the past year was 3.26% with a maximum drawdown of -7.04%; the fund\u2019s SA equity exposure of 40.33% exceeds its 35% limit but remains within the Regulation\u202f28 pass criteria, and cash exposure of 4.99% exceeds its 2% limit."
+  ]
+ },
+ "removed": [
+  {
+   "section": "attribution",
+   "text": "In November 2026 SA bonds contributed +0.15 percentage points (allocation +0.03, selection +0.13) and SA equity added +0.08 points (allocation -0.04, selection +0.13), while commodities detracted -0.12 points through allocation.",
+   "reason": "says sa equity detracted, but it added"
+  },
+  {
+   "section": "attribution",
+   "text": "Year to date SA equity was the biggest positive driver with a total contribution of +1.03 percentage points (allocation +0.30, selection +0.83), offshore equity added +0.66 points (allocation +0.50, selection +0.14), and SA property detracted -0.02 points.",
+   "reason": "says offshore equity detracted, but it added"
+  }
+ ],
+ "compliance": [
+  {
+   "rule_name": "Offshore assets (fund mandate)",
+   "status": "PASS",
+   "exposure": 0.2697066854632125,
+   "limit_value": 0.28
+  },
+  {
+   "rule_name": "SA equity (fund mandate)",
+   "status": "PASS",
+   "exposure": 0.40331003438952545,
+   "limit_value": 0.35
+  },
+  {
+   "rule_name": "Property",
+   "status": "PASS",
+   "exposure": 0.04992327065561029,
+   "limit_value": 0.25
+  },
+  {
+   "rule_name": "Commodities",
+   "status": "PASS",
+   "exposure": 0.028801347047117367,
+   "limit_value": 0.1
+  },
+  {
+   "rule_name": "Offshore assets",
+   "status": "PASS",
+   "exposure": 0.2697066854632125,
+   "limit_value": 0.45
+  },
+  {
+   "rule_name": "Cash (fund mandate)",
+   "status": "PASS",
+   "exposure": 0.04992347473234165,
+   "limit_value": 0.02
+  },
+  {
+   "rule_name": "Equities (SA + offshore)",
+   "status": "PASS",
+   "exposure": 0.6730167198527379,
+   "limit_value": 0.75
+  }
+ ]
+}
