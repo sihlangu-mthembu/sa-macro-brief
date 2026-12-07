@@ -70,8 +70,11 @@ class DatabricksSQL:
         cols = [c["name"] for c in r["manifest"]["schema"]["columns"]]
         rows = r.get("result", {}).get("data_array", []) or []
         out = pd.DataFrame(rows, columns=cols)
-        for c in out.columns:
-            out[c] = pd.to_numeric(out[c], errors="ignore")
+        for c in out.columns:  # the API returns every value as text
+            try:
+                out[c] = pd.to_numeric(out[c])
+            except (ValueError, TypeError):
+                pass
         return out
 
 
