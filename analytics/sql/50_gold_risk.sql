@@ -14,13 +14,13 @@ SELECT price_date, port_index, bench_index,
 FROM gold_index_daily;
 
 CREATE OR REPLACE TABLE gold_performance AS
-WITH last AS (SELECT MAX(price_date) AS d FROM gold_returns_daily),
+WITH lastd AS (SELECT MAX(price_date) AS d FROM gold_returns_daily),
 periods AS (
-  SELECT 'MTD' AS period, 1 AS ord, CAST(date_trunc('month', d) AS DATE) AS start_date FROM last
-  UNION ALL SELECT 'QTD', 2, CAST(date_trunc('quarter', d) AS DATE) FROM last
-  UNION ALL SELECT 'YTD', 3, CAST(date_trunc('year', d) AS DATE) FROM last
-  UNION ALL SELECT '1 year', 4, (SELECT MIN(price_date) FROM gold_index_daily WHERE days_back <= 252) FROM last
-  UNION ALL SELECT 'Since inception', 5, (SELECT MIN(price_date) FROM gold_returns_daily) FROM last
+  SELECT 'MTD' AS period, 1 AS ord, CAST(date_trunc('month', d) AS DATE) AS start_date FROM lastd
+  UNION ALL SELECT 'QTD', 2, CAST(date_trunc('quarter', d) AS DATE) FROM lastd
+  UNION ALL SELECT 'YTD', 3, CAST(date_trunc('year', d) AS DATE) FROM lastd
+  UNION ALL SELECT '1 year', 4, (SELECT MIN(price_date) FROM gold_index_daily WHERE days_back <= 252) FROM lastd
+  UNION ALL SELECT 'Since inception', 5, (SELECT MIN(price_date) FROM gold_returns_daily) FROM lastd
 )
 SELECT p.period, p.ord, p.start_date, MAX(r.price_date) AS end_date, COUNT(*) AS days,
   EXP(SUM(LN(1 + r.port_ret))) - 1 AS port_ret,

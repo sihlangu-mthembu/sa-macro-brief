@@ -161,6 +161,8 @@ def verify(draft: dict, facts: list[dict]) -> tuple[dict, list[dict]]:
             continue
         ok = []
         for line in lines:
+            if not str(line or "").strip():
+                continue
             why = check_sentence(str(line), facts)
             (removed.append({"section": section, "text": line, "reason": why}) if why else ok.append(line))
         kept[section] = ok[0] if section == "headline" and ok else ok if section != "headline" else ""
