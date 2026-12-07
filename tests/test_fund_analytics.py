@@ -135,3 +135,8 @@ def test_limit_wording_must_match_status():
                       "label": "SA equity (fund mandate): exposure 40.3% vs minimum 35% (PASS)"}]
     assert "breach" in check_sentence("In November 2026 SA equity of 40.33% exceeds its limit.", facts)
     assert check_sentence("In November 2026 SA equity was 40.33%, above its 35% minimum.".replace("35% ", ""), facts) is None
+
+
+def test_bare_numbers_are_checked_too():
+    assert check_sentence("In November 2026 SA equity detracted (total -0.71).", FACTS) is None
+    assert "not in the data" in check_sentence("In November 2026 SA equity detracted (total -0.93).", FACTS)

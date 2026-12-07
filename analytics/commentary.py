@@ -97,6 +97,8 @@ def facts_for(engine) -> dict:
 
 # ------------------------------------------------------------------ checking
 NUM = re.compile(r"([-+−]?\d+(?:\.\d+)?)\s*(%|percentage points?|pp\b|bps\b|basis points)", re.I)
+# decimals written without a unit, e.g. "(allocation -0.04, selection +0.13)": read as percentage points
+BARE = re.compile(r"(?<![\w.])([-+−]?\d+\.\d+)(?!\s*(?:%|percentage|pp\b|bps\b|basis)|\d)", re.I)
 
 
 def _period_of(sentence: str) -> str:
@@ -110,7 +112,7 @@ def _period_of(sentence: str) -> str:
 def check_sentence(sentence: str, facts: list[dict]) -> str | None:
     """None if the sentence is supported by the facts, otherwise the reason it fails."""
     s = sentence.lower()
-    for raw, unit in NUM.findall(sentence):
+    for raw, unit in NUM.findall(sentence) + [(b, "pp") for b in BARE.findall(sentence)]:
         v = float(raw.replace("−", "-"))
         if unit.lower().startswith(("bps", "basis")):
             v = v / 100
