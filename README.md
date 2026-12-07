@@ -61,6 +61,13 @@ DuckDB run to a largest difference of 6.7 × 10⁻¹⁶ ([`databricks_check.json
 and on **Databricks** (Delta tables in Unity Catalog, run through the SQL Statement Execution API). After each
 Databricks run the gold results are compared with DuckDB's to 1e-9, so moving engines can't silently change a number.
 
+**Excel with VBA and Power Query** ([`excel/`](excel/)): [`Fund report.xlsm`](excel/Fund%20report.xlsm) adds a VBA module
+([`FundReportTools.bas`](excel/FundReportTools.bas)) that re-checks the workbook before release (attribution adds up, weights
+sum to 100%, no failed control, limit breaches counted), writes who checked it and when to a *Release log* sheet, and only
+exports the client PDF ([sample](excel/Fund%20report%20(sample%20PDF%20export).pdf)) if today's checks passed. Five Power Query
+connections load the gold tables straight from this repo. [`build-workbook.ps1`](excel/build-workbook.ps1) builds it all
+through Excel's object model in one run.
+
 *Demo fund for illustration: not a real fund, not investment advice. Cash accrues at an assumed 6.75% a year.*
 
 ## The problem
