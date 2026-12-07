@@ -1,14 +1,14 @@
 # Demo Balanced Fund (Reg 28): November 2026
 
-*Data to 2026-12-07 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261207T182332Z · code 664b8c5*
+*Data to 2026-12-07 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261207T182437Z · code 031ff49*
 
-**Demo Balanced Fund outperformed benchmark in November and YTD**
+**Demo Balanced Fund outperformed its benchmark in November and YTD.**
 
-- In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering a positive active return of +0.18 percentage points.
-- Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering a positive active return of +1.86 percentage points.
-- In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13) and SA equity added +0.08 (allocation -0.04, selection +0.13) while SA property added +0.09 through selection; Offshore equity detracted -0.02 (allocation +0.01, selection -0.02) and Commodities detracted -0.12 through allocation.
-- Year to date SA equity added +1.03 (allocation +0.30, selection +0.83), SA bonds added +0.53 (allocation +0.04, selection +0.54) and Offshore equity added +0.66 (allocation +0.50, selection +0.14) while Commodities detracted -0.35 through allocation and SA property detracted -0.02 through selection.
-- Tracking error (1 yr annualised) is 3.26% and maximum drawdown (1 yr) is -7.04%; all Regulation 28 and mandate limits are within the allowed ranges (PASS).
+- In November 2026 the fund returned 0.71% versus the benchmark 0.53%, outperforming by 0.18 percentage points.
+- Year to date the fund returned 1.70% versus the benchmark -0.16%, outperforming by 1.86 percentage points.
+- SA bonds added 0.15 percentage points (allocation +0.03, selection +0.13) and SA equity added 0.08 percentage points (allocation -0.04, selection +0.13) along with SA property adding 0.09 percentage points through selection in November 2026.
+- Commodities detracted 0.12 percentage points through allocation and offshore equity detracted 0.02 percentage points (allocation +0.01, selection -0.02) in November 2026.
+- Tracking error (1 year annualised) was 3.26% and maximum drawdown (1 year) was -7.04%; all Regulation 28 and mandate limits are within the allowed ranges.
 
 | Period | Fund | Benchmark | Active |
 |---|---|---|---|
