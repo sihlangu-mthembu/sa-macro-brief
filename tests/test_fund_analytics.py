@@ -121,3 +121,17 @@ def test_wrong_direction_fails():
 
 def test_wrong_sign_fails():
     assert "sign" in check_sentence("In November 2026 the fund returned -1.64%.", FACTS)
+
+
+def test_mixed_sentence_judges_each_asset_class_separately():
+    facts = FACTS + [{"id": "total_effect_month_Commodities", "value": -0.0012, "keys": ["commodities"], "unit": "pp"}]
+    facts[4] = {**facts[4], "value": 0.0008}
+    assert check_sentence("In November 2026 SA equity added 0.08 percentage points, while commodities detracted "
+                          "0.12 percentage points.", facts) is None
+
+
+def test_limit_wording_must_match_status():
+    facts = FACTS + [{"id": "limit_SA equity (fund mandate)", "value": 0.4033, "unit": "%", "keys": ["sa", "equity"],
+                      "label": "SA equity (fund mandate): exposure 40.3% vs minimum 35% (PASS)"}]
+    assert "breach" in check_sentence("In November 2026 SA equity of 40.33% exceeds its limit.", facts)
+    assert check_sentence("In November 2026 SA equity was 40.33%, above its 35% minimum.".replace("35% ", ""), facts) is None

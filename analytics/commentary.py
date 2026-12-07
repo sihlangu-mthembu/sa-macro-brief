@@ -56,7 +56,7 @@ def facts_for(engine) -> dict:
     month_attr = attr[attr.month_start == m.month_start.date()].set_index("asset_class")
     ytd_attr = carino(attr[attr.month_start <= m.month_start.date()], f"{m.month_start.year}-01-01").set_index("asset_class")
     risk = engine.df("SELECT * FROM gold_risk").set_index("window_name")
-    comp_latest = engine.df("SELECT rule_name, status, exposure, limit_value FROM gold_compliance_daily "
+    comp_latest = engine.df("SELECT rule_name, kind, status, exposure, limit_value FROM gold_compliance_daily "
                             "WHERE price_date = (SELECT MAX(price_date) FROM gold_compliance_daily "
                             f"WHERE price_date <= DATE '{m.last_date.date()}')")
     month_name = m.month_start.strftime("%B %Y")
@@ -88,7 +88,8 @@ def facts_for(engine) -> dict:
             add(f"vol_{key}", f"Fund volatility ({w}, annualised)", risk.loc[w, "port_vol"], ["volatility"], period=key)
             add(f"mdd_{key}", f"Maximum drawdown ({w})", risk.loc[w, "max_drawdown"], ["drawdown"], period=key)
     for _, r in comp_latest.iterrows():
-        add(f"limit_{r.rule_name}", f"{r.rule_name}: exposure {pct(r.exposure, 1)} vs limit {pct(r.limit_value, 0)} "
+        kind = "minimum" if r.kind == "min" else "maximum"
+        add(f"limit_{r.rule_name}", f"{r.rule_name}: exposure {pct(r.exposure, 1)} vs {kind} {pct(r.limit_value, 0)} "
             f"({r.status})", r.exposure, [w.lower() for w in re.findall(r"[A-Za-z]+", r.rule_name)[:2]])
         add(f"limitv_{r.rule_name}", f"{r.rule_name} limit", r.limit_value, [w.lower() for w in re.findall(r"[A-Za-z]+", r.rule_name)[:2]])
     return {"month": month_name, "facts": F, "compliance": comp_latest.to_dict("records")}
@@ -130,13 +131,22 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
     if active is not None and re.search(NEG, s) and active > 0 and not re.search(POS, s):
         return f"says the fund lagged, but it outperformed ({per})"
     scope = "ytd" if per in ("ytd", "1y", "si") else "month"
-    for f in facts:
-        if f["id"].startswith(f"total_effect_{scope}_") and any(k in s for k in f["keys"][:1]):
-            clause = s[s.find(f["keys"][0]):][:120]
+    effects = [f for f in facts if f["id"].startswith(f"total_effect_{scope}_")]
+    starts = sorted((s.find(f["keys"][0]), f) for f in effects if f["keys"][0] in s)
+    for n, (pos, f) in enumerate(starts):
+        if True:
+            # the claim about this asset class runs until the next asset class is named
+            end = starts[n + 1][0] if n + 1 < len(starts) else len(s)
+            clause = s[pos:end]
             if re.search(ADD, clause) and f["value"] < 0:
                 return f"says {f['keys'][0]} added, but it detracted"
             if re.search(SUB, clause) and f["value"] > 0:
                 return f"says {f['keys'][0]} detracted, but it added"
+    # limit language: "exceeds / breaches / over its limit" must match a WARN or BREACH, not a passing rule
+    limits = [f for f in facts if f["id"].startswith("limit_") and any(k in s for k in f["keys"])]
+    if limits and re.search(r"\b(exceed\w*|breach\w*|over (?:its|the) limit|above (?:its|the) limit|outside)\b", s) \
+            and all(f["label"].endswith("(PASS)") for f in limits):
+        return "implies a limit breach, but every limit it names passed"
     return None
 
 
@@ -160,7 +170,9 @@ SYSTEM = ("You are a performance analyst at an independent investment analytics 
           "monthly commentary for a client's fund report. Use ONLY the facts given and copy numbers exactly as given "
           "(percentages to 2 decimals). Name what each number is (fund, benchmark, the asset class, tracking error). "
           "Name the period in every sentence (e.g. 'in November 2026', 'year to date'). Say outperformed only if the "
-          "active return is positive. No forecasts, no advice, no market stories that are not in the facts. "
+          "active return is positive. Some limits are minimums (the fund must hold AT LEAST that much); never say a "
+          "limit is exceeded or breached unless its status is WARN or BREACH. Use separate sentences for asset classes "
+          "that added and ones that detracted. No forecasts, no advice, no market stories that are not in the facts. "
           "South African English. Reply with JSON only.")
 SCHEMA = ('{"headline": "one sentence, max 20 words", "performance": ["2 sentences: fund vs benchmark for the month and '
           'year to date"], "attribution": ["2-3 sentences: which asset classes added or detracted and whether through '
