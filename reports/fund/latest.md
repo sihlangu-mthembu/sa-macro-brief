@@ -1,16 +1,14 @@
 # Demo Balanced Fund (Reg 28): November 2026
 
-*Data to 2026-12-07 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261207T182157Z · code 9433478*
+*Data to 2026-12-07 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261207T182332Z · code 664b8c5*
 
-**Demo Balanced Fund outperformed its benchmark in November and year‑to‑date.**
+**Demo Balanced Fund outperformed benchmark in November and YTD**
 
-- In November 2026 the fund returned 0.71% versus the benchmark’s 0.53%, delivering an active return of +0.18 percentage points.
-- Year to date the fund returned 1.70% against a benchmark decline of -0.16%, generating an active return of +1.86 percentage points.
-- In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13) and SA equity contributed +0.08 points (allocation -0.04, selection +0.13), while SA property added +0.09 points via selection.
-- Offshore equity detracted -0.02 points (allocation +0.01, selection -0.02) and commodities detracted -0.12 points through allocation.
-- 
-- The 1‑year annualised tracking error is 3.26% and the maximum drawdown over the same period is -7.04%.
-- All Regulation 28 and mandate limits are within bounds, with offshore assets at 26.97% of a 45% cap and SA equity at 40.33% above its 35% minimum.
+- In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering a positive active return of +0.18 percentage points.
+- Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering a positive active return of +1.86 percentage points.
+- In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13) and SA equity added +0.08 (allocation -0.04, selection +0.13) while SA property added +0.09 through selection; Offshore equity detracted -0.02 (allocation +0.01, selection -0.02) and Commodities detracted -0.12 through allocation.
+- Year to date SA equity added +1.03 (allocation +0.30, selection +0.83), SA bonds added +0.53 (allocation +0.04, selection +0.54) and Offshore equity added +0.66 (allocation +0.50, selection +0.14) while Commodities detracted -0.35 through allocation and SA property detracted -0.02 through selection.
+- Tracking error (1 yr annualised) is 3.26% and maximum drawdown (1 yr) is -7.04%; all Regulation 28 and mandate limits are within the allowed ranges (PASS).
 
 | Period | Fund | Benchmark | Active |
 |---|---|---|---|
