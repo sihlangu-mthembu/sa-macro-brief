@@ -1,65 +1,67 @@
-# SA Macro & Markets Brief: Friday 04 December 2026
+# SA Macro & Markets Brief: Monday 07 December 2026
 
-**Rand weaker as USD/ZAR rises, pressuring import costs and boosting exporters**
+**Rand weakens as focus shifts to Fed decision, weighing on imports and exporters**
 
 ### What moved
-- USD/ZAR at 17.4640, 1‐day up 0.6% making the rand weaker on the day
-- JSE Top 40 at R102.62, 1‐day up 0.5% reflecting miner‐heavy gains
-- Brent crude at $89.34, 1‐day down 3.9% lowering fuel cost pressure
-- Gold at $3,694/oz, 1‐day down 2.0% reducing miner revenue
+- USD/ZAR up 0.1% on the day, making the rand weaker (17.3897 R/$)
+- JSE Top 40 down 0.2% on the day to R102.37
+- Brent crude down 0.1% on the day to $91.51/bbl
+- Gold up 0.5% on the day to $3,803/oz
 
 ### So what for business
-- Importers face higher costs as the rand weakens against the dollar
-- Exporters gain margin as each dollar earned translates to more rand
-- Miners see mixed signals: weaker rand helps revenue but falling metal prices hurt earnings
+- Importers face higher costs as the weaker rand raises USD‐priced input prices
+- Exporters gain marginally as each dollar earned translates to more rand
+- Miners see mixed signals: metal prices down month‐on‐month but rand weakness supports export earnings
+- Borrowers see no change in policy rate (7.25%) but currency risk may affect loan servicing
+- Deal teams must factor increased FX volatility into valuation and due‐diligence
 
 ### Watch
-- Potential SARB policy response if inflation pressures persist (see CPI 5.2)
-- Further movements in Brent crude influencing transport costs
-- Developments in Eskom power deals affecting energy reliability for miners
+- Fed rate decision could further move USD/ZAR
+- Transnet port restoration progress after cyberattack
+- Eskom credit rating upgrade may improve liquidity
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.4640 R per $ | 04 Dec | +0.6% | -0.3% | +5.2% | +5.3% | +2.5% |
-| EUR/ZAR | 18.8848 R per € | 04 Dec | +0.3% | -1.7% | +1.5% | -3.1% | -5.0% |
-| GBP/ZAR | 22.6226 R per £ | 04 Dec | +0.1% | -1.5% | +1.5% | +1.3% | -0.5% |
-| JSE Top 40 (Satrix 40 ETF) | R102.62 (10,262c) | 02 Dec | +0.5% | +5.6% | +1.0% | -5.4% | -1.5% |
-| S&P 500 | 7,406 points | 03 Dec | +0.1% | +3.1% | -2.2% | +8.2% | +8.1% |
-| Emerging markets (MSCI EM ETF) | 60.55 $ | 03 Dec | +1.0% | +7.4% | -0.9% | +10.7% | +11.4% |
-| Gold | 3,694 $/oz | 04 Dec | -2.0% | +1.5% | -9.3% | -14.9% | -12.9% |
-| Platinum | 1,305 $/oz | 04 Dec | -3.7% | -0.7% | -13.1% | -35.9% | -21.1% |
-| Brent crude | 89.34 $/bbl | 04 Dec | -3.9% | -6.4% | -5.6% | +46.8% | +41.2% |
-| Copper | 5.57 $/lb | 04 Dec | -0.8% | +1.0% | -12.9% | -1.0% | +5.3% |
-| US 10-year Treasury yield | 5.08 % | 03 Dec | -0.00 pp | +0.23 pp | +0.12 pp | +0.91 pp | +1.02 pp |
+| USD/ZAR (up = weaker rand) | 17.3897 R per $ | 07 Dec | +0.1% | +0.2% | +5.5% | +4.8% | +2.4% |
+| EUR/ZAR | 18.8901 R per € | 07 Dec | +0.6% | -0.3% | +2.2% | -3.1% | -4.5% |
+| GBP/ZAR | 22.5321 R per £ | 04 Dec | -0.3% | -1.9% | +1.1% | +0.9% | -0.9% |
+| JSE Top 40 (Satrix 40 ETF) | R102.37 (10,237c) | 07 Dec | -0.2% | +0.7% | -2.8% | -5.6% | -2.9% |
+| S&P 500 | 7,254 points | 07 Dec | -0.6% | -1.2% | -1.7% | +6.0% | +5.6% |
+| Emerging markets (MSCI EM ETF) | 58.20 $ | 07 Dec | -1.6% | -2.6% | -1.9% | +6.4% | +6.3% |
+| Gold | 3,803 $/oz | 07 Dec | +0.5% | +3.7% | -6.7% | -12.4% | -10.4% |
+| Platinum | 1,360 $/oz | 07 Dec | +0.7% | +4.6% | -11.6% | -33.1% | -17.8% |
+| Brent crude | 91.51 $/bbl | 07 Dec | -0.1% | -4.3% | -6.9% | +50.4% | +43.5% |
+| Copper | 5.56 $/lb | 07 Dec | -0.3% | +1.9% | -10.5% | -1.2% | +3.4% |
+| US 10-year Treasury yield | 5.02 % | 07 Dec | -0.01 pp | +0.09 pp | +0.16 pp | +0.85 pp | +0.88 pp |
 
 ### SARB indicators
 | Indicator | Value | As of |
 |---|---:|---|
 | CPI | 5.2 | 2026-10-31 |
 | PPI | 8.1238 | 2026-10-31 |
-| SARB Policy Rate | 7.25 | 2026-12-03 |
-| Prime lending rate | 10.75 | 2026-12-03 |
-| 8.00% 2030 (R2030) (closing yields) | 8.02 | 2026-12-02 |
-| 6.25% 2036 (R209) (closing yields) | 8.75 | 2026-12-02 |
-| Sabor | 7.25 | 2026-12-02 |
-| Zaronia | 7.104 | 2026-12-02 |
-| Rand per US Dollar | 17.4059 | 2026-12-03 |
-| Rand per British Pound | 22.5729 | 2026-12-03 |
-| Rand per Euro | 18.8262 | 2026-12-03 |
-| Rand per Japanese Yen | 0.1082 | 2026-12-03 |
-| Nominal effective exchange rate | 96.263 | 2026-12-03 |
+| SARB Policy Rate | 7.25 | 2026-12-07 |
+| Prime lending rate | 10.75 | 2026-12-07 |
+| 8.00% 2030 (R2030) (closing yields) | 7.985 | 2026-12-04 |
+| 6.25% 2036 (R209) (closing yields) | 8.73 | 2026-12-04 |
+| Sabor | 7.237 | 2026-12-04 |
+| Zaronia | 7.115 | 2026-12-04 |
+| Rand per US Dollar | 17.348 | 2026-12-07 |
+| Rand per British Pound | 22.5758 | 2026-12-07 |
+| Rand per Euro | 18.8226 | 2026-12-07 |
+| Rand per Japanese Yen | 0.108 | 2026-12-07 |
+| Nominal effective exchange rate | 96.4862 | 2026-12-07 |
 
 ### Headlines
-- [CoJ grapples with R5bn electricity debt, again](https://www.moneyweb.co.za/news/south-africa/coj-grapples-with-r5bn-electricity-debt-again/) (Moneyweb)
-- [Liberty to sell Eastgate, Midlands Mall and Melrose Arch stake](https://www.moneyweb.co.za/news/companies-and-deals/liberty-to-sell-eastgate-midlands-mall-and-melrose-arch-stake/) (Moneyweb)
-- [ICTSI stock: TLG takeover bid wins conditional South African backing](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV1pFY2lONXp5bm1FQmtGZlhUbDJwd04ybDREeTJ4Z1lCYlJlQkVFYmpDbkJRZ2dVZXhnSXNRaG9DTVpxd1NsNWNlR0RCOFNPTlJXeEFDSVZ0c05wLU11ckxLUjZPd1NscS0yQW0xYlIxY3U3Tnk3ZmJtNXJ1Tkc2cjVERUt5YldnakJyN2paUkloQmJ6eEZTZUpaaDNHc3RMb3lvUUNfRkV5MkhtMmduMjJKYzlCOER4eGpEVmI5ZG95cVR2?oc=5) (AD HOC NEWS)
-- [R15.2bn cross-border rail project set to boost South Africa-Zimbabwe trade](https://news.google.com/rss/articles/CBMinwFBVV95cUxQalBhQnRtNEpmOXpKTUJWTURkMVRaTDE3R2tWNEJsT0Ixd1lVYVZtbHh1TU9MMFVYSGk3S010cWhZb2kwMDBZMksxSW8wbnE4d1dkaFlXOWxXcG9aNmFsWnozanB3bTFaTU1QRXJ0cTNZSkdOazJNVDNGa1JXeUdJMGphQzIzd3hPVmFrdVlLR3V6bkoyS0JmTlJaRlVUWjQ?oc=5) (Mail & Guardian)
-- [Gold Fields’ R486bn sweetener: Is Northern Star worth the price?](https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/gold-fields-r486bn-sweetener-is-northern-star-worth-the-price/) (Moneyweb)
-- [England Lions tour of South Africa, 2026 Schedule (Dec 1 to Dec 21), Results & Match Updateds - myKhel.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWGFabndBMmx3OXZiN1FZNHc2MGZoeTVoX216dU5GVEJ2X21iX3NYb1hSblJmeWx6d3d6Rm11Uk9DZXJqUGRTU1liQnhrMXUwNkFxT2JFbjFtcHBXMGdjVXRVaWFxaThVbGdZVDJ5Qm9mMDVLZVNQZ3pBYnNZVlI3emdzMllrbkgwNGFPNXdvNVBNWG9kREZ1bUp0UGh3V0t6SU1Ybw?oc=5) (myKhel malayalam)
-- [South African rand little changed before PMI, current account data](https://news.google.com/rss/articles/CBMingFBVV95cUxNN2NrUWhWR3NwU09RTTliaENzbWJMNGc5bFlEY0ZTQ3ZVcHZOeVYwUEhtLUc3TjNJSUVTalQ5OEZzY0RnR05obS1WVDAxcEw5NUU4dmZBWlJvdFJueV9vWnVLV21wc1ZiZkRMMzRSNHVla0l5eDl0b1ZJbC1oSm42RnkxZk4ydFZGZENxSGdGamFFYlFCQWl0ZFB1WFJjQQ?oc=5) (CNBC Africa)
-- [South African rand steady as investors weigh mixed economic signals](https://news.google.com/rss/articles/CBMitAFBVV95cUxNejJxSlVxY2d3cFRFT2N5S0pMRHBPeWhva29LdDBxODN4clRTRUR6ZTkwRXhFMFBlM21rOFBPdEg1dEZEdTQta3RValduQy16WUlmeUpVWWdSX1dOWUlyS3dWbjU0bU02UWN4a2Q0YmZYY212cm9WMXJldEVqYkdkX0tZeWR2QW1Ia2FDTmowellSR1BtN2o3b2FPcnlkZUY2ODFVc3E0NWE5WG9hNkJ5QUxyLUw?oc=5) (Reuters)
-- [South African Rand: Political risks cap gains against US Dollar - Commerzbank](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUdYV1g2WjYyYnB6TXhoUC0yN25qcnNxWlhJVmdKR0ZyNHZJb3RPMzJIbUx0aXR0el8xckw3UHN2dTRtX1Qxa3BZc2I1dEhFb2FvUXJvU0IzdjI3MWV6aHJDU25FZ2NyVWp6TnVESzlDT201cmVQTE1fRmN6N09QaHZ0Z2pTR1VQQ3FpenVXNlhPX1d1ZGZRYUxrUGtmTmhKQTNvNlRnWHNqWUpPX2NfdW5NOC1FdHZH?oc=5) (FXStreet)
-- [Containers full of essential medicine are stuck at South Africa’s most important port](https://news.google.com/rss/articles/CBMiywFBVV95cUxNbVpHMFJaTndJTHY3Wi11QXkwSlN1OU9KVllua0d2dmhsc0lpZzZBeUxqUGtWWVBqNHRtc09XNmJyMlNJUFQ1aXBhOHEtRHVxNXF4WDV1dk5NVXhHT0hUMS1EMmJPUE84VkpiWWNDLWVyVDhhRVFEWGhuREZ6UmU1YWhhZ1k1UlBneS1hbGFXRkpsbW5vdnJCTlZ1bFBucVZKdktjbmJEMDhfaUo1TlNlNE8xZ1RtVzF1SlFNZnpZSnJsTW4yUnU5SXpXNA?oc=5) (Daily Investor)
+- [South Africa’s most important port coming back online after cyberattack](https://news.google.com/rss/articles/CBMiugFBVV95cUxQakNaaTRXVWVEUjZlVlkwcFBDRHI3Z3Y1b2gyajA0aFZTN0wxSnJDcHl2UllNU0NWY085Sk0wUDhfR2pYTy1UQVhjWHVzS2dzbE0yQUdOOUFaVXlNTzg4aF9pbTc0cURpTDhqc3J0OGU0dWhFSllfcF9UWW5leXFVYko1bXVWNERUNW92a3JpNWJsMW1qWWU3eHp2ZmVBWmNGRjdKa2h0VnVHX2JLUWY5S3F3aWIyM2lKRmc?oc=5) (Daily Investor)
+- [Sygnia profit jumps 16.4% as CEO runs ‘two businesses’ in the AI era](https://www.moneyweb.co.za/news/companies-and-deals/sygnia-profit-jumps-16-4-as-ceo-runs-two-businesses-in-the-ai-era/) (Moneyweb)
+- [Transnet planned for South Africa’s economy to grow at 5% per year but it only grew by 1%](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnNUeFI5dzRDLVVqdTk4cUg5Y2d4MGt1c2JWVUtFX0tXWVgxOThPREJpdFJTcS1HdXdyaVk2OGRoNC1zUGEtdTRFbDllT0p5Tl95V3VsbmxEbTJUSGlRaEN4eElEb3IyTjU5QTBQS2FRc2sxUjhQcW5kTVdIUlZZNHhjVEpBekp3aW42TjFxUXltZVJyRXdUSnJGZk5HdjdrbzBvaHAybFJncHh1N3hBeVFtbUY3Szc2ZUFvYlZSTGNqTnktaUNFZWo5S3FwZw?oc=5) (Daily Investor)
+- [South African rand firms as focus turns to Fed rates decision](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVd4Ylc3bUNxRDNjeE8wMkhQMWRSRm41MjJIbWZTT21VTHU2MDBJYWNyREtRY3BmeENmeUhOaFNXcEpTUUt1aXFDVWJ2Q3JvQ3JtNWUtLURUOVF5U1pLRnVwRHdTYzFpLXhZYUt1eFpYRGVFLVBpT0JfdGZGbDIyWlZjYVQ3dGhjZWRkOU8xVmRGcW9JYXhpRGFPX1dGV1BJbFpSbDFoeS1VSzc3cmgwdG45VTdseWhUN1pj?oc=5) (Reuters)
+- [South African rand steady as reserves fall ahead of economic data-heavy week](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUWlueGpXMnVSU2o1OGV2ZkZRRmVnMzFvVnRCX0RxSzBWVkhtNENmYnE2ZUw4Sk9uTVhjREY5RXRYU3NYaE45azdlLUt6Q2R4dXI3QWxIR1l3b0FIaHFhVTlTNVM1RlR6Y2JsWU8wRWxSMmdIcUdjZE9SdS01Q2NXTEIzd0hZNTFQd1cteHlwZ3BvZHhkenFmU1hHeXFHTkhaNWtBM2kwd3Y2ekd1?oc=5) (CNBC Africa)
+- [S&P upgrades SA’s Eskom credit rating as liquidity improves](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGNKTmRlLVdXNHVHX3pqZl9ITDAzSHJCQnliaGZOd3RzbU85dWctel9yRW5OSDZTeWdMNXlCNHVfUk9LT2I1YjVRZnp0TzlyZXRzOTVKRGhGQmFrQ3ZUOEtmWVJEdjBfb3pXZXlFYkpWNVl1dDZ3aHFMeHVReE5FNkpmOFBZT1pJZ1ZINTdCVkhLbTlFaFZsNXprUlVSQUwzWGVhcDBXWmQ2ZVFkTlE?oc=5) (Channel Africa)
+- [Transnet ports cyberattack exposes SA’s supply-chain vulnerabilities](https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/transnet-ports-cyberattack-exposes-sas-supply-chain-vulnerabilities/) (Moneyweb)
+- [Opinion: What are the implications for South Africa of COP31’s Electricity Pledge?](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZEg5YjhocmZ2cFdSSFNSeUoyMDh2cEVmQ1RKQnVZSlNVSUExWWxMVExVclAycjFETGI1RFdKemVKS0RVN3RnSTRLVGpNc1JjRHhjN3VrNVlYNGZBeF9CUDdLRl9zRGl2YVF5UXprXzNPMDNYYkZQckcyYnFEaWxTYUwzaGE3M3RYdlpqVlVEOHhlbFVjc3VzOVJ5MWFtUWVTWW9yOUdDelpoc1ZoeW1UU1FSRzZBNVJaYlR0anE5cTRtZ2Y4ZzRIWkRWMm0?oc=5) (Engineering News)
+- [Tharisa’s new mine expected to boost Zimbabwe PGM output by 20%](https://www.moneyweb.co.za/news-fast-news/tharisas-new-mine-expected-to-boost-zimbabwe-pgm-output-by-20/) (Moneyweb)
+- [South Africa: Minister Barbara Creecy speaks on Transnet Port Terminals Force Majeure Declaration](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbGMwM1h1LThZT2JjNzM3TWZ5SmowX2NodVN6Wkhac0NsNnVZeF9wOUxxalQ0elJoYU5odEZrS2RzbVN6VF96c2lWcXROVXh1S2VBeEhhOFE4amd1VU5kZ1pWV191LXJnZlpNUFNjeWdkU1pYb2NlVXVsZHlDVWcxTmJVSTNHLWdCOVM5TFNaTF9KRmdsLUJpUlZ4dG16ejlFRXdONkpUYW16WTVSS0VZOVlVUVBIc2d3Wk5JUDZEVWJYT0xhVml1V0FSTi02NThhMVJfSHVOMnlwUm4teXdrcFo5ZFRkcUJ4aUEyRkE4Wk51RXdnOTdaUA?oc=5) (Zawya)
 
 _AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: every figure and direction matched the source data. Not investment advice._
