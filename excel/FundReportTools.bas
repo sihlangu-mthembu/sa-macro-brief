@@ -6,11 +6,27 @@ Option Explicit
 '   RunReleaseChecks  re-checks the workbook's own numbers and writes the result to a "Release log" sheet
 '   ExportClientPack  saves Summary, Attribution and Compliance as one PDF, only if today's checks passed
 '   RefreshData       refreshes every Power Query connection in the workbook
+'   AutomatedRelease  refresh, checks and export with no message boxes (for scheduled or scripted runs)
 '
 ' The idea is the same as in the Python pipeline: nothing goes to a client until the controls pass,
 ' and there is a record of who checked it and when.
 
 Public Sub RunReleaseChecks()
+    DoReleaseChecks False
+End Sub
+
+Public Sub ExportClientPack()
+    DoExport False
+End Sub
+
+Public Sub AutomatedRelease()
+    ThisWorkbook.RefreshAll
+    Application.CalculateFull
+    DoReleaseChecks True
+    DoExport True
+End Sub
+
+Private Sub DoReleaseChecks(quiet As Boolean)
     Dim ws As Worksheet, r As Long, lastRow As Long
     Dim problems As New Collection
     Dim side As Variant, total As Double, breaches As Long
@@ -51,6 +67,7 @@ Public Sub RunReleaseChecks()
     Loop
 
     LogResult problems, breaches
+    If quiet Then Exit Sub
     If problems.Count = 0 Then
         MsgBox "All release checks passed." & IIf(breaches > 0, vbCrLf & breaches & " limit breach(es) must be reported to the client.", ""), _
                vbInformation, "Release checks"
@@ -59,23 +76,23 @@ Public Sub RunReleaseChecks()
     End If
 End Sub
 
-Public Sub ExportClientPack()
+Private Sub DoExport(quiet As Boolean)
     Dim ws As Worksheet, r As Long, folder As String, path As String
 
     On Error Resume Next
     Set ws = ThisWorkbook.Worksheets("Release log")
     On Error GoTo 0
     If ws Is Nothing Then
-        MsgBox "Run the release checks first.", vbExclamation, "Export"
+        If Not quiet Then MsgBox "Run the release checks first.", vbExclamation, "Export"
         Exit Sub
     End If
     r = ws.Cells(ws.Rows.Count, 1).End(xlUp).Row
     If r < 2 Then
-        MsgBox "Run the release checks first.", vbExclamation, "Export"
+        If Not quiet Then MsgBox "Run the release checks first.", vbExclamation, "Export"
         Exit Sub
     End If
     If ws.Cells(r, 3).Value <> "PASS" Or Int(ws.Cells(r, 1).Value) <> Date Then
-        MsgBox "The last release check did not pass today. Run it again before exporting.", vbExclamation, "Export"
+        If Not quiet Then MsgBox "The last release check did not pass today. Run it again before exporting.", vbExclamation, "Export"
         Exit Sub
     End If
 
@@ -84,9 +101,9 @@ Public Sub ExportClientPack()
     path = folder & Application.PathSeparator & "Fund report " & Format(Date, "yyyy-mm-dd") & ".pdf"
 
     ThisWorkbook.Worksheets(Array("Summary", "Attribution", "Compliance")).Select
-    ActiveSheet.ExportAsFixedFormat Type:=xlTypePDF, Filename:=path, Quality:=xlQualityStandard, OpenAfterPublish:=True
+    ActiveSheet.ExportAsFixedFormat Type:=xlTypePDF, Filename:=path, Quality:=xlQualityStandard, OpenAfterPublish:=Not quiet
     ThisWorkbook.Worksheets("Summary").Select
-    MsgBox "Saved " & path, vbInformation, "Export"
+    If Not quiet Then MsgBox "Saved " & path, vbInformation, "Export"
 End Sub
 
 Public Sub RefreshData()
