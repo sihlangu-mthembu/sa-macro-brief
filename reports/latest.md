@@ -1,70 +1,71 @@
-# SA Macro & Markets Brief: Monday 07 December 2026
+# SA Macro & Markets Brief: Tuesday 08 December 2026
 
-**USD/ZAR at 17.3700 R/$ up 0.1% on the day, making the rand weaker**
+**Rand weaker as USD/ZAR rises, credit rating boost tempered by Fed rate focus**
 
 ### What moved
-- USD/ZAR at 17.3700 R/$ up 0.1% on the day, making the rand weaker
-- USD/ZAR down 0.9% over the week, making the rand stronger
-- JSE Top 40 at R102.37 down 0.2% on the day
-- Brent crude at $90.65 down 1.1% on the day
+- USD/ZAR 17.4445 R/$ up 0.3% on the day, making the rand weaker
+- Brent crude $90.00 up 0.1% on the day, YTD +47.9%
+- Gold $3,804/oz up 0.5% on the day, YTD -12.4%
+- SARB policy rate 7.25% held as of 08 Dec 2026
 
 ### So what for business
-- Importers face higher costs as the rand weakens on the day, raising USD‐denominated expenses
-- Exporters gain modestly from the weaker rand but must watch the week’s strengthening trend
-- Deal teams should factor potential Fed rate moves into financing costs as the rand reacts
+- Importers face higher costs as the weaker rand raises USD‐priced input prices
+- Exporters gain marginally from a weaker rand but higher fuel costs may offset gains
+- Deal teams should factor higher borrowing costs at prime 10.75% and stable policy rate
 
 ### Watch
-- Fed rate decision could shift the rand further
-- Port operations post‐cyberattack may affect logistics and supply‐chain timing
+- US Fed rate decision could further move the rand (CNBC Africa)
+- Impact of the recent credit rating upgrade on investor sentiment (IOL)
+- Port operational recovery after cyberattack may affect trade flows (Moneyweb)
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.3700 R per $ | 04 Dec | +0.1% | -0.9% | +4.7% | +4.7% | +2.0% |
-| EUR/ZAR | 18.7797 R per € | 04 Dec | -0.2% | -2.2% | +1.0% | -3.6% | -5.5% |
-| GBP/ZAR | 22.5321 R per £ | 04 Dec | -0.3% | -1.9% | +1.1% | +0.9% | -0.9% |
-| JSE Top 40 (Satrix 40 ETF) | R102.37 (10,237c) | 07 Dec | -0.2% | +0.7% | -2.8% | -5.6% | -2.9% |
-| S&P 500 | 7,222 points | 07 Dec | -1.0% | -1.7% | -2.1% | +5.5% | +5.1% |
-| Emerging markets (MSCI EM ETF) | 58.03 $ | 07 Dec | -1.9% | -2.9% | -2.2% | +6.1% | +6.0% |
-| Gold | 3,778 $/oz | 07 Dec | -0.1% | +3.1% | -7.3% | -13.0% | -11.0% |
-| Platinum | 1,345 $/oz | 07 Dec | -0.4% | +3.5% | -12.6% | -33.9% | -18.7% |
-| Brent crude | 90.65 $/bbl | 07 Dec | -1.1% | -5.2% | -7.8% | +49.0% | +42.2% |
-| Copper | 5.55 $/lb | 07 Dec | -0.5% | +1.6% | -10.7% | -1.4% | +3.1% |
-| US 10-year Treasury yield | 5.00 % | 07 Dec | -0.02 pp | +0.08 pp | +0.14 pp | +0.84 pp | +0.87 pp |
+| USD/ZAR (up = weaker rand) | 17.4445 R per $ | 08 Dec | +0.3% | +0.5% | +5.8% | +5.2% | +3.0% |
+| EUR/ZAR | 18.9221 R per € | 08 Dec | +0.5% | +0.2% | +2.3% | -2.9% | -4.0% |
+| GBP/ZAR | 22.6537 R per £ | 08 Dec | +0.3% | +0.1% | +2.2% | +1.4% | +0.4% |
+| JSE Top 40 (Satrix 40 ETF) | R102.81 (10,281c) | 08 Dec | +0.4% | +0.6% | -2.4% | -5.2% | -1.0% |
+| S&P 500 | 7,235 points | 08 Dec | +0.2% | -2.3% | -1.9% | +5.7% | +5.7% |
+| Emerging markets (MSCI EM ETF) | 58.10 $ | 08 Dec | +0.1% | -3.8% | -2.1% | +6.2% | +6.4% |
+| Gold | 3,804 $/oz | 08 Dec | +0.5% | +4.9% | -6.6% | -12.4% | -9.8% |
+| Platinum | 1,334 $/oz | 08 Dec | -0.8% | +3.0% | -13.3% | -34.4% | -19.4% |
+| Brent crude | 90.00 $/bbl | 08 Dec | +0.1% | -5.1% | -8.5% | +47.9% | +44.0% |
+| Copper | 5.58 $/lb | 08 Dec | +2.0% | +1.4% | -10.2% | -0.9% | +4.0% |
+| US 10-year Treasury yield | 4.99 % | 08 Dec | -0.01 pp | -0.06 pp | +0.13 pp | +0.83 pp | +0.82 pp |
 
 ### SARB indicators
 | Indicator | Value | As of |
 |---|---:|---|
 | CPI | 5.2 | 2026-10-31 |
 | PPI | 8.1238 | 2026-10-31 |
-| SARB Policy Rate | 7.25 | 2026-12-07 |
-| Prime lending rate | 10.75 | 2026-12-07 |
-| 8.00% 2030 (R2030) (closing yields) | 7.985 | 2026-12-04 |
-| 6.25% 2036 (R209) (closing yields) | 8.73 | 2026-12-04 |
-| Sabor | 7.237 | 2026-12-04 |
-| Zaronia | 7.115 | 2026-12-04 |
-| Rand per US Dollar | 17.348 | 2026-12-07 |
-| Rand per British Pound | 22.5758 | 2026-12-07 |
-| Rand per Euro | 18.8226 | 2026-12-07 |
-| Rand per Japanese Yen | 0.108 | 2026-12-07 |
-| Nominal effective exchange rate | 96.4862 | 2026-12-07 |
+| SARB Policy Rate | 7.25 | 2026-12-08 |
+| Prime lending rate | 10.75 | 2026-12-08 |
+| 8.00% 2030 (R2030) (closing yields) | 7.935 | 2026-12-07 |
+| 6.25% 2036 (R209) (closing yields) | 8.7 | 2026-12-07 |
+| Sabor | 7.246 | 2026-12-07 |
+| Zaronia | 7.106 | 2026-12-07 |
+| Rand per US Dollar | 17.4049 | 2026-12-08 |
+| Rand per British Pound | 22.6098 | 2026-12-08 |
+| Rand per Euro | 18.9061 | 2026-12-08 |
+| Rand per Japanese Yen | 0.1084 | 2026-12-08 |
+| Nominal effective exchange rate | 96.1933 | 2026-12-08 |
 
 ### Headlines
-- [South Africa’s Last 10 Test Results](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EYTlxYno4N0U5bkl2TTlzRkhaUm9mdVQ2b3ZPOHU1ZS1pQ3JRaHd4YUJNZTVEcnJYajBhZE9NSkg0VGYxUzByeEZuWk9MaHVYSXE0eVZUdTlOWFZNTGhzOTBHZTdJQzd6?oc=5) (CricIndeed)
-- [South Africa’s most important port coming back online after cyberattack](https://news.google.com/rss/articles/CBMiugFBVV95cUxQakNaaTRXVWVEUjZlVlkwcFBDRHI3Z3Y1b2gyajA0aFZTN0wxSnJDcHl2UllNU0NWY085Sk0wUDhfR2pYTy1UQVhjWHVzS2dzbE0yQUdOOUFaVXlNTzg4aF9pbTc0cURpTDhqc3J0OGU0dWhFSllfcF9UWW5leXFVYko1bXVWNERUNW92a3JpNWJsMW1qWWU3eHp2ZmVBWmNGRjdKa2h0VnVHX2JLUWY5S3F3aWIyM2lKRmc?oc=5) (Daily Investor)
-- [Sygnia profit jumps 16.4% as CEO runs ‘two businesses’ in the AI era](https://www.moneyweb.co.za/news/companies-and-deals/sygnia-profit-jumps-16-4-as-ceo-runs-two-businesses-in-the-ai-era/) (Moneyweb)
-- [Transnet planned for South Africa’s economy to grow at 5% per year but it only grew by 1%](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQnNUeFI5dzRDLVVqdTk4cUg5Y2d4MGt1c2JWVUtFX0tXWVgxOThPREJpdFJTcS1HdXdyaVk2OGRoNC1zUGEtdTRFbDllT0p5Tl95V3VsbmxEbTJUSGlRaEN4eElEb3IyTjU5QTBQS2FRc2sxUjhQcW5kTVdIUlZZNHhjVEpBekp3aW42TjFxUXltZVJyRXdUSnJGZk5HdjdrbzBvaHAybFJncHh1N3hBeVFtbUY3Szc2ZUFvYlZSTGNqTnktaUNFZWo5S3FwZw?oc=5) (Daily Investor)
-- [South African rand firms as focus turns to Fed rates decision](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVd4Ylc3bUNxRDNjeE8wMkhQMWRSRm41MjJIbWZTT21VTHU2MDBJYWNyREtRY3BmeENmeUhOaFNXcEpTUUt1aXFDVWJ2Q3JvQ3JtNWUtLURUOVF5U1pLRnVwRHdTYzFpLXhZYUt1eFpYRGVFLVBpT0JfdGZGbDIyWlZjYVQ3dGhjZWRkOU8xVmRGcW9JYXhpRGFPX1dGV1BJbFpSbDFoeS1VSzc3cmgwdG45VTdseWhUN1pj?oc=5) (Reuters)
-- [South African rand steady as reserves fall ahead of economic data-heavy week](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUWlueGpXMnVSU2o1OGV2ZkZRRmVnMzFvVnRCX0RxSzBWVkhtNENmYnE2ZUw4Sk9uTVhjREY5RXRYU3NYaE45azdlLUt6Q2R4dXI3QWxIR1l3b0FIaHFhVTlTNVM1RlR6Y2JsWU8wRWxSMmdIcUdjZE9SdS01Q2NXTEIzd0hZNTFQd1cteHlwZ3BvZHhkenFmU1hHeXFHTkhaNWtBM2kwd3Y2ekd1?oc=5) (CNBC Africa)
-- [S&P upgrades SA’s Eskom credit rating as liquidity improves](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGNKTmRlLVdXNHVHX3pqZl9ITDAzSHJCQnliaGZOd3RzbU85dWctel9yRW5OSDZTeWdMNXlCNHVfUk9LT2I1YjVRZnp0TzlyZXRzOTVKRGhGQmFrQ3ZUOEtmWVJEdjBfb3pXZXlFYkpWNVl1dDZ3aHFMeHVReE5FNkpmOFBZT1pJZ1ZINTdCVkhLbTlFaFZsNXprUlVSQUwzWGVhcDBXWmQ2ZVFkTlE?oc=5) (Channel Africa)
-- [Transnet ports cyberattack exposes SA’s supply-chain vulnerabilities](https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/transnet-ports-cyberattack-exposes-sas-supply-chain-vulnerabilities/) (Moneyweb)
-- [JPMorgan Chase stock takes 5.03% stake in Omnia Holdings](https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUp3c1gyY0R4YWE2RWt6RmtWV05JRWxrTzY5dUxiekpzNkVYaGhidFNubDJUMy1xYzF5c0ItdEVxZVlLLUdLalJORGx0bVkyQy1la25tZXN1S1N1YmU5M0dTUFFVM2FqNVc4YWdyRXRVbV9yWDJfR1h6N2Q1bXBDNmtuRVlZNTVOUEF5b29SR1Y3SndmVU1KbmJ2VnFWbkU3M0hzWmFKLTAwdWJwbFFySk45VkZxUjBjN0tVbWJtMDdYR19q?oc=5) (AD HOC NEWS)
-- [Opinion: What are the implications for South Africa of COP31’s Electricity Pledge?](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZEg5YjhocmZ2cFdSSFNSeUoyMDh2cEVmQ1RKQnVZSlNVSUExWWxMVExVclAycjFETGI1RFdKemVKS0RVN3RnSTRLVGpNc1JjRHhjN3VrNVlYNGZBeF9CUDdLRl9zRGl2YVF5UXprXzNPMDNYYkZQckcyYnFEaWxTYUwzaGE3M3RYdlpqVlVEOHhlbFVjc3VzOVJ5MWFtUWVTWW9yOUdDelpoc1ZoeW1UU1FSRzZBNVJaYlR0anE5cTRtZ2Y4ZzRIWkRWMm0?oc=5) (Engineering News)
+- [Northern Star Rejects Gold Fields’s Improved Takeover Bid](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTdFMG5iMFJSQkRfVFNRTzFZM0NuZW1aZWZyMkhtclFaV3ZQTV82LUJIbWExTzVNYXlIVkppNlpfdnhUd0RkcVpVOUw5UkJ2T21yUVd3WDExUk1CZVI0SHJrNGxESUFwUV9zRVBjMlE2S3dIUjZSNndITERudzNuZm4tbjlQS3JDX3QtMGRqYjlOcUNpWUNJT09ES3lydTFYcTNkVDBjRGtnSHBsX0lUWU9R?oc=5) (The Common Sense)
+- [Kenyan court quashes health deal with US on privacy concerns](https://www.moneyweb.co.za/news-fast-news/kenyan-court-quashes-health-deal-with-us-on-privacy-concerns/) (Moneyweb)
+- [Transnet promises stronger port operations after latest cyberattack](https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/transnet-promises-stronger-port-operations-after-latest-cyberattack/) (Moneyweb)
+- [Lula spending curbs, bank and tech taxes disappoint markets](https://www.moneyweb.co.za/news/international/lula-spending-curbs-bank-and-tech-taxes-disappoint-markets/) (Moneyweb)
+- [Australia’s biggest gold miner rejects South African takeover](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzZvdnJMVndubDNpdUZYQm1CRlUzQkJCN1BQeXl6YWRQWlhiYjV4WlRtTlJyS1dEMkJCdUhwWU5jRnBPblcyQnRvVDVMZHVpOUZfUFgtN2s1NG9lWTE1T3d0aGI5M0dpZnp2RTJydXNqX0V0TmRVMHBqTWx1MXRJb2F2QkprbFpheDJMdU9MYzA5YmRGcDA4YWJJdmdhN0xXbzg4REUwSm1lMjkxYnc?oc=5) (BusinessTech)
+- [Ecora Royalties PLC Notes Positive Phalaborwa Pre-Feasibility Study Results for South Africa Rare Earths Project](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNckZpenk2U2pqWklwMW9SelhvNTFuRE9sT05BU3dZaU1STjZ2R1dxNDM2MWcyQWNnc3pZNWlNVklWdkJwekxNRlpYcERZa1dwMGlJd1lqVmpSeFRtOHBSS1A3eUh4bVZPbWVNOUxWVGZhd3lBcWptWmM1eVZ4YUQ2a1hydjZwMXR4bHptaEpwVEFJMDQtdjhZQ0VRek8tWWlLQ1B3Wld3YzYzenlaUWhNbnI3NlhDRU8xQmh3Yk1GSzVLSE1NV0dMSnRHTDZmTlpRZC1iOVZVczVIX0FSX1ZuVVNtd242a3kz?oc=5) (kalkine.co.uk)
+- [South Africa’s rand in a perfect storm](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYkZDYUJoTW5zNXRPdWZuT0RoM3YyUXVBUWNHYmU4OV9RNXloS0Y5bkVNek1seFdzWC1NNXJ0VUtyWGd2Q01SZHl3QjFpS01CUXpOcnp2TGd4TC02LUFjLXJhTFVtTzZmWVFMckxTYno3OUprajFkellWMENRMUtKMk55UVBVQQ?oc=5) (Daily Investor)
+- [JSE lists Anchor’s first worldwide multi-asset actively managed ETF](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDNNWEpGODFRT3lqakZYNHdKQlg0WHV4RWN4bE55dkxRSjk1WEN5SWZVRlktVW1tN0NWczU0NlRHYUFNTlI2ZXRzS1JBQVpvTkVrRVNRQVFyVDh2R3B6OUR4NU9WYzQzUVlpcjc0RkdYSjVzX1g5bGZBX0JFemppbm55LUlMbGRabWFEVkxrdXFfSkdtRGc0VU51bUg0V2ZiY2VSNzVKWHJVc0dITF9JY2FLTQ?oc=5) (Africa Business Communities)
+- [Woolworths Food rolling out 100 new stores at petrol stations across South Africa](https://news.google.com/rss/articles/CBMivwFBVV95cUxOSi1pQTVoTlVZNTVxdVNCT21RS0lNWUxRU3ZpQnhYNG9MbkFxLXhmWFlhSDI3TGlQbU5aM2E1UXVhc2lmRkt5N3NIaW1iMGxFbFJrakVJZHhZV2I4SVZPN0RydkJnY2lSR0JUQW9qMWZtYUUwUzY5RmhfX01kQnN4YjZZLV9GaTA4SjlLN1h4SG5mS0IwZkd2YVF2X09CelpRNXRXWk5oeFprOHRHbF9QejJ6Uzk0Y0EydjA0WjZjSQ?oc=5) (Daily Investor)
+- [FirstRand lists Africa's first transition bond on the JSE](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0RJdkJpMDd2azlXRk0zMWNEWGliYVpBTFowRDNoMWJFNWpsLWxVSEdzUkFmQVhqUHdZRmMwYXRjQktCVXJsX3BEWVVfWk40dzVzaWRsV1hnSVpNZ3RraGlFNUhMOWxQbFNkcm5wN1RZbFdVcVVOZUlpdWpkVGNOMnlOWmdWOUV5RE53TFpvTU53cW1yZmc?oc=5) (Dealroom)
 
 _AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 line(s) removed (1 unsupported number(s), 0 wrong direction). Not investment advice._
 
 <details><summary>Lines removed by the fact-check</summary>
 
-- ~~Rand firms as markets eye Fed decision, while ports recover from cyberattack~~ (says the rand strengthened on the day, but USD/ZAR moved +0.1% (rand weaker))
+- ~~Miners see pressure from falling gold prices and weaker rand despite higher Brent~~ (says Gold fell on the day, but it moved +0.5%)
 
 </details>
