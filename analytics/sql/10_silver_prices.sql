@@ -1,7 +1,7 @@
 -- depends: bronze_prices, ref_instruments
 -- Silver prices: one clean price per instrument per JSE trading day.
 --  * calendar = days the Satrix 40 traded (the JSE calendar)
---  * bad ticks (a jump of more than 25% that reverses the next day) are removed and flagged
+--  * bad ticks (a jump of more than 25% that reverses within 3 days) are removed and flagged
 --  * gaps are filled with the last good price and the number of stale days is recorded
 CREATE OR REPLACE TABLE silver_calendar AS
 SELECT DISTINCT price_date FROM bronze_prices WHERE instrument_id = 'STX40' AND price_date >= DATE '{inception}';
@@ -19,15 +19,28 @@ raw AS (
 ),
 ticks AS (
   SELECT *,
-    raw_close / LAG(raw_close) OVER (PARTITION BY instrument_id ORDER BY price_date) AS up,
-    LEAD(raw_close) OVER (PARTITION BY instrument_id ORDER BY price_date) / raw_close AS down
+    LAG(raw_close, 1) OVER w AS p1, LAG(raw_close, 2) OVER w AS p2, LAG(raw_close, 3) OVER w AS p3,
+    LEAD(raw_close, 1) OVER w AS n1, LEAD(raw_close, 2) OVER w AS n2, LEAD(raw_close, 3) OVER w AS n3
   FROM raw
+  WINDOW w AS (PARTITION BY instrument_id ORDER BY price_date)
 ),
+-- A bad tick is a price more than 25% away from the level before it, where the price returns to that level
+-- (within 10%) within 3 days. That catches one-, two- and three-day errors, not just one-day spikes.
+-- Genuine moves that persist are kept (and flagged later as extreme moves).
 flagged AS (
   SELECT price_date, instrument_id, raw_close,
     CASE WHEN raw_close IS NULL OR raw_close <= 0 THEN FALSE
-         WHEN (up > 1.25 AND down < 0.8) OR (up < 0.8 AND down > 1.25) THEN TRUE ELSE FALSE END AS is_bad_tick
-  FROM ticks
+         WHEN EXISTS_BAD = 1 THEN TRUE ELSE FALSE END AS is_bad_tick
+  FROM (
+    SELECT *, CASE WHEN
+      (p1 > 0 AND (raw_close / p1 > 1.25 OR raw_close / p1 < 0.8) AND (
+         (n1 > 0 AND n1 / p1 BETWEEN 0.9 AND 1.1) OR (n2 > 0 AND n2 / p1 BETWEEN 0.9 AND 1.1) OR (n3 > 0 AND n3 / p1 BETWEEN 0.9 AND 1.1)))
+      OR (p2 > 0 AND (raw_close / p2 > 1.25 OR raw_close / p2 < 0.8) AND (
+         (n1 > 0 AND n1 / p2 BETWEEN 0.9 AND 1.1) OR (n2 > 0 AND n2 / p2 BETWEEN 0.9 AND 1.1)))
+      OR (p3 > 0 AND (raw_close / p3 > 1.25 OR raw_close / p3 < 0.8) AND n1 > 0 AND n1 / p3 BETWEEN 0.9 AND 1.1)
+      THEN 1 ELSE 0 END AS EXISTS_BAD
+    FROM ticks
+  ) t
 ),
 good AS (
   SELECT *, CASE WHEN is_bad_tick OR raw_close <= 0 THEN NULL ELSE raw_close END AS good_close

@@ -382,6 +382,16 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
         ("Returns with flows", "Fund valued daily with illustrative client flows (applied end of day). Time-weighted "
                                "return chains daily returns (flows have no effect); Modified Dietz approximates it month "
                                "by month; money-weighted return is the IRR of the opening value, flows and closing value."),
+        ("Release gates (audit, 8 Dec 2026)", "An audit planted errors to find ways a wrong report could still go out, "
+                                               "then closed each one: price errors lasting up to 3 days are removed; a move "
+                                               "over 15% in the first or last 3 days, or over 40% on any day, blocks release "
+                                               "until a named person approves it in approved_moves.csv; a stale feed, a "
+                                               "reference-data typo and a missing calendar day are caught; duplicate prices "
+                                               "and restated published months are flagged. The core maths was recomputed "
+                                               "independently and matched to about 1e-16."),
+        ("Risk conventions", "Volatility and tracking error use the sample standard deviation x sqrt(252); information "
+                             "ratio = mean daily active return x 252 / tracking error; VaR = 5th percentile of daily "
+                             "returns; the first day (no return yet) is excluded from risk statistics."),
         ("Review", "Controls clear what they can; everything else goes to the Review queue with the evidence and what to "
                    "check. Canaries plant known errors in a copy of the pipeline each run to prove the controls still work."),
         ("Risk", "Volatility and tracking error from daily returns × √252; VaR is the 5th percentile daily return; drawdown "

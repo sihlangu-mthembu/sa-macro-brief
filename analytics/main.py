@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import commentary, engine, ingest, report, review
+from . import commentary, engine, gates, ingest, report, review
 
 OUT = Path("reports/fund")
 
@@ -60,9 +60,18 @@ def main(argv=None):
                                        "status": "PASS" if missed == 0 else "FAIL", "measured": float(missed),
                                        "detail": f"{len(can)} planted errors; number a control missed"}]))
     e.execute("CREATE OR REPLACE TABLE dq_results AS SELECT * FROM dq_results UNION ALL SELECT * FROM _dq_canary")
+    # restatements: closed months compared with the last published report, before it is overwritten
+    rs_row, rs = gates.restatements(e, OUT / "data" / "gold_returns_monthly.csv")
+    e.put("_dq_restate", rs_row)
+    e.put("dq_restatements", rs)
+    e.execute("CREATE OR REPLACE TABLE dq_results AS SELECT * FROM dq_results UNION ALL SELECT * FROM _dq_restate")
     dq = e.df("SELECT * FROM dq_results")
     if (dq.status == "FAIL").any():
         print(dq.to_string(index=False))
+        mv = e.df("SELECT * FROM dq_unconfirmed_moves")
+        if len(mv):
+            print("\nMoves to confirm (add each to analytics/approved_moves.csv with a reason and your name):")
+            print(mv.to_string(index=False))
         raise SystemExit("A FAIL-level control failed; report not released.")
     comm = commentary.write(e)
     (OUT / "data" / "commentary.json").write_text(json.dumps({k: v for k, v in comm.items() if k != "facts"}, indent=1))

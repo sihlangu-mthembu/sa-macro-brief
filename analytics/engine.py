@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import config, flows, linking
+from . import config, flows, gates, linking
 
 SQL_DIR = Path(__file__).parent / "sql"
 LAKE = Path("lake")
@@ -91,8 +91,8 @@ class DuckDB:
         self.con.unregister("_frame")
 
 
-def build(engine, inception=None) -> list[dict]:
-    """Run every SQL layer in order; return one lineage row per table built."""
+def build(engine, inception=None, as_of=None) -> list[dict]:
+    """Run every SQL layer in order, then the release gates; return one lineage row per table built."""
     lineage = []
     for name, text, deps in sql_files(inception):
         for stmt in statements(text):
@@ -101,6 +101,12 @@ def build(engine, inception=None) -> list[dict]:
             n = int(engine.df(f"SELECT COUNT(*) AS n FROM {t}").n[0])
             lineage.append({"table_name": t, "built_by": f"analytics/sql/{name}", "depends_on": ", ".join(deps),
                             "rows": n, "sql_sha256": hashlib.sha256(text.encode()).hexdigest()[:12]})
+    rows, moves = gates.run(engine, as_of)
+    engine.put("_dq_gates", rows)
+    engine.execute("CREATE OR REPLACE TABLE dq_results AS SELECT * FROM dq_results UNION ALL SELECT * FROM _dq_gates")
+    engine.put("dq_unconfirmed_moves", moves if len(moves) else
+               pd.DataFrame({"price_date": pd.Series(dtype="object"), "instrument_id": pd.Series(dtype="str"),
+                             "ret": pd.Series(dtype="float")}))
     return lineage
 
 

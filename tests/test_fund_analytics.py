@@ -244,3 +244,83 @@ def test_bn90_fund_of_funds_rules():
     assert c.loc["Largest portfolio max 75%", "exposure"] == pytest.approx(0.66 / 1.068)
     assert c.status.to_dict() == {"Largest portfolio max 75%": "PASS", "Largest portfolio max 60%": "BREACH",
                                   "At least two portfolios": "PASS", "At least three portfolios": "BREACH"}
+
+
+# ------------------------------------------------------------------ audit 8 December 2026: release gates
+from analytics import commentary, config, gates  # noqa: E402
+
+
+def _synthetic_engine(mutate=None, refs=None, as_of=None):
+    from analytics import ingest
+    df = ingest.synthetic(config.INCEPTION, seed=21)
+    days = sorted(df.price_date.unique())
+    df = mutate(df, days) if mutate else df
+    df["source"], df["loaded_at"] = "t", "t"
+    e = engine.DuckDB()
+    e.put("bronze_prices", engine.with_cash(df))
+    for t, f in (refs or engine.ref_frames()).items():
+        e.put(t, f)
+    engine.build(e, as_of=as_of)
+    return e, days
+
+
+def _status(e, name):
+    return e.df("SELECT check_name, status FROM dq_results").set_index("check_name").status[name]
+
+
+def test_valuation_date_error_blocks_release_until_approved(tmp_path, monkeypatch):
+    def tick(df, days):
+        i = df[(df.instrument_id == "STX500") & (df.price_date == days[-1])].index[0]
+        df.loc[i, "close"] /= 100
+        return df
+    e, days = _synthetic_engine(tick)
+    assert _status(e, "Large moves confirmed before release") == "FAIL"
+    # an approval without a name doesn't count; with a reason and a name, the gate opens
+    f = tmp_path / "approved.csv"
+    monkeypatch.setattr(gates, "APPROVED", f)
+    f.write_text(f"instrument_id,price_date,reason,approved_by\nSTX500,{days[-1]},checked,\n")
+    assert _synthetic_engine(tick)[0].df("SELECT status FROM dq_results WHERE check_name LIKE 'Large moves%'").status[0] == "FAIL"
+    f.write_text(f"instrument_id,price_date,reason,approved_by\nSTX500,{days[-1]},confirmed with issuer,Analyst A\n")
+    assert _synthetic_engine(tick)[0].df("SELECT status FROM dq_results WHERE check_name LIKE 'Large moves%'").status[0] == "PASS"
+
+
+def test_two_day_error_is_removed():
+    def two(df, days):
+        m = (df.instrument_id == "STXIND") & df.price_date.isin(days[200:202])
+        df.loc[m, "close"] /= 100
+        return df
+    e, days = _synthetic_engine(two)
+    bad = e.df("SELECT price_date FROM silver_prices WHERE instrument_id = 'STXIND' AND is_bad_tick")
+    assert {str(d)[:10] for d in bad.price_date} >= {str(days[200]), str(days[201])}
+
+
+def test_stale_feed_and_reference_data_fail():
+    import datetime as dt
+    e, days = _synthetic_engine(as_of=dt.date(2030, 1, 7))
+    assert _status(e, "Prices are fresh (valuation date close to the run date)") == "FAIL"
+    refs = engine.ref_frames()
+    w = refs["ref_weights"]
+    w.loc[(w.side == "benchmark") & (w.instrument_id == "STX40"), "target_weight"] = 0.40
+    e, _ = _synthetic_engine(refs=refs)
+    assert _status(e, "Reference data valid (weights, classes, limits)") == "FAIL"
+
+
+def test_restatement_of_a_closed_month_is_flagged(tmp_path):
+    e, _ = _synthetic_engine()
+    pub = e.df("SELECT * FROM gold_returns_monthly")
+    path = tmp_path / "m.csv"
+    pub.to_csv(path, index=False)
+    row, moved = gates.restatements(e, path)
+    assert row.status[0] == "PASS" and moved.empty
+    pub.loc[0, "port_ret"] += 0.001                       # the published January figure differs from today's
+    pub.to_csv(path, index=False)
+    row, moved = gates.restatements(e, path)
+    assert row.status[0] == "WARN" and len(moved) == 1
+
+
+def test_commentary_period_and_words():
+    facts = [{"id": "fund_ytd", "label": "", "value": 0.0939, "keys": ["fund"], "unit": "%", "period": "ytd"},
+             {"id": "fund_month", "label": "", "value": 0.012, "keys": ["fund"], "unit": "%", "period": "month"}]
+    assert commentary.check_sentence("The fund returned 9.39% year to date.", facts) is None
+    assert "ytd figure" in commentary.check_sentence("The fund returned 9.39% this month.", facts)
+    assert "words" in commentary.check_sentence("The fund returned about nine percent this year.", facts)

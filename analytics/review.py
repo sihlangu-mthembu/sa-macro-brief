@@ -34,7 +34,7 @@ def queue(e, comm: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
     # 1. controls that did not pass
     dq = e.df("SELECT * FROM dq_results")
     detailed = {"Missing prices filled with last good price", "Bad ticks removed", "Extreme daily moves after cleaning",
-                "Modified Dietz close to the daily time-weighted return"}   # these WARNs are listed row by row below
+                "Modified Dietz close to the daily time-weighted return", "Published months unchanged (no restatement)"}   # these WARNs are listed row by row below
     for r in dq.itertuples():
         if r.status == "FAIL" or (r.status == "WARN" and r.check_name not in detailed):
             add(1 if r.status == "FAIL" else 2, "Controls", r.check_name, f"Control status {r.status}",
@@ -50,6 +50,17 @@ def queue(e, comm: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
     for r in big.itertuples():
         add(2, "Prices", f"{r.instrument_id} on {str(r.price_date)[:10]}", "Daily move over 15% kept after cleaning",
             f"return {r.ret:+.2%}", "Confirm a real event (results, corporate action) before reporting")
+
+    # 2b. published numbers that changed: a client has already seen the old figure
+    try:
+        rs = e.df("SELECT * FROM dq_restatements")
+    except Exception:
+        rs = pd.DataFrame()
+    for r in rs.itertuples():
+        add(1, "Restatement", f"Published month {str(r.month_start)[:7]} changed",
+            "A closed month's return differs from the last published report",
+            f"fund {r.published_fund:+.4%} -> {r.now_fund:+.4%}; benchmark {r.published_bench:+.4%} -> {r.now_bench:+.4%}",
+            "Find the price that was revised, and decide whether to restate to the client and how to explain it")
 
     # 3. limits: today's warnings and breaches first, then history the client report will mention
     cl = e.df("SELECT * FROM gold_compliance_latest")
@@ -129,6 +140,17 @@ def _canary_prices() -> pd.DataFrame:
     # (c) a genuine 20% jump that does not reverse: must be kept but flagged
     g = (df.instrument_id == "GLD") & (df.price_date >= days[150])
     df.loc[g, "close"] *= 1.20
+    # (d) audit 8 Dec: a price 100x too small for two days in a row (the old rule only caught one-day spikes)
+    m = (df.instrument_id == "STXIND") & df.price_date.isin(days[200:202])
+    df.loc[m, "close"] /= 100
+    # (e) audit 8 Dec: a price 100x too small on the valuation date, where no later price can show the reversal
+    i = df[(df.instrument_id == "STXRES") & (df.price_date == days[-1])].index[0]
+    df.loc[i, "close"] /= 100
+    # (f) audit 8 Dec: the calendar instrument (Satrix 40) missing one day that everything else traded
+    df = df[~((df.instrument_id == "STX40") & (df.price_date == days[300]))]
+    # (g) audit 8 Dec: two different prices for one instrument and day
+    dup = df[(df.instrument_id == "STXPRO") & (df.price_date == days[250])].assign(close=lambda x: x.close * 1.02)
+    df = pd.concat([df, dup], ignore_index=True)
     df["source"], df["loaded_at"] = "canary", "canary"
     return df, days
 
@@ -168,6 +190,16 @@ def canaries(live_engine) -> pd.DataFrame:
            bool(((ex.instrument_id == "CSPROP") & (ex.issue == "Missing price filled")).any()))
     record("Real 20% jump in gold that doesn't reverse", "Extreme daily moves after cleaning", "WARN, price kept",
            dq.get("Extreme daily moves after cleaning") == "WARN" and not has("GLD", days[150], "Bad tick removed"))
+    record("Price 100x too small for two days in a row (STXIND)", "Bad ticks removed (now up to 3-day errors)",
+           "both days in the exceptions list", has("STXIND", days[200], "Bad tick removed") and
+           has("STXIND", days[201], "Bad tick removed"))
+    mv = c.df("SELECT instrument_id, price_date FROM dq_unconfirmed_moves")
+    record("Price 100x too small on the valuation date (STXRES)", "Large moves confirmed before release", "FAIL",
+           dq.get("Large moves confirmed before release") == "FAIL" and "STXRES" in set(mv.instrument_id))
+    record("Satrix 40 (the calendar) missing one trading day", "Trading calendar complete", "WARN",
+           dq.get("Trading calendar complete") == "WARN")
+    record("Two prices for one instrument and day (STXPRO)", "No duplicate prices", "WARN",
+           dq.get("No duplicate prices") == "WARN")
     comp = c.df("SELECT status FROM gold_compliance_daily WHERE rule_name = 'Canary: offshore max 10%' "
                 "AND price_date = (SELECT MAX(price_date) FROM gold_compliance_daily)")
     record("Offshore limit set to 10% (fund holds ~27%)", "Compliance monitor", "BREACH",
@@ -176,6 +208,30 @@ def canaries(live_engine) -> pd.DataFrame:
               "AND price_date = (SELECT MAX(price_date) FROM gold_compliance_daily)")
     record("BN 90 minimum set to 12 portfolios (fund holds 7 CIS ETFs)", "Compliance monitor (BN 90 fund of funds)", "BREACH",
            not bn.empty and bn.status.iloc[0] == "BREACH")
+
+    # a feed that stopped five trading days ago, and a typo in the reference data: each in its own build
+    clean = ingest.synthetic(config.INCEPTION, seed=11)
+    clean["source"], clean["loaded_at"] = "canary", "canary"
+    stale = clean[clean.price_date <= days[-6]]
+    s1 = eng.DuckDB()
+    s1.put("bronze_prices", eng.with_cash(stale))
+    for t, f in eng.ref_frames().items():
+        s1.put(t, f)
+    eng.build(s1)
+    st = s1.df("SELECT check_name, status FROM dq_results").set_index("check_name").status
+    record("Price feed stopped five trading days early", "Prices are fresh (valuation date close to the run date)",
+           "FAIL", st.get("Prices are fresh (valuation date close to the run date)") == "FAIL")
+    s2 = eng.DuckDB()
+    s2.put("bronze_prices", eng.with_cash(clean))
+    typo = eng.ref_frames()
+    w = typo["ref_weights"]
+    w.loc[(w.side == "portfolio") & (w.instrument_id == "STX500"), "target_weight"] = 0.22   # 27% typed as 22%
+    for t, f in typo.items():
+        s2.put(t, f)
+    eng.build(s2)
+    st = s2.df("SELECT check_name, status FROM dq_results").set_index("check_name").status
+    record("Target weight typed as 22% instead of 27%", "Reference data valid (weights, classes, limits)", "FAIL",
+           st.get("Reference data valid (weights, classes, limits)") == "FAIL")
 
     # tamper with gold tables, rerun the control SQL, expect FAIL
     dq_sql = next(t for n, t, _ in eng.sql_files() if n.startswith("90_"))
@@ -209,6 +265,9 @@ def canaries(live_engine) -> pd.DataFrame:
         ("Benchmark's number given to the fund", f"The fund returned {p(bench)} year to date.", abs(fund - bench) > 1e-4),
         ("Direction reversed", "The fund " + ("lagged" if active > 0 else "outperformed") + " the benchmark year to date.",
          True),
+        ("Year-to-date figure called 'this month' (audit 8 Dec)", f"The fund returned {p(fund)} this month.",
+         abs(by["fund_month"]["value"] - fund) > 1e-4),
+        ("Number written in words (audit 8 Dec)", "The fund returned about thirty percent year to date.", True),
     ]
     offshore = [r for r in commentary.facts_for(live_engine)["compliance"] if "offshore" in r["rule_name"].lower()]
     if offshore and all(r["status"] == "PASS" for r in offshore):   # only a false claim if every offshore rule passed

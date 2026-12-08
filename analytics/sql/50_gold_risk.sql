@@ -32,7 +32,9 @@ GROUP BY p.period, p.ord, p.start_date;
 CREATE OR REPLACE TABLE gold_risk AS
 WITH bounds AS (
   SELECT '1 year' AS window_name, (SELECT MIN(price_date) FROM gold_index_daily WHERE days_back <= 252) AS start_date
-  UNION ALL SELECT 'Since inception', (SELECT MIN(price_date) FROM gold_returns_daily)
+  -- the first day has no return (it is the starting price), so it is left out of the risk statistics
+  UNION ALL SELECT 'Since inception', (SELECT MIN(price_date) FROM gold_returns_daily
+                                       WHERE price_date > (SELECT MIN(price_date) FROM gold_returns_daily))
 ),
 r AS (SELECT b.window_name, d.* FROM bounds b JOIN gold_returns_daily d ON d.price_date >= b.start_date),
 idx AS (

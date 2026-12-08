@@ -29,7 +29,11 @@ PERIOD_WORDS = {
 }
 POS = r"\b(outperform\w*|ahead of|beat|exceed\w*)\b"
 NEG = r"\b(underperform\w*|lag\w*|behind|trail\w*|short of)\b"
-ADD = r"\b(add\w*|contribut\w* positively|helped|boost\w*|positive contribut\w*)\b"
+ADD = r"\b(add\w*|contribut\w* positively|helped|boost\w*|positive contribut\w*|drove|driv(?:e|es|ing|en))\b"
+# numbers written in words can't be checked against the data, so they aren't allowed next to a unit
+WORD_NUM = re.compile(r"\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|"
+                      r"thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|half|quarter)\b[\w\s-]{0,12}?"
+                      r"\b(?:percent|per cent|percentage points?|basis points)\b", re.I)
 SUB = r"\b(detract\w*|cost|hurt|drag\w*|subtract\w*|negative contribut\w*|weigh\w*)\b"
 
 
@@ -101,17 +105,25 @@ NUM = re.compile(r"([-+−]?\d+(?:\.\d+)?)\s*(%|percentage points?|pp\b|bps\b|ba
 BARE = re.compile(r"(?<![\w.])([-+−]?\d+\.\d+)(?!\s*(?:%|percentage|pp\b|bps\b|basis)|\d)", re.I)
 
 
-def _period_of(sentence: str) -> str:
+def _period_named(sentence: str) -> str | None:
+    """The period the sentence names explicitly, or None."""
     s = sentence.lower()
     for per, pats in PERIOD_WORDS.items():
         if any(re.search(p, s) for p in pats):
             return per
-    return "month"
+    return None
+
+
+def _period_of(sentence: str) -> str:
+    return _period_named(sentence) or "month"
 
 
 def check_sentence(sentence: str, facts: list[dict]) -> str | None:
     """None if the sentence is supported by the facts, otherwise the reason it fails."""
     s = sentence.lower()
+    if WORD_NUM.search(sentence):
+        return "a number is written in words, so it can't be checked; use digits"
+    named_period = _period_named(sentence)
     for raw, unit in NUM.findall(sentence) + [(b, "pp") for b in BARE.findall(sentence)]:
         v = float(raw.replace("−", "-"))
         if unit.lower().startswith(("bps", "basis")):
@@ -126,6 +138,10 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
         named = [f for f in hits if any(k in s for k in f["keys"])]
         if v < 0 and not any(f["value"] < 0 for f in named):
             return f"{raw} has the wrong sign"
+        # the number must belong to the period the sentence names (a year-to-date figure can't be "this month")
+        dated = [f for f in named if f.get("period")]
+        if named_period and dated and not any(f["period"] == named_period for f in dated):
+            return f"{raw} is the {dated[0]['period']} figure, but the sentence says {named_period}"
     per = _period_of(sentence)
     active = next((f["value"] for f in facts if f["id"] == f"active_{per}"), None)
     if active is not None and re.search(POS, s) and active < 0:
