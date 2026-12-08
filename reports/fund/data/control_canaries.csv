@@ -1,0 +1,14 @@
+canary,control,expected,result
+Satrix 40 price 100x too small for one day,Bad ticks removed,row in the exceptions list,CAUGHT
+Five missing days in a row (STXFIN),Stale prices (more than 3 days unchanged by a fill),FAIL,CAUGHT
+Missing day (CSPROP),Missing prices filled with last good price,row in the exceptions list,CAUGHT
+Real 20% jump in gold that doesn't reverse,Extreme daily moves after cleaning,"WARN, price kept",CAUGHT
+Offshore limit set to 10% (fund holds ~27%),Compliance monitor,BREACH,CAUGHT
+Attribution effect nudged by 0.1%,Attribution effects add up to active return,FAIL,CAUGHT
+One day's weight scaled by 1%,Weights sum to 100% every day,FAIL,CAUGHT
+Monthly fund return nudged by 0.05%,Daily returns reconcile to monthly holdings x weights,FAIL,CAUGHT
+"Correct fund return, year to date",Commentary fact-check,kept (no false alarm),CAUGHT
+Made-up number,Commentary fact-check,removed,CAUGHT
+Benchmark's number given to the fund,Commentary fact-check,removed,CAUGHT
+Direction reversed,Commentary fact-check,removed,CAUGHT
+False breach claim,Commentary fact-check,removed,CAUGHT

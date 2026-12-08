@@ -1,10 +1,10 @@
 {
- "run_id": "20261207T230031Z",
+ "run_id": "20261208T100217Z",
  "engine": "DuckDB",
- "code_version": "e49b70c",
+ "code_version": "73fca32",
  "source": "Yahoo Finance (total-return close)",
- "bronze_sha256": "1bf36c552e23",
- "bronze_rows": 5368,
- "valuation_date": "2026-12-04",
- "built_at": "2026-12-07T23:00:32+00:00"
+ "bronze_sha256": "07e6854177f2",
+ "bronze_rows": 5390,
+ "valuation_date": "2026-12-08",
+ "built_at": "2026-12-08T10:02:18+00:00"
 }

@@ -1,23 +1,22 @@
 # Demo Balanced Fund (Reg 28): November 2026
 
-*Data to 2026-12-04 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261207T230031Z · code e49b70c*
+*Data to 2026-12-08 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261208T100217Z · code 73fca32*
 
-**Demo Balanced Fund outperformed its benchmark in November and year‑to‑date.**
+**Demo Balanced Fund outperformed its benchmark in November 2026 and YTD.**
 
-- In November 2026 the fund returned 0.71% versus the benchmark’s 0.53%, outpacing it by 0.18 percentage points.
-- Year to date the fund returned 1.70% compared with the benchmark’s -0.16%, outpacing it by 1.86 percentage points.
-- In November 2026 SA bonds added 0.15 percentage points and SA equity added 0.08 percentage points, both through a mix of allocation and selection effects, while SA property contributed 0.09 percentage points via selection.
-- Offshore equity detracted 0.02 percentage points despite a small positive allocation effect and Commodities detracted 0.12 percentage points through allocation.
-- Tracking error over the past year was 3.26% and the maximum drawdown was -7.04%.
-- All Regulation 28 and mandate limits were within their thresholds, with offshore assets at 26.97% of a 27% limit and SA equity at 40.33% above its 35% minimum.
+- In November 2026 the fund returned 0.71% versus the benchmark 0.53%, giving an active return of +0.18 percentage points.
+- Year to date the fund returned 1.70% versus the benchmark -0.16%, giving an active return of +1.86 percentage points.
+- Commodities detracted in November 2026 with a total contribution of -0.12 percentage points from allocation effects, and offshore equity detracted with a total contribution of -0.02 percentage points driven by selection effects.
+- SA bonds added +0.15 percentage points through both allocation (+0.03) and selection (+0.13) effects, while SA equity added +0.08 percentage points (allocation -0.04, selection +0.13) and SA property added +0.09 percentage points via selection.
+- Tracking error (1 year annualised) was 3.27% and maximum drawdown (1 year) was -7.04%; all Regulation 28 and mandate limits are within limits (PASS).
 
 | Period | Fund | Benchmark | Active |
 |---|---|---|---|
-| MTD | 0.52% | 0.39% | +0.14% |
-| QTD | 0.40% | 0.06% | +0.33% |
-| YTD | 2.23% | 0.23% | +2.00% |
-| 1 year | 3.73% | 2.09% | +1.65% |
-| Since inception | 28.47% | 24.20% | +4.26% |
+| MTD | 0.30% | 0.51% | -0.21% |
+| QTD | 0.18% | 0.19% | -0.01% |
+| YTD | 2.01% | 0.36% | +1.65% |
+| 1 year | 3.42% | 2.05% | +1.37% |
+| Since inception | 28.19% | 24.36% | +3.83% |
 
 | Control | Status |
 |---|---|
@@ -30,15 +29,37 @@
 | Attribution effects add up to active return | PASS |
 | Extreme daily moves after cleaning | PASS |
 | Linked attribution matches YTD and since-inception active return | PASS |
+| Time-weighted return with flows equals the performance table | PASS |
+| Fund value rolls forward: opening + gain + flows = closing | PASS |
+| Units x unit price = fund value | PASS |
+| Modified Dietz close to the daily time-weighted return | WARN |
+| Controls catch planted errors (canaries) | PASS |
 
 | Limit | Exposure | Limit | Status |
 |---|---|---|---|
-| Offshore assets | 26.76% | 45% | PASS |
-| Equities (SA + offshore) | 67.17% | 75% | PASS |
-| Property | 4.92% | 25% | PASS |
-| Commodities | 3.06% | 10% | PASS |
-| Offshore assets (fund mandate) | 26.76% | 28% | PASS |
-| SA equity (fund mandate) | 40.41% | 35% | PASS |
-| Cash (fund mandate) | 4.98% | 2% | PASS |
+| Offshore assets | 26.50% | 45% | PASS |
+| Equities (SA + offshore) | 67.00% | 75% | PASS |
+| Property | 4.93% | 25% | PASS |
+| Commodities | 3.12% | 10% | PASS |
+| Offshore assets (fund mandate) | 26.50% | 28% | PASS |
+| SA equity (fund mandate) | 40.50% | 35% | PASS |
+| Cash (fund mandate) | 4.99% | 2% | PASS |
+
+| Return with flows | Time-weighted (daily) | Time-weighted (Modified Dietz) | Money-weighted (IRR) |
+|---|---|---|---|
+| YTD | 2.01% | 2.02% | 1.90% |
+| Since inception | 28.19% | 28.49% | 27.96% |
+
+Review queue: 7 items for an analyst
+
+| # | Priority | Area | Item | Why |
+|---|---|---|---|---|
+| 1 | Medium | Flows | +25.0m on 2025-04-03 | Large flow |
+| 2 | Medium | Flows | -15.0m on 2025-11-03 | Large flow |
+| 3 | Medium | Flows | +10.0m on 2026-06-01 | Large flow |
+| 4 | Medium | Prices | STX40 on 2025-04-25 | Bad tick removed |
+| 5 | Low | Attribution | Linking method matters (Since inception) | Carino, Menchero and GRAP differ by more than 0.05% for 1 asset class |
+| 6 | Low | Compliance | Offshore assets (fund mandate) | Breached during the period (not on the valuation date) |
+| 7 | Low | Flows | Modified Dietz, 2025-04 | Approximation drifts from the daily return |
 
 Illustration only; not investment advice.
