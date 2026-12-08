@@ -1,0 +1,19 @@
+{
+  "name": "Fund analytics",
+  "dataColors": [
+    "#1F3864",
+    "#2E75B6",
+    "#9DC3E6",
+    "#C55A11",
+    "#548235",
+    "#7F7F7F",
+    "#BF9000",
+    "#843C0C"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1F3864",
+  "good": "#548235",
+  "neutral": "#BF9000",
+  "bad": "#C00000"
+}

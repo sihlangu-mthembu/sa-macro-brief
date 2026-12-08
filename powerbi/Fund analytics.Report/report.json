@@ -1,0 +1,134 @@
+{
+  "config": "{\"version\": \"5.43\", \"activeSectionIndex\": 0, \"themeCollection\": {\"customTheme\": {\"name\": \"FundTheme.json\", \"version\": \"5.43\", \"type\": 1}}}",
+  "layoutOptimization": 0,
+  "filters": "[]",
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "RegisteredResources",
+        "type": 1,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "path": "FundTheme.json",
+            "name": "FundTheme.json"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "FundDashboard",
+      "displayName": "Fund dashboard",
+      "displayOption": 1,
+      "ordinal": 0,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 60,
+          "z": 0,
+          "width": 200,
+          "height": 110,
+          "config": "{\"name\": \"card0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 60, \"z\": 0, \"width\": 200, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Performance.YTD fund return\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"Performance\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"YTD fund return\"}, \"Name\": \"Performance.YTD fund return\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'YTD fund return'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 227,
+          "y": 60,
+          "z": 0,
+          "width": 200,
+          "height": 110,
+          "config": "{\"name\": \"card1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 227, \"y\": 60, \"z\": 0, \"width\": 200, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Performance.YTD benchmark return\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"Performance\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"YTD benchmark return\"}, \"Name\": \"Performance.YTD benchmark return\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'YTD benchmark return'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 434,
+          "y": 60,
+          "z": 0,
+          "width": 200,
+          "height": 110,
+          "config": "{\"name\": \"card2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 434, \"y\": 60, \"z\": 0, \"width\": 200, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Performance.YTD active return\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"Performance\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"YTD active return\"}, \"Name\": \"Performance.YTD active return\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'YTD active return'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 641,
+          "y": 60,
+          "z": 0,
+          "width": 200,
+          "height": 110,
+          "config": "{\"name\": \"card3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 641, \"y\": 60, \"z\": 0, \"width\": 200, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Performance.Tracking error (1y)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"Performance\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"Tracking error (1y)\"}, \"Name\": \"Performance.Tracking error (1y)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Tracking error (1y)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 848,
+          "y": 60,
+          "z": 0,
+          "width": 200,
+          "height": 110,
+          "config": "{\"name\": \"card4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 848, \"y\": 60, \"z\": 0, \"width\": 200, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Performance.Information ratio (1y)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"Performance\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"Information ratio (1y)\"}, \"Name\": \"Performance.Information ratio (1y)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Information ratio (1y)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1055,
+          "y": 60,
+          "z": 0,
+          "width": 200,
+          "height": 110,
+          "config": "{\"name\": \"card5\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1055, \"y\": 60, \"z\": 0, \"width\": 200, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Performance.Limits breached\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"p\", \"Entity\": \"Performance\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"p\"}}, \"Property\": \"Limits breached\"}, \"Name\": \"Performance.Limits breached\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Limits breached'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 185,
+          "z": 0,
+          "width": 720,
+          "height": 300,
+          "config": "{\"name\": \"growth\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 185, \"z\": 0, \"width\": 720, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Growth.price_date\", \"active\": true}], \"Y\": [{\"queryRef\": \"Sum(Growth.port_index)\"}, {\"queryRef\": \"Sum(Growth.bench_index)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"g\", \"Entity\": \"Growth\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"g\"}}, \"Property\": \"price_date\"}, \"Name\": \"Growth.price_date\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"g\"}}, \"Property\": \"port_index\"}}, \"Function\": 0}, \"Name\": \"Sum(Growth.port_index)\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"g\"}}, \"Property\": \"bench_index\"}}, \"Function\": 0}, \"Name\": \"Sum(Growth.bench_index)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Growth of R1: fund vs benchmark'\"}}}}}]}, \"columnProperties\": {\"Growth.price_date\": {\"displayName\": \"Date\"}, \"Sum(Growth.port_index)\": {\"displayName\": \"Fund\"}, \"Sum(Growth.bench_index)\": {\"displayName\": \"Benchmark\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 750,
+          "y": 185,
+          "z": 0,
+          "width": 510,
+          "height": 300,
+          "config": "{\"name\": \"attribution\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 750, \"y\": 185, \"z\": 0, \"width\": 510, \"height\": 300}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Attribution YTD.asset_class\", \"active\": true}], \"Y\": [{\"queryRef\": \"Sum(Attribution YTD.allocation)\"}, {\"queryRef\": \"Sum(Attribution YTD.selection)\"}, {\"queryRef\": \"Sum(Attribution YTD.interaction)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"a\", \"Entity\": \"Attribution YTD\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"asset_class\"}, \"Name\": \"Attribution YTD.asset_class\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"allocation\"}}, \"Function\": 0}, \"Name\": \"Sum(Attribution YTD.allocation)\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"selection\"}}, \"Function\": 0}, \"Name\": \"Sum(Attribution YTD.selection)\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"a\"}}, \"Property\": \"interaction\"}}, \"Function\": 0}, \"Name\": \"Sum(Attribution YTD.interaction)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'YTD attribution by asset class (Brinson-Fachler, Carino-linked)'\"}}}}}]}, \"columnProperties\": {\"Attribution YTD.asset_class\": {\"displayName\": \"Asset class\"}, \"Sum(Attribution YTD.allocation)\": {\"displayName\": \"Allocation\"}, \"Sum(Attribution YTD.selection)\": {\"displayName\": \"Selection\"}, \"Sum(Attribution YTD.interaction)\": {\"displayName\": \"Interaction\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 495,
+          "z": 0,
+          "width": 720,
+          "height": 210,
+          "config": "{\"name\": \"compliance\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 495, \"z\": 0, \"width\": 720, \"height\": 210}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Compliance.rule_name\"}, {\"queryRef\": \"Compliance.kind\"}, {\"queryRef\": \"Sum(Compliance.limit_value)\"}, {\"queryRef\": \"Sum(Compliance.exposure)\"}, {\"queryRef\": \"Compliance.status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Compliance\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"rule_name\"}, \"Name\": \"Compliance.rule_name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"kind\"}, \"Name\": \"Compliance.kind\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"limit_value\"}}, \"Function\": 0}, \"Name\": \"Sum(Compliance.limit_value)\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"exposure\"}}, \"Function\": 0}, \"Name\": \"Sum(Compliance.exposure)\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"status\"}, \"Name\": \"Compliance.status\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Regulation 28 and mandate limits (latest day)'\"}}}}}]}, \"objects\": {\"total\": [{\"properties\": {\"totals\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"columnProperties\": {\"Compliance.rule_name\": {\"displayName\": \"Rule\"}, \"Compliance.kind\": {\"displayName\": \"Type\"}, \"Sum(Compliance.limit_value)\": {\"displayName\": \"Limit\"}, \"Sum(Compliance.exposure)\": {\"displayName\": \"Exposure\"}, \"Compliance.status\": {\"displayName\": \"Status\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 750,
+          "y": 495,
+          "z": 0,
+          "width": 510,
+          "height": 210,
+          "config": "{\"name\": \"dq\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 750, \"y\": 495, \"z\": 0, \"width\": 510, \"height\": 210}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Data quality.check_name\"}, {\"queryRef\": \"Data quality.status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Data quality\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"check_name\"}, \"Name\": \"Data quality.check_name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"status\"}, \"Name\": \"Data quality.status\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Data-quality controls (this run)'\"}}}}}]}, \"objects\": {\"total\": [{\"properties\": {\"totals\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"columnProperties\": {\"Data quality.check_name\": {\"displayName\": \"Check\"}, \"Data quality.status\": {\"displayName\": \"Status\"}}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 8,
+          "z": 1,
+          "width": 1240,
+          "height": 45,
+          "config": "{\"name\": \"title\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 1, \"width\": 1240, \"height\": 45}}], \"singleVisual\": {\"visualType\": \"textbox\", \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Demo Balanced Fund (Reg 28) vs composite benchmark\", \"textStyle\": {\"fontSize\": \"18pt\", \"fontWeight\": \"bold\", \"color\": \"#1F3864\"}}, {\"value\": \"   \\u00b7   Demo fund from JSE ETFs; illustration only, not advice\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#808080\"}}]}]}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}
