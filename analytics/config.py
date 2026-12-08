@@ -26,6 +26,9 @@ INSTRUMENTS = [
     ("CASH", "Cash (accrues at the SARB repo rate)", None, "Cash", "Cash"),
 ]
 OFFSHORE = {"STX500", "STXWDM"}   # for the Reg 28 offshore limit
+# Holdings that are collective investment scheme portfolios (CIS ETFs). NewGold is listed like an ETF but is
+# issued as debentures, not as a CIS portfolio, so it doesn't count towards the BN 90 fund-of-funds rules.
+CIS = {"STXIND", "STXFIN", "STXRES", "STX40", "CSPROP", "STXPRO", "STXGOV", "STXILB", "STX500", "STXWDM"}
 
 # Target weights, rebalanced at each month start; buy-and-hold inside the month (weights drift).
 PORTFOLIO = {"STXIND": 0.16, "STXFIN": 0.10, "STXRES": 0.14, "CSPROP": 0.05, "STXGOV": 0.15, "STXILB": 0.05,
@@ -36,7 +39,7 @@ BENCHMARK = {"STX40": 0.45, "STXPRO": 0.05, "STXGOV": 0.22, "STXWDM": 0.23, "CAS
 CASH_RATE = 0.0675
 
 # Regulation 28 of the Pension Funds Act (maximum % of fund) and the fund's own mandate limits.
-# kind: "max" or "min"; warn_buffer: how close to the limit triggers WARN.
+# kind: "max" or "min"; warn_buffer: how close to the limit triggers WARN; optional unit: "pct" (default) or "count".
 LIMITS = [
     ("REG28", "Offshore assets", "offshore", "max", 0.45, 0.02),
     ("REG28", "Equities (SA + offshore)", "Equity", "max", 0.75, 0.02),
@@ -45,7 +48,14 @@ LIMITS = [
     ("MANDATE", "Offshore assets (fund mandate)", "offshore", "max", 0.28, 0.005),
     ("MANDATE", "SA equity (fund mandate)", "SA equity", "min", 0.35, 0.01),
     ("MANDATE", "Cash (fund mandate)", "Cash", "min", 0.02, 0.005),
+    # Board Notice 90 of 2014 (CISCA), Chapter III: the fund is unitised and holds CIS ETFs, so it is treated as a
+    # fund-of-funds portfolio. Para 10(a): at least two other portfolios, none above 75% of market value. A
+    # market-driven excess is allowed but no further purchases may be made while it lasts (para 10(b)).
+    ("BN90", "Fund of funds: largest single underlying portfolio", "largest_cis", "max", 0.75, 0.05),
+    ("BN90", "Fund of funds: number of underlying portfolios", "cis_count", "min", 2, 0, "count"),
 ]
+# Not modelled, and why: BN 52 of 2015 governs hedge funds (this fund isn't one); Reg 28 issuer limits and
+# BN 90 per-issuer equity limits need look-through to the ETFs' constituents, which free data doesn't give.
 
 # Attribution linking: the method reported as the headline. Carino, Menchero and GRAP are all computed and
 # compared on the Attribution sheet, so a reviewer can see whether the choice of method matters.

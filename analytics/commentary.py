@@ -57,7 +57,7 @@ def facts_for(engine) -> dict:
     ytd_attr = linked(attr[attr.month_start <= m.month_start.date()], f"{m.month_start.year}-01-01").set_index("asset_class")
     risk = engine.df("SELECT * FROM gold_risk").set_index("window_name")
     comp_latest = engine.df("SELECT rule_name, kind, status, exposure, limit_value FROM gold_compliance_daily "
-                            "WHERE price_date = (SELECT MAX(price_date) FROM gold_compliance_daily "
+                            "WHERE unit = 'pct' AND price_date = (SELECT MAX(price_date) FROM gold_compliance_daily "
                             f"WHERE price_date <= DATE '{m.last_date.date()}')")
     month_name = m.month_start.strftime("%B %Y")
 

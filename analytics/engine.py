@@ -29,12 +29,14 @@ GOLD_EXPORTS = ["gold_performance", "gold_risk", "gold_attribution_monthly", "go
 
 def ref_frames() -> dict[str, pd.DataFrame]:
     inst = pd.DataFrame([{"instrument_id": i, "name": n, "ticker": t, "asset_class": a, "reg28_category": c,
-                          "is_offshore": i in config.OFFSHORE} for i, n, t, a, c in config.INSTRUMENTS])
+                          "is_offshore": i in config.OFFSHORE, "is_cis": i in config.CIS}
+                         for i, n, t, a, c in config.INSTRUMENTS])
     weights = pd.DataFrame([{"side": s, "instrument_id": k, "target_weight": v}
                             for s, w in (("portfolio", config.PORTFOLIO), ("benchmark", config.BENCHMARK))
                             for k, v in w.items()])
-    limits = pd.DataFrame([{"limit_id": n, "regime": r, "rule_name": name, "dimension": d, "kind": k,
-                            "limit_value": v, "warn_buffer": b} for n, (r, name, d, k, v, b) in enumerate(config.LIMITS, 1)])
+    limits = pd.DataFrame([{"limit_id": n, "regime": t[0], "rule_name": t[1], "dimension": t[2], "kind": t[3],
+                            "limit_value": float(t[4]), "warn_buffer": float(t[5]), "unit": t[6] if len(t) > 6 else "pct"}
+                           for n, t in enumerate(config.LIMITS, 1)])
     return {"ref_instruments": inst, "ref_weights": weights, "ref_limits": limits}
 
 
@@ -187,7 +189,8 @@ def run(engine=None) -> dict:
         SELECT * FROM gold_compliance_daily WHERE price_date = (SELECT MAX(price_date) FROM gold_compliance_daily)""")
     engine.execute("""CREATE OR REPLACE TABLE gold_compliance_events AS
         SELECT rule_name, regime, status, MIN(price_date) AS first_date, MAX(price_date) AS last_date, COUNT(*) AS days,
-               MAX(exposure) AS max_exposure, MIN(exposure) AS min_exposure, MAX(limit_value) AS limit_value
+               MAX(exposure) AS max_exposure, MIN(exposure) AS min_exposure, MAX(limit_value) AS limit_value,
+               MAX(unit) AS unit
         FROM gold_compliance_daily WHERE status <> 'PASS' GROUP BY rule_name, regime, status""")
     engine.execute("""CREATE OR REPLACE TABLE gold_holdings_latest AS
         SELECT w.side, w.instrument_id, i.name, i.asset_class, w.target_weight, w.w_eod AS weight

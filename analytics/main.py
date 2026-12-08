@@ -31,7 +31,9 @@ def markdown(comm, meta, perf, dq, cl, flows, queue) -> str:
         lines.append(f"| {r.period} | {r.port_ret:.2%} | {r.bench_ret:.2%} | {r.active_ret:+.2%} |")
     lines += ["", "| Control | Status |", "|---|---|"] + [f"| {r.check_name} | {r.status} |" for r in dq.itertuples()]
     lines += ["", "| Limit | Exposure | Limit | Status |", "|---|---|---|---|"]
-    lines += [f"| {r.rule_name} | {r.exposure:.2%} | {r.limit_value:.0%} | {r.status} |" for r in cl.itertuples()]
+    fmt = lambda v, u, d: f"{v:.0f}" if u == "count" else f"{v:.{d}%}"  # noqa: E731
+    lines += [f"| {r.rule_name} | {fmt(r.exposure, r.unit, 2)} | {fmt(r.limit_value, r.unit, 0)} | {r.status} |"
+              for r in cl.itertuples()]
     lines += ["", "| Return with flows | Time-weighted (daily) | Time-weighted (Modified Dietz) | Money-weighted (IRR) |",
               "|---|---|---|---|"]
     lines += [f"| {r.period} | {r.twr_daily:.2%} | {r.twr_modified_dietz:.2%} | {r.mwr_period:.2%} |" for r in flows.itertuples()]

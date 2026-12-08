@@ -281,17 +281,18 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
 
     # ---------------- Compliance
     ws = wb.create_sheet("Compliance")
-    ws["A1"], ws["A1"].font = "Regulation 28 and mandate limits (end-of-day weights)", TITLE
+    ws["A1"], ws["A1"].font = "Regulation 28, BN 90 and mandate limits (end-of-day weights)", TITLE
     cl = engine.df("SELECT * FROM gold_compliance_latest ORDER BY limit_id")
     _header(ws, 3, ["Regime", "Rule", "Type", "Limit", "Exposure", "Headroom", "Status"])
     for i, r in enumerate(cl.itertuples(), 4):
-        ws.cell(i, 1, "Regulation 28" if r.regime == "REG28" else "Fund mandate")
+        ws.cell(i, 1, {"REG28": "Regulation 28", "BN90": "BN 90 (CIS fund of funds)"}.get(r.regime, "Fund mandate"))
         ws.cell(i, 2, r.rule_name)
         ws.cell(i, 3, r.kind)
+        nf = "0" if r.unit == "count" else PCT
         for j, v in ((4, r.limit_value), (5, r.exposure)):
             cell = ws.cell(i, j, float(v))
-            cell.number_format, cell.font = PCT, INPUT
-        ws.cell(i, 6, f'=IF(C{i}="max",D{i}-E{i},E{i}-D{i})').number_format = PCT
+            cell.number_format, cell.font = nf, INPUT
+        ws.cell(i, 6, f'=IF(C{i}="max",D{i}-E{i},E{i}-D{i})').number_format = nf
         ws.cell(i, 7, r.status)
     _status_colours(ws, f"G4:G{3 + len(cl)}")
     r0 = 5 + len(cl)
@@ -304,8 +305,9 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
         ws.cell(i, 3, pd.Timestamp(r.first_date).date()).number_format = "dd mmm yyyy"
         ws.cell(i, 4, pd.Timestamp(r.last_date).date()).number_format = "dd mmm yyyy"
         ws.cell(i, 5, int(r.days))
-        ws.cell(i, 6, float(r.max_exposure)).number_format = PCT
-        ws.cell(i, 7, float(r.limit_value)).number_format = PCT
+        nf = "0" if getattr(r, "unit", "pct") == "count" else PCT
+        ws.cell(i, 6, float(r.max_exposure)).number_format = nf
+        ws.cell(i, 7, float(r.limit_value)).number_format = nf
     _status_colours(ws, f"B{r0 + 2}:B{r0 + 2 + max(len(ev), 1)}")
     _widths(ws, [30, 30, 8, 10, 10, 16, 10])
 
@@ -384,8 +386,11 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
                    "check. Canaries plant known errors in a copy of the pipeline each run to prove the controls still work."),
         ("Risk", "Volatility and tracking error from daily returns × √252; VaR is the 5th percentile daily return; drawdown "
                  "from the running peak of the fund's index."),
-        ("Compliance", "Regulation 28 limits (offshore 45%, equities 75%, property 25%, commodities 10%) and tighter fund-mandate "
-                       "limits checked on every day's end-of-day weights; WARN within the buffer, BREACH over the limit."),
+        ("Compliance", "Regulation 28 limits (offshore 45%, equities 75%, property 25%, commodities 10%), Board Notice 90 of "
+                       "2014 fund-of-funds rules (at least two underlying CIS portfolios, none above 75%) and tighter "
+                       "fund-mandate limits, checked on every day's end-of-day weights; WARN within the buffer, BREACH over "
+                       "the limit. Not modelled: look-through issuer limits (need the ETFs' constituents) and BN 52, which "
+                       "applies to hedge funds."),
         ("Colour code", "Blue = data from the gold tables; black = Excel formulas."),
         ("Disclaimer", "Illustration only, not investment advice. Not affiliated with any fund, index or ETF provider."),
     ]

@@ -24,13 +24,14 @@ def tiny_engine(limits=None):
               (date(2025, 2, 3), "STX40", 105.0), (date(2025, 2, 3), "A1", 110.0), (date(2025, 2, 3), "B", 102.0)]
     e.put("bronze_prices", pd.DataFrame(prices, columns=["price_date", "instrument_id", "close"]))
     e.put("ref_instruments", pd.DataFrame([
-        {"instrument_id": "A1", "name": "A1", "ticker": None, "asset_class": "Equity", "reg28_category": "Equity", "is_offshore": False},
-        {"instrument_id": "STX40", "name": "A2", "ticker": None, "asset_class": "Equity", "reg28_category": "Equity", "is_offshore": False},
-        {"instrument_id": "B", "name": "B", "ticker": None, "asset_class": "Bonds", "reg28_category": "Debt", "is_offshore": False}]))
+        {"instrument_id": "A1", "name": "A1", "ticker": None, "asset_class": "Equity", "reg28_category": "Equity", "is_offshore": False, "is_cis": True},
+        {"instrument_id": "STX40", "name": "A2", "ticker": None, "asset_class": "Equity", "reg28_category": "Equity", "is_offshore": False, "is_cis": True},
+        {"instrument_id": "B", "name": "B", "ticker": None, "asset_class": "Bonds", "reg28_category": "Debt", "is_offshore": False, "is_cis": True}]))
     e.put("ref_weights", pd.DataFrame([("portfolio", "A1", .6), ("portfolio", "B", .4), ("benchmark", "STX40", .5),
                                        ("benchmark", "B", .5)], columns=["side", "instrument_id", "target_weight"]))
-    e.put("ref_limits", pd.DataFrame(limits or [(1, "REG28", "Equities", "Equity", "max", 0.75, 0.02)],
-                                     columns=["limit_id", "regime", "rule_name", "dimension", "kind", "limit_value", "warn_buffer"]))
+    lim = [tuple(x) + ("pct",) if len(x) == 7 else tuple(x) for x in (limits or [(1, "REG28", "Equities", "Equity", "max", 0.75, 0.02)])]
+    e.put("ref_limits", pd.DataFrame(lim, columns=["limit_id", "regime", "rule_name", "dimension", "kind", "limit_value",
+                                                   "warn_buffer", "unit"]))
     engine.build(e, inception="2025-01-31")
     return e
 
@@ -230,3 +231,16 @@ def test_every_canary_is_caught_and_review_queue_is_ranked():
     order = {"High": 1, "Medium": 2, "Low": 3}
     assert list(q.priority.map(order)) == sorted(q.priority.map(order))
     assert funnel.checked.sum() > 50 * funnel.for_review.sum()      # the point: few items reach a person
+
+
+def test_bn90_fund_of_funds_rules():
+    # after Feb 3: A1 = .66/1.068 = 61.8% of the fund, B = .408/1.068 = 38.2%; both are CIS portfolios
+    lim = [(1, "BN90", "Largest portfolio max 75%", "largest_cis", "max", 0.75, 0.05),
+           (2, "BN90", "Largest portfolio max 60%", "largest_cis", "max", 0.60, 0.0),
+           (3, "BN90", "At least two portfolios", "cis_count", "min", 2, 0, "count"),
+           (4, "BN90", "At least three portfolios", "cis_count", "min", 3, 0, "count")]
+    c = tiny_engine(lim).df("SELECT rule_name, exposure, status FROM gold_compliance_daily WHERE price_date = DATE '2025-02-03'")
+    c = c.set_index("rule_name")
+    assert c.loc["Largest portfolio max 75%", "exposure"] == pytest.approx(0.66 / 1.068)
+    assert c.status.to_dict() == {"Largest portfolio max 75%": "PASS", "Largest portfolio max 60%": "BREACH",
+                                  "At least two portfolios": "PASS", "At least three portfolios": "BREACH"}

@@ -56,12 +56,14 @@ def queue(e, comm: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
     for r in cl.itertuples():
         if r.status != "PASS":
             add(1 if r.status == "BREACH" else 2, "Compliance", r.rule_name, f"{r.status} on the valuation date",
-                f"exposure {r.exposure:.2%} vs {r.kind} {r.limit_value:.0%}",
+                f"exposure {r.exposure:.0f} vs {r.kind} {r.limit_value:.0f}" if r.unit == "count"
+                else f"exposure {r.exposure:.2%} vs {r.kind} {r.limit_value:.0%}",
                 "Passive or active? Agree the action and the wording with the portfolio manager")
     ev = e.df("SELECT * FROM gold_compliance_events WHERE status = 'BREACH'")
     for r in ev.itertuples():
         add(3, "Compliance", r.rule_name, "Breached during the period (not on the valuation date)",
-            f"{int(r.days)} days, {str(r.first_date)[:10]} to {str(r.last_date)[:10]}, peak {r.max_exposure:.2%}",
+            f"{int(r.days)} days, {str(r.first_date)[:10]} to {str(r.last_date)[:10]}, "
+            + (f"lowest {r.min_exposure:.0f}" if r.unit == "count" else f"peak {r.max_exposure:.2%}"),
             "Check the breach register and the client disclosure")
 
     # 4. AI commentary: every removed sentence, so a person can overrule the checker either way
@@ -147,7 +149,9 @@ def canaries(live_engine) -> pd.DataFrame:
     refs = eng.ref_frames()
     refs["ref_limits"] = pd.concat([refs["ref_limits"], pd.DataFrame([{
         "limit_id": 99, "regime": "MANDATE", "rule_name": "Canary: offshore max 10%", "dimension": "offshore",
-        "kind": "max", "limit_value": 0.10, "warn_buffer": 0.0}])], ignore_index=True)
+        "kind": "max", "limit_value": 0.10, "warn_buffer": 0.0, "unit": "pct"}, {
+        "limit_id": 98, "regime": "BN90", "rule_name": "Canary: at least 12 underlying portfolios", "dimension": "cis_count",
+        "kind": "min", "limit_value": 12.0, "warn_buffer": 0.0, "unit": "count"}])], ignore_index=True)
     for t, f in refs.items():
         c.put(t, f)
     eng.build(c)
@@ -168,6 +172,10 @@ def canaries(live_engine) -> pd.DataFrame:
                 "AND price_date = (SELECT MAX(price_date) FROM gold_compliance_daily)")
     record("Offshore limit set to 10% (fund holds ~27%)", "Compliance monitor", "BREACH",
            not comp.empty and comp.status.iloc[0] == "BREACH")
+    bn = c.df("SELECT status FROM gold_compliance_daily WHERE rule_name = 'Canary: at least 12 underlying portfolios' "
+              "AND price_date = (SELECT MAX(price_date) FROM gold_compliance_daily)")
+    record("BN 90 minimum set to 12 portfolios (fund holds 7 CIS ETFs)", "Compliance monitor (BN 90 fund of funds)", "BREACH",
+           not bn.empty and bn.status.iloc[0] == "BREACH")
 
     # tamper with gold tables, rerun the control SQL, expect FAIL
     dq_sql = next(t for n, t, _ in eng.sql_files() if n.startswith("90_"))
