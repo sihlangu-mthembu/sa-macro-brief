@@ -46,3 +46,21 @@ LIMITS = [
     ("MANDATE", "SA equity (fund mandate)", "SA equity", "min", 0.35, 0.01),
     ("MANDATE", "Cash (fund mandate)", "Cash", "min", 0.02, 0.005),
 ]
+
+# Attribution linking: the method reported as the headline. Carino, Menchero and GRAP are all computed and
+# compared on the Attribution sheet, so a reviewer can see whether the choice of method matters.
+LINKING_METHOD = "carino"
+
+# Money in and out of the fund (rand, end of day). Illustrative flows, not a real fund's: monthly member
+# contributions, one large transfer in, one large withdrawal. Flows let the report show both kinds of return:
+# time-weighted (measures the manager; flows stripped out) and money-weighted (IRR; includes the client's timing).
+INITIAL_VALUE = 100_000_000
+FLOWS = (
+    [(f"{y}-{m:02d}-25", 1_500_000, "Monthly member contributions") for y in (2025, 2026) for m in range(1, 13)]
+    + [("2025-04-03", 25_000_000, "Transfer in from another fund"),
+       ("2025-11-03", -15_000_000, "Withdrawal: benefit payments"),
+       ("2026-06-01", 10_000_000, "Transfer in from another fund")]
+)
+LARGE_FLOW = 0.05          # flows above this share of fund value are flagged for review
+MD_TOLERANCE = 0.001       # Modified Dietz vs daily time-weighted return: flag a month that differs by more
+LINKING_TOLERANCE = 0.0005 # flag an asset-class effect whose linked value differs across methods by more

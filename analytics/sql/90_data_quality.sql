@@ -32,7 +32,9 @@ FROM gold_returns_monthly m JOIN (SELECT DISTINCT month_start, rp_total, rb_tota
 UNION ALL
 SELECT 'Attribution effects add up to active return', CASE WHEN MAX(ABS(d)) < 1e-12 THEN 'PASS' ELSE 'FAIL' END, MAX(ABS(d)),
   'allocation + selection + interaction vs fund minus benchmark, each month'
-FROM (SELECT month_start, SUM(total_effect) - (MAX(rp_total) - MAX(rb_total)) AS d FROM gold_attribution_monthly GROUP BY month_start) t2
+-- recomputed from the three effects, not the stored total, so a wrong component can't hide behind a right total
+FROM (SELECT month_start, SUM(allocation + selection + interaction) - (MAX(rp_total) - MAX(rb_total)) AS d
+      FROM gold_attribution_monthly GROUP BY month_start) t2
 UNION ALL
 SELECT 'Extreme daily moves after cleaning', CASE WHEN COUNT(*) = 0 THEN 'PASS' ELSE 'WARN' END, CAST(COUNT(*) AS DOUBLE),
   'instrument-days with a move over 15% (check against news before reporting)'

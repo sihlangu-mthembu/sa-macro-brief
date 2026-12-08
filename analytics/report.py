@@ -94,9 +94,97 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
     ws.cell(row + 1, 2, " · ".join(f"{k} {v}" for k, v in sorted(dq.items())))
     ws.cell(row + 2, 1, "Limits (latest day)")
     ws.cell(row + 2, 2, " · ".join(f"{k} {v}" for k, v in sorted(cl.items())))
+    ws.cell(row + 3, 1, "Analyst review")
+    try:
+        nq = len(engine.df("SELECT * FROM review_queue"))
+        can = engine.df("SELECT result, COUNT(*) AS n FROM control_canaries GROUP BY result").set_index("result").n.to_dict()
+        ws.cell(row + 3, 2, f"{nq} items on the Review queue sheet · canaries {can.get('CAUGHT', 0)} caught, "
+                            f"{can.get('MISSED', 0)} missed")
+    except Exception:
+        ws.cell(row + 3, 2, "review queue not built in this run")
+    row += 1
     ws.cell(row + 3, 1, "Lineage")
     ws.cell(row + 3, 2, f"run {meta['run_id']} · code {meta['code_version']} · {meta['engine']} · bronze sha256 {meta['bronze_sha256']}")
     _widths(ws, [22, 14, 14, 12, 12, 22])
+
+    # ---------------- Review queue: everything a person needs to look at, ranked, with what to check
+    ws = wb.create_sheet("Review queue")
+    ws["A1"], ws["A1"].font = "Review queue: what the controls could not clear on their own", TITLE
+    ws["A2"] = ("Everything else was checked mechanically (see the funnel below). Work down the list; each item says why it "
+                "was flagged, the evidence, and exactly what to check.")
+    ws["A2"].font = Font(italic=True, color="808080")
+    try:
+        q = engine.df("SELECT * FROM review_queue ORDER BY rank")
+        fn = engine.df("SELECT * FROM review_funnel")
+    except Exception:
+        q, fn = pd.DataFrame(), pd.DataFrame()
+    _header(ws, 4, ["#", "Priority", "Area", "Item", "Why flagged", "Evidence", "What to check", "Reviewed by / note"])
+    for i, r in enumerate(q.itertuples(), 5):
+        for j, v in enumerate((r.rank, r.priority, r.area, r.item, r.why_flagged, r.evidence, r.what_to_check), 1):
+            cell = ws.cell(i, j, v)
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+    for k, colour in {"High": "FFC7CE", "Medium": "FFEB9C", "Low": "DDEBF7"}.items():
+        ws.conditional_formatting.add(f"B5:B{4 + max(len(q), 1)}", CellIsRule(operator="equal", formula=[f'"{k}"'],
+                                      fill=PatternFill("solid", fgColor=colour)))
+    r0 = 6 + len(q)
+    ws.cell(r0, 1, "The funnel: checked automatically vs sent to a person").font = Font(bold=True, color=NAVY)
+    _header(ws, r0 + 1, ["", "Stage", "Checked", "What", "For review"])
+    for i, r in enumerate(fn.itertuples(), r0 + 2):
+        for j, v in enumerate((r.stage, int(r.checked), r.what, int(r.for_review)), 2):
+            ws.cell(i, j, v)
+    if len(fn):
+        t = r0 + 2 + len(fn)
+        ws.cell(t, 2, "Total").font = Font(bold=True)
+        ws.cell(t, 3, f"=SUM(C{r0 + 2}:C{t - 1})").font = Font(bold=True)
+        ws.cell(t, 5, f"=SUM(E{r0 + 2}:E{t - 1})").font = Font(bold=True)
+    _widths(ws, [5, 10, 13, 34, 34, 44, 44, 22])
+
+    # ---------------- Returns with cash flows: time-weighted vs money-weighted
+    ws = wb.create_sheet("Returns & flows")
+    ws["A1"], ws["A1"].font = "Time-weighted vs money-weighted returns (with client cash flows)", TITLE
+    ws["A2"] = ("Time-weighted measures the manager (flows stripped out). Money-weighted (IRR) measures the client's "
+                "experience, including when money went in and out. Flows are illustrative.")
+    ws["A2"].font = Font(italic=True, color="808080")
+    fr = engine.df("SELECT * FROM gold_returns_flows")
+    cols = ["Period", "Opening value", "Net flows", "Investment gain", "Closing value", "TWR (daily valuation)",
+            "TWR (Modified Dietz, monthly chained)", "Modified Dietz (one period)", "MWR (IRR, for the period)",
+            "MWR minus TWR (timing)"]
+    _header(ws, 4, cols)
+    for i, r in enumerate(fr.itertuples(), 5):
+        ws.cell(i, 1, r.period)
+        for j, v in ((2, r.open_value), (3, r.net_flows), (4, r.gain)):
+            c = ws.cell(i, j, float(v))
+            c.number_format, c.font = "#,##0", INPUT
+        ws.cell(i, 5, f"=B{i}+C{i}+D{i}").number_format = "#,##0"
+        for j, v in ((6, r.twr_daily), (7, r.twr_modified_dietz), (8, r.modified_dietz_one_period), (9, r.mwr_period)):
+            c = ws.cell(i, j, float(v))
+            c.number_format, c.font = PCT, INPUT
+        ws.cell(i, 10, f"=I{i}-F{i}").number_format = PCT
+    r0 = 7 + len(fr)
+    ws.cell(r0, 1, "Cash flows").font = Font(bold=True, color=NAVY)
+    fl = engine.df("SELECT * FROM ref_flows ORDER BY flow_date")
+    _header(ws, r0 + 1, ["Date", "Amount (R)", "What"])
+    for i, r in enumerate(fl.itertuples(), r0 + 2):
+        ws.cell(i, 1, pd.Timestamp(r.flow_date).date()).number_format = "dd mmm yyyy"
+        c = ws.cell(i, 2, float(r.amount))
+        c.number_format, c.font = "#,##0;[Red]-#,##0", INPUT
+        ws.cell(i, 3, r.label)
+    md = engine.df("SELECT * FROM gold_mod_dietz_monthly ORDER BY month_start")
+    c0 = 5
+    ws.cell(r0, c0, "Modified Dietz by month vs daily valuation").font = Font(bold=True, color=NAVY)
+    _header(ws, r0 + 1, ["Month", "Opening value", "Net flows", "Day-weighted flows", "Closing value",
+                         "Modified Dietz", "Daily TWR", "Difference"], start=c0)
+    for i, r in enumerate(md.itertuples(), r0 + 2):
+        ws.cell(i, c0, pd.Timestamp(r.month_start).date()).number_format = "mmm yyyy"
+        for j, v in ((1, r.open_value), (2, r.net_flows), (3, r.weighted_flows), (4, r.close_value)):
+            c = ws.cell(i, c0 + j, float(v))
+            c.number_format, c.font = "#,##0", INPUT
+        L = get_column_letter
+        ws.cell(i, c0 + 5, f"=({L(c0 + 4)}{i}-{L(c0 + 1)}{i}-{L(c0 + 2)}{i})/({L(c0 + 1)}{i}+{L(c0 + 3)}{i})").number_format = PCT
+        c = ws.cell(i, c0 + 6, float(r.twr_daily))
+        c.number_format, c.font = PCT, INPUT
+        ws.cell(i, c0 + 7, f"={L(c0 + 5)}{i}-{L(c0 + 6)}{i}").number_format = PCT
+    _widths(ws, [16, 15, 13, 15, 15, 15, 16, 16, 16, 14, 12, 12])
 
     # ---------------- Performance (monthly, with formulas and a chart)
     ws = wb.create_sheet("Performance")
@@ -147,7 +235,8 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
     ws.cell(t + 2, 1, "Allocation = (wp − wb)(Rb_i − Rb); selection = wb(Rp_i − Rb_i); interaction = (wp − wb)(Rp_i − Rb_i). "
                       "A class the benchmark doesn't hold is measured at the fund's own return.").font = Font(italic=True, size=9)
     r0 = t + 5
-    ws.cell(r0 - 1, 1, "Linked over several months (Carino), so effects add up to the compounded active return").font = Font(bold=True, color=NAVY)
+    ws.cell(r0 - 1, 1, f"Linked over several months ({config.LINKING_METHOD.capitalize()}), so effects add up to the "
+                       "compounded active return").font = Font(bold=True, color=NAVY)
     lk = engine.df("SELECT * FROM gold_attribution_linked ORDER BY period DESC, asset_class")
     _header(ws, r0, ["Period", "Asset class", "Allocation", "Selection", "Interaction", "Total", "Active return"])
     for i, r in enumerate(lk.itertuples(), r0 + 1):
@@ -159,6 +248,19 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
         ws.cell(i, 6, f"=SUM(C{i}:E{i})").number_format = PCT
         cell = ws.cell(i, 7, float(r.active_ret))
         cell.number_format, cell.font = PCT, INPUT
+    r0 = r0 + len(lk) + 3
+    ws.cell(r0 - 1, 1, "Does the linking method matter? Total effect by asset class under three methods (each adds up "
+                       "exactly; they share the compounding residual differently)").font = Font(bold=True, color=NAVY)
+    cmp_ = engine.df("SELECT * FROM gold_attribution_linking_compare WHERE effect = 'total_effect' "
+                     "ORDER BY period DESC, asset_class")
+    _header(ws, r0, ["Period", "Asset class", "Carino", "Menchero", "GRAP", "Spread"])
+    for i, r in enumerate(cmp_.itertuples(), r0 + 1):
+        ws.cell(i, 1, r.period)
+        ws.cell(i, 2, r.asset_class)
+        for j, v in ((3, r.carino), (4, r.menchero), (5, r.grap)):
+            cell = ws.cell(i, j, float(v))
+            cell.number_format, cell.font = PCT, INPUT
+        ws.cell(i, 6, f"=MAX(C{i}:E{i})-MIN(C{i}:E{i})").number_format = PCT
     _widths(ws, [18, 16, 16, 13, 13, 12, 12, 12, 12])
 
     # ---------------- Risk
@@ -248,6 +350,19 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
     for i, r in enumerate(ln.itertuples(), r0 + 2):
         for j, v in enumerate((r.table_name, r.built_by, r.depends_on, int(r.rows), r.sql_sha256), 1):
             ws.cell(i, j, v)
+    try:
+        can = engine.df("SELECT * FROM control_canaries")
+    except Exception:
+        can = pd.DataFrame()
+    r0 = r0 + 3 + len(ln)
+    ws.cell(r0, 1, "Checks for the checks: errors planted on purpose in a copy of the pipeline, every run").font = Font(bold=True, color=NAVY)
+    _header(ws, r0 + 1, ["Planted error", "Result", "Expected", "Control that must catch it"])
+    for i, r in enumerate(can.itertuples(), r0 + 2):
+        for j, v in enumerate((r.canary, r.result, r.expected, r.control), 1):
+            ws.cell(i, j, v)
+    for k, colour in {"CAUGHT": "C6EFCE", "MISSED": "FFC7CE"}.items():
+        ws.conditional_formatting.add(f"B{r0 + 2}:B{r0 + 2 + max(len(can), 1)}", CellIsRule(
+            operator="equal", formula=[f'"{k}"'], fill=PatternFill("solid", fgColor=colour)))
     _widths(ws, [52, 10, 14, 70, 14])
 
     # ---------------- About
@@ -260,7 +375,13 @@ def build(engine, comm: dict, meta: dict, path: Path) -> Path:
                  f"{config.CASH_RATE:.2%} a year (assumption: SARB repo rate). Prices are cleaned for one-day bad ticks and "
                  "gaps are filled with the last good price; both are counted on the Data quality sheet."),
         ("Fund", f"{config.FUND_NAME}: rebalanced to target weights at each month start, buy-and-hold inside the month."),
-        ("Attribution", "Brinson-Fachler by asset class each month (arithmetic); several months linked with the Carino method."),
+        ("Attribution", "Brinson-Fachler by asset class each month (arithmetic); several months linked with the "
+                        f"{config.LINKING_METHOD.capitalize()} method. Menchero and GRAP linking are shown beside it."),
+        ("Returns with flows", "Fund valued daily with illustrative client flows (applied end of day). Time-weighted "
+                               "return chains daily returns (flows have no effect); Modified Dietz approximates it month "
+                               "by month; money-weighted return is the IRR of the opening value, flows and closing value."),
+        ("Review", "Controls clear what they can; everything else goes to the Review queue with the evidence and what to "
+                   "check. Canaries plant known errors in a copy of the pipeline each run to prove the controls still work."),
         ("Risk", "Volatility and tracking error from daily returns × √252; VaR is the 5th percentile daily return; drawdown "
                  "from the running peak of the fund's index."),
         ("Compliance", "Regulation 28 limits (offshore 45%, equities 75%, property 25%, commodities 10%) and tighter fund-mandate "

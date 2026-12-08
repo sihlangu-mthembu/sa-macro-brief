@@ -16,12 +16,13 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import config
+from . import config, flows, linking
 
 SQL_DIR = Path(__file__).parent / "sql"
 LAKE = Path("lake")
 OUT = Path("reports/fund")
 GOLD_EXPORTS = ["gold_performance", "gold_risk", "gold_attribution_monthly", "gold_attribution_linked",
+                "gold_attribution_linking_compare", "gold_fund_value_daily", "gold_mod_dietz_monthly", "gold_returns_flows",
                 "gold_returns_monthly", "gold_compliance_latest", "gold_compliance_events", "dq_results", "dq_exceptions",
                 "gold_holdings_latest", "lineage", "gold_index_daily", "gold_compliance_daily"]
 
@@ -60,29 +61,13 @@ def statements(text: str):
 
 
 def carino(monthly: pd.DataFrame, start: str) -> pd.DataFrame:
-    """Link monthly Brinson-Fachler effects over several months (Carino 1999) so they add up to the
-    compounded active return: sum(effect_t * k_t) / K, with k = ln(1+Rp)-ln(1+Rb) over Rp-Rb."""
-    m = monthly[monthly.month_start >= pd.Timestamp(start).to_period("M").start_time.date()]
-    if m.empty:
-        return pd.DataFrame()
-    tot = m.groupby("month_start")[["rp_total", "rb_total"]].first()
-    rp = float((1 + tot.rp_total).prod() - 1)
-    rb = float((1 + tot.rb_total).prod() - 1)
+    """Carino-linked effects (kept for callers and tests); see analytics/linking.py for all three methods."""
+    return linking.link(monthly, start, "carino")
 
-    def k(a, b):
-        return (math.log1p(a) - math.log1p(b)) / (a - b) if abs(a - b) > 1e-15 else 1 / (1 + a)
 
-    big_k = k(rp, rb)
-    kt = {d: k(r.rp_total, r.rb_total) for d, r in tot.iterrows()}
-    rows = []
-    for ac, g in m.groupby("asset_class"):
-        f = g.month_start.map(kt) / big_k
-        rows.append({"asset_class": ac, "allocation": float((g.allocation * f).sum()),
-                     "selection": float((g.selection * f).sum()), "interaction": float((g.interaction * f).sum())})
-    out = pd.DataFrame(rows)
-    out["total_effect"] = out.allocation + out.selection + out.interaction
-    out["port_ret"], out["bench_ret"], out["active_ret"] = rp, rb, rp - rb
-    return out
+def linked(monthly: pd.DataFrame, start: str) -> pd.DataFrame:
+    """Linked effects with the method named in config.LINKING_METHOD (the headline method)."""
+    return linking.link(monthly, start, config.LINKING_METHOD)
 
 
 class DuckDB:
@@ -139,21 +124,64 @@ def run(engine=None) -> dict:
     attr = engine.df("SELECT * FROM gold_attribution_monthly ORDER BY month_start, asset_class")
     attr["month_start"] = pd.to_datetime(attr.month_start).dt.date
     last = engine.df("SELECT MAX(price_date) AS d FROM gold_returns_daily").d[0]
-    linked = []
-    for label, start in (("YTD", f"{pd.Timestamp(last).year}-01-01"), ("Since inception", config.INCEPTION)):
-        c = carino(attr, start)
+    periods = {"YTD": f"{pd.Timestamp(last).year}-01-01", "Since inception": config.INCEPTION}
+    links, compare = [], []
+    for label, start in periods.items():
+        c = linked(attr, start)
         if not c.empty:
-            linked.append(c.assign(period=label))
-    engine.put("gold_attribution_linked", pd.concat(linked, ignore_index=True))
-    # control: linked effects must add up to each period's compounded active return
-    perf = engine.df("SELECT period, active_ret FROM gold_performance").set_index("period").active_ret
-    gap = max(abs(g.total_effect.sum() - perf[g.period.iloc[0]]) for g in linked)
-    engine.put("_dq_extra", pd.DataFrame([{"check_name": "Linked attribution matches YTD and since-inception active return",
-                                           "status": "PASS" if gap < 1e-10 else "FAIL", "measured": float(gap),
-                                           "detail": "Carino-linked effects vs compounded fund minus benchmark"}]))
+            links.append(c.assign(period=label))
+            compare.append(linking.compare(attr, start).assign(period=label))
+    engine.put("gold_attribution_linked", pd.concat(links, ignore_index=True))
+    engine.put("gold_attribution_linking_compare", pd.concat(compare, ignore_index=True))
+
+    # external cash flows: fund value, unit price, Modified Dietz by month, TWR vs MWR by period
+    daily = engine.df("SELECT price_date, port_ret FROM gold_returns_daily ORDER BY price_date")
+    daily["price_date"] = pd.to_datetime(daily.price_date).dt.date
+    fl = flows.flows_table(daily.price_date)
+    value = flows.value_daily(daily, fl)
+    md = flows.monthly_dietz(value)
+    ret = flows.period_returns(value, md, {"YTD": pd.Timestamp(periods["YTD"]).date(),
+                                           "Since inception": pd.Timestamp(config.INCEPTION).date()})
+    engine.put("gold_fund_value_daily", value)
+    engine.put("gold_mod_dietz_monthly", md)
+    engine.put("gold_returns_flows", ret)
+    engine.put("ref_flows", fl)
+
+    # controls added in Python: linking under every method, and the cash-flow arithmetic
+    perf = engine.df("SELECT period, port_ret, active_ret FROM gold_performance").set_index("period")
+    gaps = {m: max(abs(linking.link(attr, periods[p], m).total_effect.sum() - perf.active_ret[p]) for p in periods)
+            for m in linking.METHODS}
+    gap = max(gaps.values())
+    twr_gap = max(abs(r.twr_daily - perf.port_ret[r.period]) for r in ret.itertuples())
+    roll = float((value.open_value + value.gain + value.flow - value.close_value).abs().max())
+    units = float((value.units * value.unit_price - value.close_value).abs().max() / config.INITIAL_VALUE)
+    md_off = int((md.difference.abs() > config.MD_TOLERANCE).sum())
+    extra = [
+        ("Linked attribution matches YTD and since-inception active return", "PASS" if gap < 1e-10 else "FAIL", gap,
+         "Carino, Menchero and GRAP each add up to the compounded fund minus benchmark"),
+        ("Time-weighted return with flows equals the performance table", "PASS" if twr_gap < 1e-12 else "FAIL", twr_gap,
+         "chained daily return of the valued fund vs gold_performance (flows must not change it)"),
+        ("Fund value rolls forward: opening + gain + flows = closing", "PASS" if roll < 1e-4 else "FAIL", roll,
+         "largest daily gap in rand"),
+        ("Units x unit price = fund value", "PASS" if units < 1e-12 else "FAIL", units,
+         "largest gap as a share of the opening value"),
+        ("Modified Dietz close to the daily time-weighted return", "PASS" if md_off == 0 else "WARN", float(md_off),
+         f"months where the approximation differs by more than {config.MD_TOLERANCE:.2%}"),
+    ]
+    engine.put("_dq_extra", pd.DataFrame(extra, columns=["check_name", "status", "measured", "detail"]))
     engine.execute("CREATE OR REPLACE TABLE dq_results AS SELECT * FROM dq_results UNION ALL SELECT * FROM _dq_extra")
-    lineage.append({"table_name": "gold_attribution_linked", "built_by": "analytics/engine.py (Carino linking)",
-                    "depends_on": "gold_attribution_monthly", "rows": sum(len(x) for x in linked), "sql_sha256": ""})
+    lineage += [
+        {"table_name": "gold_attribution_linked", "built_by": f"analytics/linking.py ({config.LINKING_METHOD})",
+         "depends_on": "gold_attribution_monthly", "rows": sum(len(x) for x in links), "sql_sha256": ""},
+        {"table_name": "gold_attribution_linking_compare", "built_by": "analytics/linking.py (Carino, Menchero, GRAP)",
+         "depends_on": "gold_attribution_monthly", "rows": sum(len(x) for x in compare), "sql_sha256": ""},
+        {"table_name": "gold_fund_value_daily", "built_by": "analytics/flows.py", "depends_on": "gold_returns_daily, ref_flows",
+         "rows": len(value), "sql_sha256": ""},
+        {"table_name": "gold_mod_dietz_monthly", "built_by": "analytics/flows.py", "depends_on": "gold_fund_value_daily",
+         "rows": len(md), "sql_sha256": ""},
+        {"table_name": "gold_returns_flows", "built_by": "analytics/flows.py (TWR, Modified Dietz, IRR)",
+         "depends_on": "gold_fund_value_daily, gold_mod_dietz_monthly", "rows": len(ret), "sql_sha256": ""},
+    ]
 
     engine.execute("""CREATE OR REPLACE TABLE gold_compliance_latest AS
         SELECT * FROM gold_compliance_daily WHERE price_date = (SELECT MAX(price_date) FROM gold_compliance_daily)""")

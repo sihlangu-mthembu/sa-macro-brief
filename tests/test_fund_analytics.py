@@ -140,3 +140,93 @@ def test_limit_wording_must_match_status():
 def test_bare_numbers_are_checked_too():
     assert check_sentence("In November 2026 SA equity detracted (total -0.71).", FACTS) is None
     assert "not in the data" in check_sentence("In November 2026 SA equity detracted (total -0.93).", FACTS)
+
+
+# ------------------------------------------------------------------ linking methods
+from analytics import flows, linking  # noqa: E402
+
+THREE_MONTHS = pd.DataFrame([
+    {"month_start": date(2025, 1, 1), "asset_class": "X", "rp_total": .05, "rb_total": .02, "allocation": .01, "selection": .015, "interaction": .005},
+    {"month_start": date(2025, 1, 1), "asset_class": "Y", "rp_total": .05, "rb_total": .02, "allocation": .0, "selection": .0, "interaction": .0},
+    {"month_start": date(2025, 2, 1), "asset_class": "X", "rp_total": -.03, "rb_total": .01, "allocation": -.02, "selection": -.01, "interaction": -.005},
+    {"month_start": date(2025, 2, 1), "asset_class": "Y", "rp_total": -.03, "rb_total": .01, "allocation": -.005, "selection": .0, "interaction": .0},
+    {"month_start": date(2025, 3, 1), "asset_class": "X", "rp_total": .04, "rb_total": .03, "allocation": .004, "selection": .003, "interaction": .001},
+    {"month_start": date(2025, 3, 1), "asset_class": "Y", "rp_total": .04, "rb_total": .03, "allocation": .002, "selection": .0, "interaction": .0},
+])
+
+
+@pytest.mark.parametrize("method", linking.METHODS)
+def test_every_linking_method_adds_up_exactly(method):
+    out = linking.link(THREE_MONTHS, "2025-01-01", method)
+    rp, rb = 1.05 * .97 * 1.04 - 1, 1.02 * 1.01 * 1.03 - 1
+    assert out.total_effect.sum() == pytest.approx(rp - rb, abs=1e-14)
+
+
+def test_grap_matches_hand_worked_two_month_example():
+    # GRAP: month 1 effects grown by the benchmark's month 2 (1.01); month 2 effects by the fund's month 1 (1.05)
+    m = THREE_MONTHS[THREE_MONTHS.month_start < date(2025, 3, 1)]
+    out = linking.link(m, "2025-01-01", "grap").set_index("asset_class")
+    assert out.loc["X", "allocation"] == pytest.approx(.01 * 1.01 + -.02 * 1.05)
+    assert out.loc["Y", "allocation"] == pytest.approx(-.005 * 1.05)
+
+
+def test_linking_methods_agree_for_a_single_month():
+    m = THREE_MONTHS[THREE_MONTHS.month_start == date(2025, 1, 1)]
+    vals = [linking.link(m, "2025-01-01", x).total_effect.sum() for x in linking.METHODS]
+    assert max(vals) - min(vals) < 1e-14 and vals[0] == pytest.approx(.03)
+
+
+# ------------------------------------------------------------------ cash flows: TWR vs MWR
+def _value(rets, flows_by_day):
+    days = pd.bdate_range("2025-01-02", periods=len(rets)).date
+    r = pd.DataFrame({"price_date": days, "port_ret": rets})
+    fl = pd.DataFrame([{"flow_date": days[i], "amount": a, "label": "t"} for i, a in flows_by_day.items()],
+                      columns=["flow_date", "amount", "label"])
+    return flows.value_daily(r, fl), days
+
+
+def test_flows_do_not_change_the_time_weighted_return():
+    v0, _ = _value([.01, -.02, .03], {})
+    v1, _ = _value([.01, -.02, .03], {0: 50e6, 1: -20e6})
+    twr = lambda v: float((1 + v.port_ret).prod() - 1)  # noqa: E731
+    assert twr(v0) == pytest.approx(twr(v1))
+    assert v1.close_value.iloc[-1] != pytest.approx(v0.close_value.iloc[-1])
+    assert (v1.units * v1.unit_price - v1.close_value).abs().max() < 1e-6
+
+
+def test_money_in_before_a_fall_lowers_the_money_weighted_return():
+    # R100m, +10% day 1, then R100m arrives, then -10%: TWR = 1.1*0.9-1 = -1%; MWR is worse (more money lost)
+    v, days = _value([.10, -.10], {0: 100e6})
+    md = flows.monthly_dietz(v)
+    out = flows.period_returns(v, md, {"All": days[0]}).iloc[0]
+    assert out.twr_daily == pytest.approx(-0.01)
+    assert out.mwr_period < out.twr_daily
+    assert out.close_value == pytest.approx((100e6 * 1.1 + 100e6) * 0.9)
+
+
+def test_irr_known_answer():
+    # pay 100 now, get 110 in one year: 10%
+    assert flows.irr([(0, -100), (1, 110)]) == pytest.approx(0.10, abs=1e-9)
+
+
+def test_modified_dietz_hand_worked():
+    # one month: open 100m, +R50m at end of day 1 of a 3-day month; values from the daily path
+    v, _ = _value([.0, .02, .01], {0: 50e6})
+    md, begin, net, weighted = flows.modified_dietz(v, v.price_date.iloc[0], v.price_date.iloc[-1])
+    end_v = 150e6 * 1.02 * 1.01
+    span = (pd.Timestamp(v.price_date.iloc[-1]) - (pd.Timestamp(v.price_date.iloc[0]) - pd.Timedelta(days=1))).days
+    w = (pd.Timestamp(v.price_date.iloc[-1]) - pd.Timestamp(v.price_date.iloc[0])).days / span
+    assert md == pytest.approx((end_v - 100e6 - 50e6) / (100e6 + w * 50e6))
+
+
+# ------------------------------------------------------------------ checks for the checks
+def test_every_canary_is_caught_and_review_queue_is_ranked():
+    from analytics import ingest, review
+    ingest.main(["--synthetic"])
+    live = engine.run()["engine"]
+    can = review.canaries(live)
+    assert len(can) >= 12 and (can.result == "CAUGHT").all(), can[can.result != "CAUGHT"].to_string()
+    q, funnel = review.queue(live, {"commentary": {}, "removed": [{"text": "x", "reason": "y"}]})
+    order = {"High": 1, "Medium": 2, "Low": 3}
+    assert list(q.priority.map(order)) == sorted(q.priority.map(order))
+    assert funnel.checked.sum() > 50 * funnel.for_review.sum()      # the point: few items reach a person

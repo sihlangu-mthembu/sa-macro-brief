@@ -18,7 +18,7 @@ import time
 import pandas as pd
 
 from . import config
-from .engine import carino
+from .engine import linked
 
 PERIOD_WORDS = {
     "month": [r"\bin (?:january|february|march|april|may|june|july|august|september|october|november|december)\b",
@@ -54,7 +54,7 @@ def facts_for(engine) -> dict:
     attr = engine.df("SELECT * FROM gold_attribution_monthly ORDER BY month_start, asset_class")
     attr["month_start"] = pd.to_datetime(attr.month_start).dt.date
     month_attr = attr[attr.month_start == m.month_start.date()].set_index("asset_class")
-    ytd_attr = carino(attr[attr.month_start <= m.month_start.date()], f"{m.month_start.year}-01-01").set_index("asset_class")
+    ytd_attr = linked(attr[attr.month_start <= m.month_start.date()], f"{m.month_start.year}-01-01").set_index("asset_class")
     risk = engine.df("SELECT * FROM gold_risk").set_index("window_name")
     comp_latest = engine.df("SELECT rule_name, kind, status, exposure, limit_value FROM gold_compliance_daily "
                             "WHERE price_date = (SELECT MAX(price_date) FROM gold_compliance_daily "
