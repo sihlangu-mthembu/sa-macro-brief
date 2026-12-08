@@ -4,6 +4,7 @@ Five missing days in a row (STXFIN),Stale prices (more than 3 days unchanged by 
 Missing day (CSPROP),Missing prices filled with last good price,row in the exceptions list,CAUGHT
 Real 20% jump in gold that doesn't reverse,Extreme daily moves after cleaning,"WARN, price kept",CAUGHT
 Offshore limit set to 10% (fund holds ~27%),Compliance monitor,BREACH,CAUGHT
+BN 90 minimum set to 12 portfolios (fund holds 7 CIS ETFs),Compliance monitor (BN 90 fund of funds),BREACH,CAUGHT
 Attribution effect nudged by 0.1%,Attribution effects add up to active return,FAIL,CAUGHT
 One day's weight scaled by 1%,Weights sum to 100% every day,FAIL,CAUGHT
 Monthly fund return nudged by 0.05%,Daily returns reconcile to monthly holdings x weights,FAIL,CAUGHT
