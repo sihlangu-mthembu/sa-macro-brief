@@ -272,8 +272,22 @@ def canaries(live_engine) -> pd.DataFrame:
     offshore = [r for r in commentary.facts_for(live_engine)["compliance"] if "offshore" in r["rule_name"].lower()]
     if offshore and all(r["status"] == "PASS" for r in offshore):   # only a false claim if every offshore rule passed
         tests.append(("False breach claim", "The fund breached its offshore limit.", True))
+    # claims with no number in them (added 10 Dec)
+    month = commentary.facts_for(live_engine)["month"]
+    tests += [("Forecast (no number)", "The fund is expected to keep outperforming next year.", True),
+              ("Explanation not in the facts", f"Performance in {month} was driven by favourable market conditions.", True),
+              ("Market not in the facts", f"In {month} mining shares lifted the fund.", True)]
+    ytd = sorted((x["value"], x["id"].split("_", 3)[-1]) for x in f if x["id"].startswith("total_effect_ytd_"))
+    if len(ytd) >= 2:
+        tests += [("Right 'biggest contributor' (no number)", f"Year to date {ytd[-1][1]} was the biggest contributor.", False),
+                  ("Wrong 'biggest contributor' (no number)", f"Year to date {ytd[0][1]} was the biggest contributor.", True)]
     for name, sentence, should_remove in tests:
         removed = commentary.check_sentence(sentence, f) is not None
         record(name, "Commentary fact-check", "removed" if should_remove else "kept (no false alarm)",
                removed == should_remove)
+    # abstention: take a subject out of the facts, and a sentence about it must go
+    if any("commodities" in k for x in f for k in x["keys"]):
+        without = [x for x in f if not any("commodit" in k for k in x["keys"])]
+        removed = commentary.check_sentence(f"In {month} commodities detracted from performance.", without) is not None
+        record("Subject removed from the facts (abstention)", "Commentary fact-check", "removed", removed)
     return pd.DataFrame(rows)

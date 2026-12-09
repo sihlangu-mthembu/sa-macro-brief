@@ -324,3 +324,25 @@ def test_commentary_period_and_words():
     assert commentary.check_sentence("The fund returned 9.39% year to date.", facts) is None
     assert "ytd figure" in commentary.check_sentence("The fund returned 9.39% this month.", facts)
     assert "words" in commentary.check_sentence("The fund returned about nine percent this year.", facts)
+
+
+def test_claims_with_no_number():
+    """Added 10 Dec: forecasts, unsupported explanations, markets not in the facts, and wrong superlatives."""
+    facts = [{"id": "fund_ytd", "label": "", "value": 0.017, "keys": ["fund"], "unit": "%", "period": "ytd"},
+             {"id": "total_effect_ytd_SA equity", "label": "", "value": 0.0103, "keys": ["sa equity", "equity"],
+              "unit": "pp", "period": "ytd"},
+             {"id": "total_effect_ytd_Commodities", "label": "", "value": -0.0035, "keys": ["commodities"],
+              "unit": "pp", "period": "ytd"}]
+    assert "forecast" in commentary.check_sentence("The fund should continue to outperform.", facts)
+    assert "isn't in the facts" in commentary.check_sentence(
+        "Year to date returns were driven by favourable market conditions.", facts)
+    assert commentary.check_sentence("Year to date returns were driven by SA equity selection.", facts) is None
+    assert "mining" in commentary.check_sentence("Year to date mining shares lifted the fund.", facts)
+    assert commentary.check_sentence("Year to date SA equity was the biggest contributor.", facts) is None
+    assert "biggest contributor" in commentary.check_sentence("Year to date commodities was the biggest contributor.", facts)
+    assert commentary.check_sentence("Year to date SA equity was the biggest detractor.", facts) is not None
+    # abstention: once commodities is gone from the facts, a sentence about it can't stand
+    without = [x for x in facts if "commodities" not in x["keys"]]
+    assert "isn't in the facts" in commentary.check_sentence("Year to date commodities detracted.", without)
+    # gold is the fund's commodities holding, so it reads as commodities
+    assert commentary.check_sentence("Year to date gold detracted.", facts) is None

@@ -36,6 +36,28 @@ WORD_NUM = re.compile(r"\b(?:zero|one|two|three|four|five|six|seven|eight|nine|t
                       r"\b(?:percent|per cent|percentage points?|basis points)\b", re.I)
 SUB = r"\b(detract\w*|cost|hurt|drag\w*|subtract\w*|negative contribut\w*|weigh\w*)\b"
 
+# ---- claims with no number in them (added 10 Dec): the checker above governs numbers, so a vague story could pass.
+# A forecast or advice: the facts describe the past only.
+FORECAST = re.compile(r"\b(will|expect\w*|likely to|should (?:continue|remain|benefit|recover)|going forward|outlook|"
+                      r"forecast\w*|we (?:recommend|suggest|believe|anticipate)|recommend\w*|poised|set to)\b", re.I)
+# Markets, sectors and drivers a writer might reach for. Any of these must be something the facts name.
+SUBJECTS = [r"offshore bonds?", r"global bonds?", r"inflation[- ]linked", r"money market", r"hedge funds?",
+            r"private equity", r"infrastructure", r"emerging markets?", r"us equit(?:y|ies)", r"global equit(?:y|ies)",
+            r"listed property", r"property", r"bonds?", r"equit(?:y|ies)", r"commodit(?:y|ies)", r"cash", r"gold",
+            r"platinum", r"oil", r"brent", r"mining", r"miners", r"banks?", r"financials", r"resources", r"industrials",
+            r"tech(?:nology)? (?:stocks|shares)", r"naspers", r"prosus", r"rand", r"dollar", r"usd/zar",
+            r"interest rates?", r"rate (?:cuts?|hikes?)", r"the fed", r"federal reserve", r"sarb", r"reserve bank",
+            r"inflation", r"tariffs?", r"china", r"sentiment", r"geopolitic\w*", r"elections?", r"yields?"]
+SUBJECT_RE = re.compile(r"\b(" + "|".join(SUBJECTS) + r")\b", re.I)
+ALIASES = {"gold": "commodities", "commodity": "commodities", "equities": "equity", "bond": "bonds"}
+# An explanation of a result must point at something in the facts (an asset class or an attribution effect).
+CAUSE = re.compile(r"\b(due to|driven by|because of|because|thanks to|on the back of|owing to|amid|reflecting|"
+                   r"as a result of|led by|supported by|helped by|fuell?ed by|weighed (?:on|down) by|coming from)\b", re.I)
+EFFECT_WORDS = r"\b(allocation|selection|interaction|overweight|underweight|exposure|positioning|weights?)\b"
+SUPER_POS = re.compile(r"\b(biggest|largest|main|leading|top|strongest|greatest|key)\s+(?:positive\s+)?"
+                       r"(contributor|driver|source of (?:return|performance))\b", re.I)
+SUPER_NEG = re.compile(r"\b(biggest|largest|main|worst|key)\s+(detractor|drag|negative contributor)\b", re.I)
+
 
 def pct(x, d=2):
     return f"{x * 100:.{d}f}%"
@@ -123,6 +145,14 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
     s = sentence.lower()
     if WORD_NUM.search(sentence):
         return "a number is written in words, so it can't be checked; use digits"
+    if FORECAST.search(sentence):
+        return "makes a forecast or recommendation; the facts only describe what happened"
+    keys = {k for f in facts for k in f["keys"]}
+    for m in SUBJECT_RE.finditer(s):
+        term = m.group(1).lower()
+        term = ALIASES.get(term, term)
+        if not any(term in k for k in keys):
+            return f"names {m.group(1)!r}, which isn't in the facts"
     named_period = _period_named(sentence)
     for raw, unit in NUM.findall(sentence) + [(b, "pp") for b in BARE.findall(sentence)]:
         v = float(raw.replace("−", "-"))
@@ -165,6 +195,23 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
     if limits and re.search(r"\b(exceed\w*|breach\w*|over (?:its|the) limit|above (?:its|the) limit|outside)\b", s) \
             and all(f["label"].endswith("(PASS)") for f in limits):
         return "implies a limit breach, but every limit it names passed"
+    # an explanation must rest on the facts, not on a story ("driven by favourable market conditions")
+    for m in CAUSE.finditer(s):
+        reason = re.split(r"[.;,]", s[m.end():], maxsplit=1)[0]
+        if not (re.search(EFFECT_WORDS, reason) or any(k in reason for k in keys)):
+            return f"explains the result with something that isn't in the facts ({m.group(1)} ...{reason.strip()[:40]})"
+    # "the biggest contributor / detractor" must be the asset class the data says it is
+    named_eff = [f for pos, f in starts]
+    if named_eff and effects:
+        subject = named_eff[0]
+        if SUPER_POS.search(s):
+            top = max(effects, key=lambda f: f["value"])
+            if subject["id"] != top["id"]:
+                return f"says {subject['keys'][0]} was the biggest contributor, but it was {top['keys'][0]} ({scope})"
+        if SUPER_NEG.search(s):
+            low = min(effects, key=lambda f: f["value"])
+            if subject["id"] != low["id"]:
+                return f"says {subject['keys'][0]} was the biggest detractor, but it was {low['keys'][0]} ({scope})"
     return None
 
 
@@ -192,7 +239,9 @@ SYSTEM = ("You are a performance analyst at an independent investment analytics 
           "Name the period in every sentence (e.g. 'in November 2026', 'year to date'). Say outperformed only if the "
           "active return is positive. Some limits are minimums (the fund must hold AT LEAST that much); never say a "
           "limit is exceeded or breached unless its status is WARN or BREACH. Use separate sentences for asset classes "
-          "that added and ones that detracted. No forecasts, no advice, no market stories that are not in the facts. "
+          "that added and ones that detracted. Explain results only through the asset classes and the allocation and "
+          "selection effects given; name no other markets, sectors or causes. Call something the biggest contributor "
+          "or detractor only if the facts show it. No forecasts, no advice, no market stories that are not in the facts. "
           "South African English. Reply with JSON only.")
 SCHEMA = ('{"headline": "one sentence, max 20 words", "performance": ["2 sentences: fund vs benchmark for the month and '
           'year to date"], "attribution": ["2-3 sentences: which asset classes added or detracted and whether through '
