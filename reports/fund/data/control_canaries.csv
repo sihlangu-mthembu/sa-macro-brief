@@ -3,8 +3,14 @@ Satrix 40 price 100x too small for one day,Bad ticks removed,row in the exceptio
 Five missing days in a row (STXFIN),Stale prices (more than 3 days unchanged by a fill),FAIL,CAUGHT
 Missing day (CSPROP),Missing prices filled with last good price,row in the exceptions list,CAUGHT
 Real 20% jump in gold that doesn't reverse,Extreme daily moves after cleaning,"WARN, price kept",CAUGHT
+Price 100x too small for two days in a row (STXIND),Bad ticks removed (now up to 3-day errors),both days in the exceptions list,CAUGHT
+Price 100x too small on the valuation date (STXRES),Large moves confirmed before release,FAIL,CAUGHT
+Satrix 40 (the calendar) missing one trading day,Trading calendar complete,WARN,CAUGHT
+Two prices for one instrument and day (STXPRO),No duplicate prices,WARN,CAUGHT
 Offshore limit set to 10% (fund holds ~27%),Compliance monitor,BREACH,CAUGHT
 BN 90 minimum set to 12 portfolios (fund holds 7 CIS ETFs),Compliance monitor (BN 90 fund of funds),BREACH,CAUGHT
+Price feed stopped five trading days early,Prices are fresh (valuation date close to the run date),FAIL,CAUGHT
+Target weight typed as 22% instead of 27%,"Reference data valid (weights, classes, limits)",FAIL,CAUGHT
 Attribution effect nudged by 0.1%,Attribution effects add up to active return,FAIL,CAUGHT
 One day's weight scaled by 1%,Weights sum to 100% every day,FAIL,CAUGHT
 Monthly fund return nudged by 0.05%,Daily returns reconcile to monthly holdings x weights,FAIL,CAUGHT
@@ -12,4 +18,6 @@ Monthly fund return nudged by 0.05%,Daily returns reconcile to monthly holdings 
 Made-up number,Commentary fact-check,removed,CAUGHT
 Benchmark's number given to the fund,Commentary fact-check,removed,CAUGHT
 Direction reversed,Commentary fact-check,removed,CAUGHT
+Year-to-date figure called 'this month' (audit 8 Dec),Commentary fact-check,removed,CAUGHT
+Number written in words (audit 8 Dec),Commentary fact-check,removed,CAUGHT
 False breach claim,Commentary fact-check,removed,CAUGHT

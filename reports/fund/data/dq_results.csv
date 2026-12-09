@@ -4,12 +4,18 @@ Bad ticks removed,WARN,1.0,one-day jumps over 25% that reversed next day
 Stale prices (more than 3 days unchanged by a fill),PASS,1.0,longest fill in trading days
 Latest price for every holding,PASS,0.0,holdings priced from an earlier day on the valuation date
 Weights sum to 100% every day,PASS,4.440892098500626e-16,"largest gap from 100% across portfolio and benchmark, start and end of day"
-Daily returns reconcile to monthly holdings x weights,PASS,7.112366251504909e-16,compounded daily fund return vs sum of month-start weight x holding return
-Attribution effects add up to active return,PASS,5.854691731421724e-18,"allocation + selection + interaction vs fund minus benchmark, each month"
+Daily returns reconcile to monthly holdings x weights,PASS,6.336077496005288e-16,compounded daily fund return vs sum of month-start weight x holding return
+Attribution effects add up to active return,PASS,6.5052130349130266e-18,"allocation + selection + interaction vs fund minus benchmark, each month"
 Extreme daily moves after cleaning,PASS,0.0,instrument-days with a move over 15% (check against news before reporting)
-Linked attribution matches YTD and since-inception active return,PASS,6.522560269672795e-16,"Carino, Menchero and GRAP each add up to the compounded fund minus benchmark"
-Time-weighted return with flows equals the performance table,PASS,1.5543122344752192e-15,chained daily return of the valued fund vs gold_performance (flows must not change it)
+Large moves confirmed before release,PASS,0.0,"moves over 15% in the first or last 3 trading days, or over 40% on any day, not yet approved in analytics/approved_moves.csv"
+Prices are fresh (valuation date close to the run date),PASS,0.0,business days between the valuation date (2026-12-09) and the run date (2026-12-09); more than 2 means the feed stopped
+Trading calendar complete,PASS,0.0,"days most instruments traded but missing from the calendar (the Satrix 40 had no price), so they were skipped for every holding"
+No duplicate prices,PASS,0.0,instrument-days with more than one price in the feed (the higher one is used)
+"Reference data valid (weights, classes, limits)",PASS,0.0,"target weights sum to 100% per side, all holdings classified, limits in range"
+Linked attribution matches YTD and since-inception active return,PASS,1.9984014443252818e-15,"Carino, Menchero and GRAP each add up to the compounded fund minus benchmark"
+Time-weighted return with flows equals the performance table,PASS,6.661338147750939e-16,chained daily return of the valued fund vs gold_performance (flows must not change it)
 Fund value rolls forward: opening + gain + flows = closing,PASS,0.0,largest daily gap in rand
-Units x unit price = fund value,PASS,3.576278686523437e-15,largest gap as a share of the opening value
+Units x unit price = fund value,PASS,6.556510925292969e-15,largest gap as a share of the opening value
 Modified Dietz close to the daily time-weighted return,WARN,1.0,months where the approximation differs by more than 0.10%
-Controls catch planted errors (canaries),PASS,0.0,14 planted errors; number a control missed
+Controls catch planted errors (canaries),PASS,0.0,22 planted errors; number a control missed
+Published months unchanged (no restatement),PASS,0.0,closed months whose fund or benchmark return changed by more than 1e-06 since the last published report

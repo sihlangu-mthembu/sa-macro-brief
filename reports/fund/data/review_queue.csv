@@ -3,6 +3,6 @@ rank,priority,area,item,why_flagged,evidence,what_to_check
 2,Medium,Flows,-15.0m on 2025-11-03,Large flow,8.9% of fund value,"Confirm the amount, date and cut-off time with the administrator"
 3,Medium,Flows,+10.0m on 2026-06-01,Large flow,5.8% of fund value,"Confirm the amount, date and cut-off time with the administrator"
 4,Medium,Prices,STX40 on 2025-04-25,Bad tick removed,"raw 84.3937, used 8407.3887",Compare with the exchange or issuer price for that day
-5,Low,Attribution,Linking method matters (Since inception),"Carino, Menchero and GRAP differ by more than 0.05% for 2 asset classes","Offshore equity: Carino -0.90%, Menchero -0.95%, GRAP -0.87%; SA equity: Carino +3.98%, Menchero +4.02%, GRAP +3.97%",Report with the client's agreed method and say so; don't compare across methods
+5,Low,Attribution,Linking method matters (Since inception),"Carino, Menchero and GRAP differ by more than 0.05% for 1 asset class","Offshore equity: Carino -1.02%, Menchero -1.08%, GRAP -1.00%",Report with the client's agreed method and say so; don't compare across methods
 6,Low,Compliance,Offshore assets (fund mandate),Breached during the period (not on the valuation date),"32 days, 2025-05-13 to 2026-09-30, peak 29.56%",Check the breach register and the client disclosure
 7,Low,Flows,"Modified Dietz, 2025-04",Approximation drifts from the daily return,Modified Dietz +1.56% vs daily +1.32%,Use daily valuation for this month

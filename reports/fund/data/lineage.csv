@@ -1,24 +1,24 @@
 table_name,built_by,depends_on,rows,sql_sha256,run_id,engine,code_version,built_at
-bronze_prices,analytics/ingest.py (Yahoo Finance (total-return close)),,5390,e9d1a4d725ea,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-silver_calendar,analytics/sql/10_silver_prices.sql,"bronze_prices, ref_instruments",485,de27789cafe4,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-silver_prices,analytics/sql/10_silver_prices.sql,"bronze_prices, ref_instruments",5820,de27789cafe4,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-silver_returns,analytics/sql/20_silver_returns.sql,silver_prices,5820,dee1f2ef0a44,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_weights_daily,analytics/sql/30_gold_weights.sql,"silver_returns, ref_weights",6790,b75507331888,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_returns_daily,analytics/sql/30_gold_weights.sql,"silver_returns, ref_weights",485,b75507331888,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_holding_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",288,40c43e32fe50,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_sleeve_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",264,40c43e32fe50,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_attribution_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",144,40c43e32fe50,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_returns_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",24,40c43e32fe50,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_index_daily,analytics/sql/50_gold_risk.sql,gold_returns_daily,485,2cbe23ff7fb2,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_drawdown_daily,analytics/sql/50_gold_risk.sql,gold_returns_daily,485,2cbe23ff7fb2,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_performance,analytics/sql/50_gold_risk.sql,gold_returns_daily,5,2cbe23ff7fb2,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_risk,analytics/sql/50_gold_risk.sql,gold_returns_daily,2,2cbe23ff7fb2,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_exposure_daily,analytics/sql/60_gold_compliance.sql,"gold_weights_daily, ref_instruments, ref_limits",4365,033e66d93e18,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_compliance_daily,analytics/sql/60_gold_compliance.sql,"gold_weights_daily, ref_instruments, ref_limits",4365,033e66d93e18,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-dq_results,analytics/sql/90_data_quality.sql,"silver_prices, silver_returns, gold_weights_daily, gold_returns_daily, gold_returns_monthly, gold_attribution_monthly, gold_sleeve_monthly",8,6eca6383b37d,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-dq_exceptions,analytics/sql/90_data_quality.sql,"silver_prices, silver_returns, gold_weights_daily, gold_returns_daily, gold_returns_monthly, gold_attribution_monthly, gold_sleeve_monthly",1,6eca6383b37d,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_attribution_linked,analytics/linking.py (carino),gold_attribution_monthly,12,,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_attribution_linking_compare,"analytics/linking.py (Carino, Menchero, GRAP)",gold_attribution_monthly,48,,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_fund_value_daily,analytics/flows.py,"gold_returns_daily, ref_flows",485,,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_mod_dietz_monthly,analytics/flows.py,gold_fund_value_daily,24,,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
-gold_returns_flows,"analytics/flows.py (TWR, Modified Dietz, IRR)","gold_fund_value_daily, gold_mod_dietz_monthly",2,,20261208T155111Z,DuckDB,acd8beb,2026-12-08T15:51:11+00:00
+bronze_prices,analytics/ingest.py (Yahoo Finance (total-return close)),,5401,2e468ab5d945,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+silver_calendar,analytics/sql/10_silver_prices.sql,"bronze_prices, ref_instruments",486,7fa26f6c8fe5,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+silver_prices,analytics/sql/10_silver_prices.sql,"bronze_prices, ref_instruments",5832,7fa26f6c8fe5,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+silver_returns,analytics/sql/20_silver_returns.sql,silver_prices,5832,dee1f2ef0a44,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_weights_daily,analytics/sql/30_gold_weights.sql,"silver_returns, ref_weights",6804,b75507331888,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_returns_daily,analytics/sql/30_gold_weights.sql,"silver_returns, ref_weights",486,b75507331888,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_holding_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",288,40c43e32fe50,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_sleeve_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",264,40c43e32fe50,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_attribution_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",144,40c43e32fe50,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_returns_monthly,analytics/sql/40_gold_attribution.sql,"silver_returns, ref_weights, ref_instruments, gold_returns_daily",24,40c43e32fe50,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_index_daily,analytics/sql/50_gold_risk.sql,gold_returns_daily,486,f1bcb8976f97,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_drawdown_daily,analytics/sql/50_gold_risk.sql,gold_returns_daily,486,f1bcb8976f97,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_performance,analytics/sql/50_gold_risk.sql,gold_returns_daily,5,f1bcb8976f97,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_risk,analytics/sql/50_gold_risk.sql,gold_returns_daily,2,f1bcb8976f97,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_exposure_daily,analytics/sql/60_gold_compliance.sql,"gold_weights_daily, ref_instruments, ref_limits",4374,033e66d93e18,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_compliance_daily,analytics/sql/60_gold_compliance.sql,"gold_weights_daily, ref_instruments, ref_limits",4374,033e66d93e18,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+dq_results,analytics/sql/90_data_quality.sql,"silver_prices, silver_returns, gold_weights_daily, gold_returns_daily, gold_returns_monthly, gold_attribution_monthly, gold_sleeve_monthly",8,6eca6383b37d,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+dq_exceptions,analytics/sql/90_data_quality.sql,"silver_prices, silver_returns, gold_weights_daily, gold_returns_daily, gold_returns_monthly, gold_attribution_monthly, gold_sleeve_monthly",1,6eca6383b37d,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_attribution_linked,analytics/linking.py (carino),gold_attribution_monthly,12,,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_attribution_linking_compare,"analytics/linking.py (Carino, Menchero, GRAP)",gold_attribution_monthly,48,,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_fund_value_daily,analytics/flows.py,"gold_returns_daily, ref_flows",486,,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_mod_dietz_monthly,analytics/flows.py,gold_fund_value_daily,24,,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
+gold_returns_flows,"analytics/flows.py (TWR, Modified Dietz, IRR)","gold_fund_value_daily, gold_mod_dietz_monthly",2,,20261209T200702Z,DuckDB,7b161c8,2026-12-09T20:07:02+00:00
