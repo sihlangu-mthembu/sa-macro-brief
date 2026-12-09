@@ -276,7 +276,15 @@ def canaries(live_engine) -> pd.DataFrame:
     month = commentary.facts_for(live_engine)["month"]
     tests += [("Forecast (no number)", "The fund is expected to keep outperforming next year.", True),
               ("Explanation not in the facts", f"Performance in {month} was driven by favourable market conditions.", True),
-              ("Market not in the facts", f"In {month} mining shares lifted the fund.", True)]
+              ("Market not in the facts", f"In {month} mining shares lifted the fund.", True),
+              # red-team pass, 10 Dec: each of these used to slip through
+              ("Benchmark's number given to the fund, both named",
+               f"In {month} the fund returned {p(by['bench_month']['value'])}, ahead of the benchmark.",
+               abs(by["fund_month"]["value"] - by["bench_month"]["value"]) > 1e-4),
+              ("Wrong month named", f"In {'October' if not month.startswith('October') else 'September'} "
+               f"{month.split()[-1]} the fund returned {p(by['fund_month']['value'])}.", True),
+              ("Direction negated", f"In {month} the fund did not " + ("outperform" if by["active_month"]["value"] > 0
+               else "lag") + " the benchmark.", True)]
     ytd = sorted((x["value"], x["id"].split("_", 3)[-1]) for x in f if x["id"].startswith("total_effect_ytd_"))
     if len(ytd) >= 2:
         tests += [("Right 'biggest contributor' (no number)", f"Year to date {ytd[-1][1]} was the biggest contributor.", False),

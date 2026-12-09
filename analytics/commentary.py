@@ -29,16 +29,18 @@ PERIOD_WORDS = {
 }
 POS = r"\b(outperform\w*|ahead of|beat|exceed\w*)\b"
 NEG = r"\b(underperform\w*|lag\w*|behind|trail\w*|short of)\b"
-ADD = r"\b(add\w*|contribut\w* positively|helped|boost\w*|positive contribut\w*|drove|driv(?:e|es|ing|en))\b"
+ADD = r"\b(add\w*|contribut\w* positively|helped|boost\w*|positive contribut\w*|drove|driv(?:e|es|ing|en)|tailwinds?|bright spots?|standout|best[- ]perform\w*|lift\w*)\b"
 # numbers written in words can't be checked against the data, so they aren't allowed next to a unit
 WORD_NUM = re.compile(r"\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|"
                       r"thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|half|quarter)\b[\w\s-]{0,12}?"
                       r"\b(?:percent|per cent|percentage points?|basis points)\b", re.I)
-SUB = r"\b(detract\w*|cost|hurt|drag\w*|subtract\w*|negative contribut\w*|weigh\w*)\b"
+SUB = r"\b(detract\w*|cost|hurt|drag\w*|subtract\w*|negative contribut\w*|weigh\w*|headwinds?|weak spots?|laggards?|worst[- ]perform\w*)\b"
+NEGATION = r"\b(not|n't|never|no|failed to|without)\b(?:\s+\w+){0,2}\s+"
 
 # ---- claims with no number in them (added 10 Dec): the checker above governs numbers, so a vague story could pass.
 # A forecast or advice: the facts describe the past only.
-FORECAST = re.compile(r"\b(will|expect\w*|likely to|should (?:continue|remain|benefit|recover)|going forward|outlook|"
+FORECAST = re.compile(r"\b(will|expect\w*|likely to|should|(?:may|could|might) (?:continue|remain|benefit|recover|improve|"
+                      r"outperform|underperform|rise|fall|rally)|consider\w*|going forward|outlook|"
                       r"forecast\w*|we (?:recommend|suggest|believe|anticipate)|recommend\w*|poised|set to)\b", re.I)
 # Markets, sectors and drivers a writer might reach for. Any of these must be something the facts name.
 SUBJECTS = [r"offshore bonds?", r"global bonds?", r"inflation[- ]linked", r"money market", r"hedge funds?",
@@ -47,16 +49,23 @@ SUBJECTS = [r"offshore bonds?", r"global bonds?", r"inflation[- ]linked", r"mone
             r"platinum", r"oil", r"brent", r"mining", r"miners", r"banks?", r"financials", r"resources", r"industrials",
             r"tech(?:nology)? (?:stocks|shares)", r"naspers", r"prosus", r"rand", r"dollar", r"usd/zar",
             r"interest rates?", r"rate (?:cuts?|hikes?)", r"the fed", r"federal reserve", r"sarb", r"reserve bank",
-            r"inflation", r"tariffs?", r"china", r"sentiment", r"geopolitic\w*", r"elections?", r"yields?"]
+            r"inflation", r"tariffs?", r"china", r"sentiment", r"geopolitic\w*", r"elections?", r"yields?",
+            r"(?:global |local |world |equity |share |stock )?markets?", r"jse", r"top 40", r"all share", r"s&p",
+            r"nasdaq", r"investors?", r"risk appetite", r"earnings", r"profits?", r"demand", r"econom\w*",
+            r"growth", r"gdp", r"load[- ]?shedding", r"eskom", r"budget", r"policy"]
 SUBJECT_RE = re.compile(r"\b(" + "|".join(SUBJECTS) + r")\b", re.I)
 ALIASES = {"gold": "commodities", "commodity": "commodities", "equities": "equity", "bond": "bonds"}
 # An explanation of a result must point at something in the facts (an asset class or an attribution effect).
 CAUSE = re.compile(r"\b(due to|driven by|because of|because|thanks to|on the back of|owing to|amid|reflecting|"
                    r"as a result of|led by|supported by|helped by|fuell?ed by|weighed (?:on|down) by|coming from)\b", re.I)
 EFFECT_WORDS = r"\b(allocation|selection|interaction|overweight|underweight|exposure|positioning|weights?)\b"
-SUPER_POS = re.compile(r"\b(biggest|largest|main|leading|top|strongest|greatest|key)\s+(?:positive\s+)?"
-                       r"(contributor|driver|source of (?:return|performance))\b", re.I)
-SUPER_NEG = re.compile(r"\b(biggest|largest|main|worst|key)\s+(detractor|drag|negative contributor)\b", re.I)
+SUPER_POS = re.compile(r"\b((?:biggest|largest|main|leading|top|strongest|greatest|key)\s+(?:positive\s+)?"
+                       r"(?:contributor|driver|source of (?:return|performance)|performer)|best[- ]perform\w*|standout)\b", re.I)
+SUPER_NEG = re.compile(r"\b((?:biggest|largest|main|worst|key)\s+(?:detractor|drag|negative contributor|performer)|"
+                       r"worst[- ]perform\w*|weakest)\b", re.I)
+STOP = {"of", "the", "and", "for", "to", "in", "on", "at", "by", "with", "number", "largest", "single",
+        "underlying", "portfolio", "portfolios", "limit", "limits", "fund mandate"}
+MONTHS = r"january|february|march|april|may|june|july|august|september|october|november|december"
 
 
 def pct(x, d=2):
@@ -122,9 +131,9 @@ def facts_for(engine) -> dict:
 
 
 # ------------------------------------------------------------------ checking
-NUM = re.compile(r"([-+−]?\d+(?:\.\d+)?)\s*(%|percentage points?|pp\b|bps\b|basis points)", re.I)
+NUM = re.compile(r"([-+−]?\d+(?:\.\d+)?)\s*(%|percentage points?|pp\b|bps\b|basis points|per ?cent\b)", re.I)
 # decimals written without a unit, e.g. "(allocation -0.04, selection +0.13)": read as percentage points
-BARE = re.compile(r"(?<![\w.])([-+−]?\d+\.\d+)(?!\s*(?:%|percentage|pp\b|bps\b|basis)|\d)", re.I)
+BARE = re.compile(r"(?<![\w.])([-+−]?\d+\.\d+)(?!\s*(?:%|percentage|pp\b|bps\b|basis|per ?cent)|\d)", re.I)
 
 
 def _period_named(sentence: str) -> str | None:
@@ -153,8 +162,24 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
         term = ALIASES.get(term, term)
         if not any(term in k for k in keys):
             return f"names {m.group(1)!r}, which isn't in the facts"
+    # the month and year named must be the reporting month (a year-to-date line may name the year)
+    rep = next((f.get("label", "").split(", ")[-1].lower() for f in facts if f["id"] == "fund_month" and ", " in f.get("label", "")), None)
+    if rep:
+        rep_month, rep_year = rep.split()[0], rep.split()[-1]
+        for mm in re.finditer(rf"\b({MONTHS})\b(?:\s+(\d{{4}}))?", s):
+            if mm.group(1) == "may" and not mm.group(2):
+                continue  # "may" is usually the verb
+            if mm.group(1) != rep_month and not re.search(r"\b(end|since|from|between|until)\s+$", s[:mm.start()]):
+                return f"names {mm.group(1).title()}, but this report covers {rep.title()}"
+            if mm.group(2) and mm.group(2) != rep_year:
+                return f"names {mm.group(1).title()} {mm.group(2)}, but this report covers {rep.title()}"
+    # where the sentence names several things, each number belongs to the nearest one before it
+    subj = {k for k in keys if k not in STOP and len(k) > 1}
+    spots = sorted({(m.start(), m.end(), k) for k in subj for m in re.finditer(rf"\b{re.escape(k)}\b", s)})
     named_period = _period_named(sentence)
-    for raw, unit in NUM.findall(sentence) + [(b, "pp") for b in BARE.findall(sentence)]:
+    found = [(m.group(1), m.group(2), m.start()) for m in NUM.finditer(sentence)] + \
+            [(m.group(1), "pp", m.start()) for m in BARE.finditer(sentence)]
+    for raw, unit, at in found:
         v = float(raw.replace("−", "-"))
         if unit.lower().startswith(("bps", "basis")):
             v = v / 100
@@ -165,6 +190,16 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
             return f"{raw}{'%' if unit == '%' else ' ' + unit} is not in the data"
         if not any(any(k in s for k in f["keys"]) for f in hits):
             return f"{raw} is in the data but not for what this sentence describes"
+        before = [sp for sp in spots if sp[1] <= at]
+        if at >= 0 and before:
+            near_end = max(sp[1] for sp in before)
+            near = [sp[2] for sp in before if sp[1] == near_end]
+            # "-0.16% for the benchmark": a subject straight after the number counts too
+            tail = s[at + len(raw):]
+            gap = re.match(r"\s*(?:%|pp\b|bps\b|percentage points?|basis points|per ?cent)?\s*(?:for|of|from)\s+(?:the\s+)?", tail)
+            after = [sp[2] for sp in spots if gap and sp[0] == at + len(raw) + gap.end()]
+            if not any(k in f["keys"] for f in hits for k in near + after):
+                return f"{raw} is the figure for something else, not {near[0]}"
         named = [f for f in hits if any(k in s for k in f["keys"])]
         if v < 0 and not any(f["value"] < 0 for f in named):
             return f"{raw} has the wrong sign"
@@ -174,9 +209,14 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
             return f"{raw} is the {dated[0]['period']} figure, but the sentence says {named_period}"
     per = _period_of(sentence)
     active = next((f["value"] for f in facts if f["id"] == f"active_{per}"), None)
-    if active is not None and re.search(POS, s) and active < 0:
+    pos, neg = re.search(POS, s), re.search(NEG, s) and not re.search(POS, s)
+    if re.search(NEGATION + POS, s):       # "did not outperform" is a claim that it lagged
+        pos, neg = None, True
+    elif re.search(NEGATION + NEG, s):     # "did not lag" is a claim that it kept up or beat
+        pos, neg = True, None
+    if active is not None and pos and active < 0:
         return f"says the fund beat the benchmark, but it lagged ({per})"
-    if active is not None and re.search(NEG, s) and active > 0 and not re.search(POS, s):
+    if active is not None and neg and active > 0:
         return f"says the fund lagged, but it outperformed ({per})"
     scope = "ytd" if per in ("ytd", "1y", "si") else "month"
     effects = [f for f in facts if f["id"].startswith(f"total_effect_{scope}_")]
@@ -186,9 +226,14 @@ def check_sentence(sentence: str, facts: list[dict]) -> str | None:
             # the claim about this asset class runs until the next asset class is named
             end = starts[n + 1][0] if n + 1 < len(starts) else len(s)
             clause = s[pos:end]
-            if re.search(ADD, clause) and f["value"] < 0:
+            add, sub = re.search(ADD, clause), re.search(SUB, clause)
+            if re.search(NEGATION + ADD, clause):
+                add, sub = None, True
+            elif re.search(NEGATION + SUB, clause):
+                add, sub = True, None
+            if add and f["value"] < 0:
                 return f"says {f['keys'][0]} added, but it detracted"
-            if re.search(SUB, clause) and f["value"] > 0:
+            if sub and f["value"] > 0:
                 return f"says {f['keys'][0]} detracted, but it added"
     # limit language: "exceeds / breaches / over its limit" must match a WARN or BREACH, not a passing rule
     limits = [f for f in facts if f["id"].startswith("limit_") and any(k in s for k in f["keys"])]

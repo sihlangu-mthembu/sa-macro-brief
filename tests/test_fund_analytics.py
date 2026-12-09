@@ -346,3 +346,38 @@ def test_claims_with_no_number():
     assert "isn't in the facts" in commentary.check_sentence("Year to date commodities detracted.", without)
     # gold is the fund's commodities holding, so it reads as commodities
     assert commentary.check_sentence("Year to date gold detracted.", facts) is None
+
+
+def test_red_team_escapes_are_closed():
+    """10 Dec red-team pass: sentences written to slip past the checker. Each one used to pass."""
+    facts = [{"id": "fund_month", "label": "Fund return, November 2026", "value": 0.0071, "keys": ["fund", "portfolio"],
+              "unit": "%", "period": "month"},
+             {"id": "bench_month", "label": "Benchmark return, November 2026", "value": 0.0053, "keys": ["benchmark"],
+              "unit": "%", "period": "month"},
+             {"id": "active_month", "label": "Active return, November 2026", "value": 0.0018,
+              "keys": ["active", "fund", "benchmark"], "unit": "pp", "period": "month"},
+             {"id": "total_effect_month_SA equity", "label": "", "value": 0.0008, "keys": ["sa equity", "equity"],
+              "unit": "pp", "period": "month"},
+             {"id": "total_effect_month_Commodities", "label": "", "value": -0.0012, "keys": ["commodities"],
+              "unit": "pp", "period": "month"}]
+    bad = ["In November 2026 the fund returned 0.53%, ahead of the benchmark.",   # benchmark's number, both named
+           "In October 2026 the fund returned 0.71%.",                            # wrong month
+           "In November 2025 the fund returned 0.71%.",                           # wrong year
+           "In November 2026 the fund returned 9 percent.",                       # integer with 'percent'
+           "In November 2026 SA equity did not add value.",                       # negation
+           "In November 2026 commodities were a tailwind.",                       # direction word
+           "The fund may continue to outperform.",                                # hedged forecast
+           "Investors should consider adding exposure.",                          # advice
+           "Global markets rallied in November 2026.",                            # story not in the facts
+           "In November 2026 the JSE rose, helping the fund.",                    # index not in the facts
+           "SA equity rose in November 2026 on strong company earnings.",         # cause with no connector
+           "In November 2026 commodities were the best-performing asset class.",  # superlative synonym
+           "In November 2026 the fund did not outperform the benchmark."]         # negated fund claim
+    for sentence in bad:
+        assert commentary.check_sentence(sentence, facts) is not None, sentence
+    good = ["In November 2026 the fund returned 0.71% against the benchmark's 0.53%.",
+            "In November 2026 the fund returned 0.71%, against 0.53% for the benchmark.",
+            "In November 2026 SA equity was the standout.",
+            "In November 2026 SA equity added 0.08 percentage points and commodities detracted 0.12."]
+    for sentence in good:
+        assert commentary.check_sentence(sentence, facts) is None, sentence
