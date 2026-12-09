@@ -1,71 +1,69 @@
-# SA Macro & Markets Brief: Tuesday 08 December 2026
+# SA Macro & Markets Brief: Wednesday 09 December 2026
 
-**Rand weaker as USD/ZAR rises, credit rating boost tempered by Fed rate focus**
+**South African rand steady ahead of Fed rate decision**
 
 ### What moved
-- USD/ZAR 17.4445 R/$ up 0.3% on the day, making the rand weaker
-- Brent crude $90.00 up 0.1% on the day, YTD +47.9%
-- Gold $3,804/oz up 0.5% on the day, YTD -12.4%
-- SARB policy rate 7.25% held as of 08 Dec 2026
+- JSE Top 40 up 0.9% on the day
+- Brent crude up 44.2% YTD and 41.7% over the year
+- Gold down 12.3% YTD and 10.1% over the year
 
 ### So what for business
-- Importers face higher costs as the weaker rand raises USD‐priced input prices
-- Exporters gain marginally from a weaker rand but higher fuel costs may offset gains
-- Deal teams should factor higher borrowing costs at prime 10.75% and stable policy rate
+- Importers face marginally lower dollar costs today but a weaker rand over the month raises import bills
 
 ### Watch
-- US Fed rate decision could further move the rand (CNBC Africa)
-- Impact of the recent credit rating upgrade on investor sentiment (IOL)
-- Port operational recovery after cyberattack may affect trade flows (Moneyweb)
+- Fed rate decision and US retail sales data could shift USD/ZAR further
+- Tech sector sentiment may affect JSE performance
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.4445 R per $ | 08 Dec | +0.3% | +0.5% | +5.8% | +5.2% | +3.0% |
-| EUR/ZAR | 18.9221 R per € | 08 Dec | +0.5% | +0.2% | +2.3% | -2.9% | -4.0% |
-| GBP/ZAR | 22.6537 R per £ | 08 Dec | +0.3% | +0.1% | +2.2% | +1.4% | +0.4% |
-| JSE Top 40 (Satrix 40 ETF) | R102.81 (10,281c) | 08 Dec | +0.4% | +0.6% | -2.4% | -5.2% | -1.0% |
-| S&P 500 | 7,235 points | 08 Dec | +0.2% | -2.3% | -1.9% | +5.7% | +5.7% |
-| Emerging markets (MSCI EM ETF) | 58.10 $ | 08 Dec | +0.1% | -3.8% | -2.1% | +6.2% | +6.4% |
-| Gold | 3,804 $/oz | 08 Dec | +0.5% | +4.9% | -6.6% | -12.4% | -9.8% |
-| Platinum | 1,334 $/oz | 08 Dec | -0.8% | +3.0% | -13.3% | -34.4% | -19.4% |
-| Brent crude | 90.00 $/bbl | 08 Dec | +0.1% | -5.1% | -8.5% | +47.9% | +44.0% |
-| Copper | 5.58 $/lb | 08 Dec | +2.0% | +1.4% | -10.2% | -0.9% | +4.0% |
-| US 10-year Treasury yield | 4.99 % | 08 Dec | -0.01 pp | -0.06 pp | +0.13 pp | +0.83 pp | +0.82 pp |
+| USD/ZAR (up = weaker rand) | 17.3629 R per $ | 09 Dec | -0.1% | -0.3% | +5.0% | +4.7% | +2.0% |
+| EUR/ZAR | 18.8793 R per € | 09 Dec | -0.1% | -0.2% | +2.5% | -3.1% | -4.8% |
+| GBP/ZAR | 22.6458 R per £ | 09 Dec | +0.2% | -0.1% | +2.5% | +1.4% | -0.2% |
+| JSE Top 40 (Satrix 40 ETF) | R103.74 (10,374c) | 09 Dec | +0.9% | +1.1% | -3.7% | -4.4% | +0.0% |
+| S&P 500 | 7,240 points | 09 Dec | -0.2% | -2.2% | -4.1% | +5.8% | +5.8% |
+| Emerging markets (MSCI EM ETF) | 58.65 $ | 09 Dec | +0.4% | -2.2% | -3.9% | +7.2% | +7.6% |
+| Gold | 3,809 $/oz | 09 Dec | +0.3% | +3.5% | -7.4% | -12.3% | -10.1% |
+| Platinum | 1,355 $/oz | 09 Dec | +1.9% | +2.5% | -13.2% | -33.4% | -20.1% |
+| Brent crude | 87.74 $/bbl | 09 Dec | -3.3% | -8.0% | -5.2% | +44.2% | +41.7% |
+| Copper | 5.66 $/lb | 09 Dec | +2.9% | +1.3% | -10.5% | +0.6% | +8.1% |
+| US 10-year Treasury yield | 4.96 % | 09 Dec | -0.04 pp | -0.12 pp | +0.10 pp | +0.80 pp | +0.78 pp |
 
 ### SARB indicators
 | Indicator | Value | As of |
 |---|---:|---|
 | CPI | 5.2 | 2026-10-31 |
 | PPI | 8.1238 | 2026-10-31 |
-| SARB Policy Rate | 7.25 | 2026-12-08 |
-| Prime lending rate | 10.75 | 2026-12-08 |
-| 8.00% 2030 (R2030) (closing yields) | 7.935 | 2026-12-07 |
-| 6.25% 2036 (R209) (closing yields) | 8.7 | 2026-12-07 |
-| Sabor | 7.246 | 2026-12-07 |
-| Zaronia | 7.106 | 2026-12-07 |
-| Rand per US Dollar | 17.4049 | 2026-12-08 |
-| Rand per British Pound | 22.6098 | 2026-12-08 |
-| Rand per Euro | 18.9061 | 2026-12-08 |
-| Rand per Japanese Yen | 0.1084 | 2026-12-08 |
-| Nominal effective exchange rate | 96.1933 | 2026-12-08 |
+| SARB Policy Rate | 7.25 | 2026-12-09 |
+| Prime lending rate | 10.75 | 2026-12-09 |
+| 8.00% 2030 (R2030) (closing yields) | 7.935 | 2026-12-08 |
+| 6.25% 2036 (R209) (closing yields) | 8.73 | 2026-12-08 |
+| Sabor | 7.246 | 2026-12-08 |
+| Zaronia | 7.107 | 2026-12-08 |
+| Rand per US Dollar | 17.439 | 2026-12-09 |
+| Rand per British Pound | 22.7187 | 2026-12-09 |
+| Rand per Euro | 18.9449 | 2026-12-09 |
+| Rand per Japanese Yen | 0.1082 | 2026-12-09 |
+| Nominal effective exchange rate | 96.0343 | 2026-12-09 |
 
 ### Headlines
-- [Northern Star Rejects Gold Fields’s Improved Takeover Bid](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTdFMG5iMFJSQkRfVFNRTzFZM0NuZW1aZWZyMkhtclFaV3ZQTV82LUJIbWExTzVNYXlIVkppNlpfdnhUd0RkcVpVOUw5UkJ2T21yUVd3WDExUk1CZVI0SHJrNGxESUFwUV9zRVBjMlE2S3dIUjZSNndITERudzNuZm4tbjlQS3JDX3QtMGRqYjlOcUNpWUNJT09ES3lydTFYcTNkVDBjRGtnSHBsX0lUWU9R?oc=5) (The Common Sense)
-- [Kenyan court quashes health deal with US on privacy concerns](https://www.moneyweb.co.za/news-fast-news/kenyan-court-quashes-health-deal-with-us-on-privacy-concerns/) (Moneyweb)
-- [Transnet promises stronger port operations after latest cyberattack](https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/transnet-promises-stronger-port-operations-after-latest-cyberattack/) (Moneyweb)
-- [Lula spending curbs, bank and tech taxes disappoint markets](https://www.moneyweb.co.za/news/international/lula-spending-curbs-bank-and-tech-taxes-disappoint-markets/) (Moneyweb)
-- [Australia’s biggest gold miner rejects South African takeover](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzZvdnJMVndubDNpdUZYQm1CRlUzQkJCN1BQeXl6YWRQWlhiYjV4WlRtTlJyS1dEMkJCdUhwWU5jRnBPblcyQnRvVDVMZHVpOUZfUFgtN2s1NG9lWTE1T3d0aGI5M0dpZnp2RTJydXNqX0V0TmRVMHBqTWx1MXRJb2F2QkprbFpheDJMdU9MYzA5YmRGcDA4YWJJdmdhN0xXbzg4REUwSm1lMjkxYnc?oc=5) (BusinessTech)
-- [Ecora Royalties PLC Notes Positive Phalaborwa Pre-Feasibility Study Results for South Africa Rare Earths Project](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNckZpenk2U2pqWklwMW9SelhvNTFuRE9sT05BU3dZaU1STjZ2R1dxNDM2MWcyQWNnc3pZNWlNVklWdkJwekxNRlpYcERZa1dwMGlJd1lqVmpSeFRtOHBSS1A3eUh4bVZPbWVNOUxWVGZhd3lBcWptWmM1eVZ4YUQ2a1hydjZwMXR4bHptaEpwVEFJMDQtdjhZQ0VRek8tWWlLQ1B3Wld3YzYzenlaUWhNbnI3NlhDRU8xQmh3Yk1GSzVLSE1NV0dMSnRHTDZmTlpRZC1iOVZVczVIX0FSX1ZuVVNtd242a3kz?oc=5) (kalkine.co.uk)
-- [South Africa’s rand in a perfect storm](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYkZDYUJoTW5zNXRPdWZuT0RoM3YyUXVBUWNHYmU4OV9RNXloS0Y5bkVNek1seFdzWC1NNXJ0VUtyWGd2Q01SZHl3QjFpS01CUXpOcnp2TGd4TC02LUFjLXJhTFVtTzZmWVFMckxTYno3OUprajFkellWMENRMUtKMk55UVBVQQ?oc=5) (Daily Investor)
-- [JSE lists Anchor’s first worldwide multi-asset actively managed ETF](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDNNWEpGODFRT3lqakZYNHdKQlg0WHV4RWN4bE55dkxRSjk1WEN5SWZVRlktVW1tN0NWczU0NlRHYUFNTlI2ZXRzS1JBQVpvTkVrRVNRQVFyVDh2R3B6OUR4NU9WYzQzUVlpcjc0RkdYSjVzX1g5bGZBX0JFemppbm55LUlMbGRabWFEVkxrdXFfSkdtRGc0VU51bUg0V2ZiY2VSNzVKWHJVc0dITF9JY2FLTQ?oc=5) (Africa Business Communities)
-- [Woolworths Food rolling out 100 new stores at petrol stations across South Africa](https://news.google.com/rss/articles/CBMivwFBVV95cUxOSi1pQTVoTlVZNTVxdVNCT21RS0lNWUxRU3ZpQnhYNG9MbkFxLXhmWFlhSDI3TGlQbU5aM2E1UXVhc2lmRkt5N3NIaW1iMGxFbFJrakVJZHhZV2I4SVZPN0RydkJnY2lSR0JUQW9qMWZtYUUwUzY5RmhfX01kQnN4YjZZLV9GaTA4SjlLN1h4SG5mS0IwZkd2YVF2X09CelpRNXRXWk5oeFprOHRHbF9QejJ6Uzk0Y0EydjA0WjZjSQ?oc=5) (Daily Investor)
-- [FirstRand lists Africa's first transition bond on the JSE](https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0RJdkJpMDd2azlXRk0zMWNEWGliYVpBTFowRDNoMWJFNWpsLWxVSEdzUkFmQVhqUHdZRmMwYXRjQktCVXJsX3BEWVVfWk40dzVzaWRsV1hnSVpNZ3RraGlFNUhMOWxQbFNkcm5wN1RZbFdVcVVOZUlpdWpkVGNOMnlOWmdWOUV5RE53TFpvTU53cW1yZmc?oc=5) (Dealroom)
+- [Eskom’s first in Africa Battery System runs Worcester Farm](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUthQTc2REU2eDJNa1h2czhJODF5bDlwaGkzc3BlVGdWVVAyNTBOaHVvblQyMkJnZHNiTm1BWUV6akpHT0FyS2RvZ2RKMXI2MVJhR25iRWhZVnNqVHlkZC1rN2lreU5PZHFxYVBEVURCNmd5X2JYRFJSTElFLWJ1enZDckh0NVNULUE?oc=5) (Townpress Newspaper)
+- [President Ramaphosa Says US AGOA Exit Is a Wake-Up Call for Export Diversification](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDdMUjZqRkEwdXRVOURnY3cxZFdoamREdGJhS2dzdkJHbDBPSUl6M0tKQUpScm9RX2tmdmlTQXhrV1NMaThlX1lOQXQ1V0JpVGt5ODlnQ21qNmZ1WGpzRmpyOVZINWVnNC1iNy1lM2ZyVzVCSFJrUUowbmRXbUhlUkEyZTJJOEFLcC1Hag?oc=5) (Wisevoter)
+- [South African Competition Commission Backs Alcoa's Acquisition of South32 Aluminium Assets](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmt0ZU5YS2RETmZTZUZLOVlMVkI1QlZicjNHT05qX08xd0RXZFdaNmdId2FiV2x0eG5aYktaamg4VmRvNG1ZeG9SdHM4R1BYTXNhUHk3T0dTTWwySGdBMTdwZHdERWFubzExVjhNOV9Nblh3dk9falNnSXFIbDRrSENTNERwTk9ycDdrNTRjdnlIdlBKVUp6MXl3cnNZTy1lV0xoMmdhUUQxZUNERXhfTG9DZ2JZalEzd3pR?oc=5) (IndexBox)
+- [Foreign CEOs dominate JSE’s highest-paid-execs list](https://www.moneyweb.co.za/news/companies-and-deals/foreign-ceos-dominate-jses-highest-paid-executives/) (Moneyweb)
+- [South African rand steady in buildup to Fed rate decision](https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1djcWdGQWFXOVVrcWNfVnFYYmF2dHJ2c213Rlh6dWQxNG8yZFFaLWowY3JZNTlTUXBSZVlDS2p3aXhjWjQzU1pGeWExR2VRTWdQYkRqM1I3aWdVMDFFYU5WME5URGVTdWtjb1pxdml5U1JpYUNoaDRMdlJ2N2V5U0FzaWVKS3BRRHk0bjQyWXBGV1kzdHpYaUFMNDd0dVh3bmIwUTZnLWtJeWpyUDk4QXpRSnNwdngteXpJYkhlcw?oc=5) (Reuters)
+- [Inventiva stock falls 84% after delay in drug trial results, analysts downgrade stock](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdkNvSHQ2WkwyOFdFQktfaW85U09NQ2dTbW9FYWlBS1I0dDYtN2dfUUtEVmVVTnB0SGVubEJoY0h5QW1PSzVPc2htU2VQblQ5UFplU2JNUGZOME5fYkxMalZrQWdkRklsMnJ4MWE2LVJGcGFNQm9DRURfTEs0SjhuTDNMOWhsTDNaaXQ1QVJsaFhjZVhIaHhjSU10d2hSdFFzUWJuNTdQZmRscUJtd3BtQ2FGOW4xeVA0d1JlcUMxc2Q4YkY5RnV2YQ?oc=5) (Invezz)
+- [2026 matric results: Re-marks, release dates and national announcements](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSk9WaFBUR0RYa1BqSmNzTy1VZDkwcV90MVN1UTZvRTJGZ29OOVB6R3J6dWxwQ1ZybnZkcVZLZmsxNTFYcU9FLUY0bzlFbFd5X1ZXaW00RTVob0hDeDZRbmVNdkdhU0RRYWx6aFNqQU12S2pvclExRTZCVTlBMUl4eng5MnBtQ2x1SWVLNE1PT2kzS0xCTjd2cUhrcHJOTFZl?oc=5) (Briefly News)
+- [End of an era for the unique plant that uses 5% of Eskom’s electricity](https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3dZc1VqRERSbHRyUl9xT3pnQWVxNUcteWIyVllwdFk2THBwN05PVWZWM3NBU01iczNxVnVUUEdPdXE4ZWtKMXBMR0s3VmJMUnpjc3Y1UkdvYnBlZVBDOENaMTNyS0VSWG5MZlBpcTFxaEMza2ZYdnNMZXp6a3lXTG5GVFlqOUdFWm1MZ1VHVHFrcWhpZTE3MXFSZFJpb1BMWE1Ncjl3N05ZRjZ3Unc?oc=5) (Daily Investor)
+- [Competition Commission Approves McCormick's Acquisition of Unilever Foods With South African Conditions](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZXQ3cEtvZXJ5Wmp4TXFoZ05jVXBmSUpxYVlYSXQwYk9VT25tcnhoY3ppRno5R2dUR2NqWklSSWRmZkFJRzBNeFlQblVsVTlmaGV3WDVHUkJhaV94aVpHTXNaRW1fajJ5dFVGMHlCU05oUWVpeFVPNC1JM0ZDZ25HT2EzMGl6VVYxbk8xdFpCa3VfWVFmNHB4dThtRWpoMm8?oc=5) (Wisevoter)
+- [Stocks fall as tech worries swirl ahead of Fed: Markets wrap](https://www.moneyweb.co.za/news/international/stocks-fall-as-tech-worries-swirl-ahead-of-fed-markets-wrap/) (Moneyweb)
 
-_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 1 line(s) removed (1 unsupported number(s), 0 wrong direction). Not investment advice._
+_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 3 line(s) removed (3 unsupported number(s), 0 wrong direction). Not investment advice._
 
 <details><summary>Lines removed by the fact-check</summary>
 
-- ~~Miners see pressure from falling gold prices and weaker rand despite higher Brent~~ (says Gold fell on the day, but it moved +0.5%)
+- ~~USD/ZAR 1‐day stronger (‐0.1%) and 1‐week stronger (‐0.3%); 1‐month weaker (+5.0%) and YTD weaker (+4.7%)~~ (says the rand strengthened year to date, but USD/ZAR moved +4.7% (rand weaker))
+- ~~Exporters benefit from a stronger rand short‐term but will see earnings pressure as the rand weakens longer‐term~~ (says the rand weakened on the day, but USD/ZAR moved -0.1% (rand stronger))
+- ~~Miners see mixed signals: stronger rand now supports local costs, but weaker long‐term rand boosts export revenues~~ (says the rand weakened on the day, but USD/ZAR moved -0.1% (rand stronger))
 
 </details>
