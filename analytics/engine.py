@@ -101,6 +101,9 @@ def build(engine, inception=None, as_of=None) -> list[dict]:
             n = int(engine.df(f"SELECT COUNT(*) AS n FROM {t}").n[0])
             lineage.append({"table_name": t, "built_by": f"analytics/sql/{name}", "depends_on": ", ".join(deps),
                             "rows": n, "sql_sha256": hashlib.sha256(text.encode()).hexdigest()[:12]})
+    if not hasattr(engine, "put"):
+        # the Databricks runner only reconciles the SQL; the release gates run on the engine that builds the report
+        return lineage
     rows, moves = gates.run(engine, as_of)
     engine.put("_dq_gates", rows)
     engine.execute("CREATE OR REPLACE TABLE dq_results AS SELECT * FROM dq_results UNION ALL SELECT * FROM _dq_gates")
