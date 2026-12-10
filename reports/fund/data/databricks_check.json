@@ -8,7 +8,7 @@
    "rows_duckdb": 5,
    "rows_databricks": 5,
    "rows_matched": 5,
-   "max_abs_difference": 2.220446049250313e-16,
+   "max_abs_difference": 6.661338147750939e-16,
    "status": "PASS"
   },
   {
@@ -16,7 +16,7 @@
    "rows_duckdb": 2,
    "rows_databricks": 2,
    "rows_matched": 2,
-   "max_abs_difference": 1.2212453270876722e-15,
+   "max_abs_difference": 1.6653345369377348e-15,
    "status": "PASS"
   },
   {
@@ -24,7 +24,7 @@
    "rows_duckdb": 144,
    "rows_databricks": 144,
    "rows_matched": 144,
-   "max_abs_difference": 4.336808689942018e-18,
+   "max_abs_difference": 1.214306433183765e-17,
    "status": "PASS"
   },
   {
@@ -70,5 +70,5 @@
    "status": "WARN"
   }
  ],
- "run_at": "2026-12-09T20:09:00Z"
+ "run_at": "2026-12-10T20:07:12Z"
 }
