@@ -4,16 +4,16 @@
  "commentary": {
   "headline": "Demo Balanced Fund outperformed its benchmark in November and year\u2011to\u2011date.",
   "performance": [
-   "In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering an active return of +0.18 percentage points.",
-   "Year\u2011to\u2011date the fund returned 1.70% versus the benchmark \u20130.16%, delivering an active return of +1.86 percentage points."
+   "In November 2026 the fund returned 0.71% versus the benchmark\u2019s 0.53%, delivering an active return of +0.18 percentage points.",
+   "Year to date the fund returned 1.70% compared with the benchmark\u2019s -0.16%, giving an active return of +1.86 percentage points."
   ],
   "attribution": [
-   "In November 2026 SA bonds added +0.15 percentage points, driven by allocation (+0.03) and selection (+0.13).",
-   "SA equity contributed +0.08 percentage points (allocation \u20130.04, selection +0.13) and SA property added +0.09 percentage points via selection.",
-   "Offshore equity detracted \u20130.02 percentage points (allocation +0.01, selection \u20130.02) and commodities detracted \u20130.12 percentage points through allocation."
+   "In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13), SA equity added +0.08 percentage points (allocation -0.04, selection +0.13), and SA property added +0.09 percentage points through selection.",
+   "Commodities detracted -0.12 percentage points via allocation and offshore equity detracted -0.02 percentage points (allocation +0.01, selection -0.02)."
   ],
   "risk_and_compliance": [
-   "Tracking error (1\u2011year annualised) was 3.26% and maximum drawdown (1\u2011year) was \u20137.04%; all Regulation\u00a028 and mandate limits are within limits (PASS)."
+   "The 1\u2011year annualised tracking error is 3.26% and the maximum drawdown over the same period is -7.04%.",
+   "All Regulation\u202f28 and mandate limits are within bounds, with offshore assets at 26.97% of a 27% limit and SA equity at 40.33% above its 35% minimum."
   ]
  },
  "removed": [],

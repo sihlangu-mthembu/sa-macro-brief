@@ -1,3 +1,3 @@
 rule_name,regime,status,first_date,last_date,days,max_exposure,min_exposure,limit_value,unit
-Offshore assets (fund mandate),MANDATE,BREACH,2025-05-13,2026-09-30,32,0.2956127513850573,0.2801219086422807,0.28,pct
-Offshore assets (fund mandate),MANDATE,WARN,2025-04-02,2026-10-30,38,0.27990283638652314,0.2750443157233044,0.28,pct
+Offshore assets (fund mandate),MANDATE,BREACH,2025-05-13,2026-09-30,32,0.2956127540049621,0.2801219142596783,0.28,pct
+Offshore assets (fund mandate),MANDATE,WARN,2025-04-02,2026-10-30,38,0.2799028365810653,0.27504431572330446,0.28,pct
