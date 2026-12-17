@@ -1,10 +1,10 @@
 price_date,limit_id,regime,rule_name,kind,unit,limit_value,exposure,status
-2026-12-17,1,REG28,Offshore assets,max,pct,0.45,0.26679441260952447,PASS
-2026-12-17,2,REG28,Equities (SA + offshore),max,pct,0.75,0.6643934916385197,PASS
-2026-12-17,3,REG28,Property,max,pct,0.25,0.04994968291771801,PASS
-2026-12-17,4,REG28,Commodities,max,pct,0.1,0.0311173359884808,PASS
-2026-12-17,5,MANDATE,Offshore assets (fund mandate),max,pct,0.28,0.26679441260952447,PASS
-2026-12-17,6,MANDATE,SA equity (fund mandate),min,pct,0.35,0.39759907902899516,PASS
-2026-12-17,7,MANDATE,Cash (fund mandate),min,pct,0.02,0.05034929171927227,PASS
-2026-12-17,8,BN90,Fund of funds: largest single underlying portfolio,max,pct,0.75,0.26679441260952447,PASS
+2026-12-17,1,REG28,Offshore assets,max,pct,0.45,0.2567064530464961,PASS
+2026-12-17,2,REG28,Equities (SA + offshore),max,pct,0.75,0.6604587348868987,PASS
+2026-12-17,3,REG28,Property,max,pct,0.25,0.051639351125133084,PASS
+2026-12-17,4,REG28,Commodities,max,pct,0.1,0.0289170683777464,PASS
+2026-12-17,5,MANDATE,Offshore assets (fund mandate),max,pct,0.28,0.2567064530464961,PASS
+2026-12-17,6,MANDATE,SA equity (fund mandate),min,pct,0.35,0.40375228184040246,PASS
+2026-12-17,7,MANDATE,Cash (fund mandate),min,pct,0.02,0.05139340842896611,PASS
+2026-12-17,8,BN90,Fund of funds: largest single underlying portfolio,max,pct,0.75,0.2567064530464961,PASS
 2026-12-17,9,BN90,Fund of funds: number of underlying portfolios,min,count,2.0,7.0,PASS

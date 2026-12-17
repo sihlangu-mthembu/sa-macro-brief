@@ -134,3 +134,47 @@ def test_no_key_falls_back(monkeypatch):
 if __name__ == "__main__":
     import pytest
     sys.exit(pytest.main([__file__, "-q"]))
+
+
+# ---------- claims written without a tag (step 2) ----------
+def test_untagged_claim_against_the_period_said():
+    dm = FACTS["gold.1m"].direction
+    assert tags.check_claims(f"Gold {WORD[dm]} this month.", FACTS) == []
+    assert tags.check_claims(f"Gold {WORD[-dm]} this month.", FACTS)
+    assert tags.check_line(f"Gold {WORD[-dm]} this month.", FACTS)            # part of the line check
+
+
+def test_group_word_needs_every_metal_to_agree():
+    ds = {FACTS[f"{k}.1m"].direction for k in ("gold", "platinum", "copper")}
+    if len(ds) == 1:
+        d = ds.pop()
+        bad = f"Miners benefit from {'lower' if d > 0 else 'higher'} metal prices this month."
+        got = tags.check_claims(bad, FACTS)
+        assert got and all(k in got[0] for k in ("gold", "platinum", "copper"))
+
+
+def test_rand_claims_are_read_the_rand_way():
+    d = FACTS["rand.1m"].direction
+    assert tags.check_claims(f"The rand {RAND_WORD[d]} this month.", FACTS) == []
+    got = tags.check_claims(f"The rand {RAND_WORD[-d]} this month.", FACTS)
+    assert got and "the rand" in got[0]
+
+
+def test_no_period_checked_against_day_and_month():
+    d1, dm = FACTS["gold.1d"].direction, FACTS["gold.1m"].direction
+    assert tags.check_claims(f"Gold {WORD[d1]}.", FACTS) == []                 # true on the day: fine
+    if d1 == dm:
+        assert tags.check_claims(f"Gold {WORD[-d1]}.", FACTS)                  # wrong on both readings
+
+
+def test_phrasings_that_are_not_claims_about_the_indicator():
+    # real lines from published briefs: whatever the day's data, these must never be read as claims about
+    # the dollar, a unit (R/$), mining companies or reported news
+    for line in ["Importers face higher costs as the rand weakens against the dollar",
+                 "Rand weaker as USD/ZAR rises",
+                 "USD/ZAR up 0.1% on the day, making the rand weaker (17.3897 R/$)",
+                 "Importers face higher costs as a weaker rand raises dollar-priced inputs",
+                 "Platinum producers gained ground",
+                 "According to reports, oil rose sharply"]:
+        said = [p.split("' says ", 1)[1].split(" ")[0] for p in tags.check_claims(line, FACTS)]
+        assert not {"dollar", "r/$", "platinum", "oil"} & set(said), line

@@ -13,7 +13,11 @@ and code checks each line before filling the numbers in:
 3. each change tag sits next to its own indicator (no gold move in an oil sentence);
 4. the period words match the tag's period ("this month" with a .1m tag);
 5. each change tag has its own direction word, it matches the data, and the
-   rand is written with rand.* tags, so "stronger" and "weaker" are never inverted.
+   rand is written with rand.* tags, so "stronger" and "weaker" are never inverted;
+6. claims without a figure are checked too: "gold rose this month" or "higher metal
+   prices" must agree with the data for the period said (all three metals, for
+   "metals"), and a direction claim with neither a tag nor a period is refused,
+   because it can't be checked. Reported news ("according to reports") is left alone.
 
 A line that fails goes back to the model once with the reasons; if it still
 fails it is dropped and recorded. Canaries plant known errors in a passing
@@ -28,7 +32,7 @@ import re
 from dataclasses import dataclass
 
 from .analyse import fmt_value
-from .factcheck import NAMED_NUMBERS, NAMES, PERIODS as PERIOD_PATTERNS, SARB as SARB_NAMES
+from .factcheck import ATTRIBUTION, GROUPS, NAMED_NUMBERS, NAMES, PERIODS as PERIOD_PATTERNS, SARB as SARB_NAMES
 
 TAG = re.compile(r"\{\{\s*([a-z0-9_]+)\.([a-z0-9_]+)\s*\}\}")
 PERIOD_KEYS = {"1d": "1D", "1w": "1W", "1m": "1M", "ytd": "YTD", "1y": "1Y"}
@@ -160,6 +164,96 @@ def check_line(line: str, facts: dict[str, Fact]) -> list[str]:
                                     f"{' (rand stronger)' if f.indicator == 'rand' and f.direction > 0 else ''}"
                                     f"{' (rand weaker)' if f.indicator == 'rand' and f.direction < 0 else ''}, "
                                     "but the sentence says the opposite")
+    problems += check_claims(line, facts)
+    return problems
+
+
+KEY_OF = {v: k for k, v in PERIOD_KEYS.items()}          # "1M" -> "1m"
+SAY = {"gold": "Gold", "platinum": "Platinum", "copper": "Copper", "brent": "Brent crude", "top40": "The JSE Top 40",
+       "sp500": "The S&P 500", "em": "Emerging-market stocks", "us10y": "The US 10-year yield"}
+
+
+WORD = re.compile(r"[A-Za-z&/$]+(?:'s)?")
+NEAR = 3              # a direction word belongs to a name at most this many words away
+
+
+def _mentions(clause: str) -> list[tuple[int, str, int, str]]:
+    """(word index, indicator, sign, words used) for every indicator named; sign -1 for the rand."""
+    clause = re.sub(r"(\d)\s*r/\$", r"\1", clause, flags=re.I)
+    words = [(m.start(), m.group(0)) for m in WORD.finditer(clause)]
+    idx = lambda pos: max(i for i, (st, _) in enumerate(words) if st <= pos) if words else 0  # noqa: E731
+    out = []
+    t = clause.lower()
+    for key, pats in NAMES.items():
+        for rx, sign in pats:
+            for m in re.finditer(rx, t):
+                out.append((idx(m.start()), key, sign, m.group(0)))
+    for rx, members in GROUPS.items():
+        for m in re.finditer(rx, t):
+            out += [(idx(m.start()), k, 1, m.group(0)) for k in members]
+    return out
+
+
+def _claims(clause: str) -> list[tuple[str, int, int, str]]:
+    """(indicator, sign, direction, words) for each name with a direction word next to it.
+    Each name takes its nearest direction word; a tie between opposite words is ambiguous and skipped."""
+    clause = re.sub(r"(\d)\s*r/\$", r"\1", clause, flags=re.I)       # "17.39 R/$" is a unit, not a subject
+    words = [(m.start(), m.group(0)) for m in WORD.finditer(clause)]
+    dirs = []
+    for i, (_, w) in enumerate(words):
+        if re.fullmatch(rf"(?:{UP})", w, re.I):
+            dirs.append((i, 1))
+        elif re.fullmatch(rf"(?:{DOWN})", w, re.I):
+            dirs.append((i, -1))
+    out = []
+    for at, key, sign, said in _mentions(clause):
+        near = [(abs(i - at), d) for i, d in dirs if abs(i - at) <= NEAR]
+        if not near:
+            continue
+        best = min(x for x, _ in near)
+        ds = {d for x, d in near if x == best}
+        if len(ds) == 1:
+            out.append((key, sign, ds.pop(), said))
+    return out
+
+
+def check_claims(line: str, facts: dict[str, Fact]) -> list[str]:
+    """Direction claims written without a tag: 'gold rose this month', 'higher metal prices'.
+
+    With a period ("this month"), the claim must match that period's move. With none, it must match
+    the day's or the month's move: a claim that contradicts both is wrong on any reading."""
+    problems: list[str] = []
+    if re.search(ATTRIBUTION, line, re.I):          # reported news, not the brief's own claim
+        return problems
+    line = re.sub(r"[\u2010-\u2015]", "-", line)    # typographic hyphens, as in "month‐on‐month"
+    whole_period = _period_in(line)
+    for clause in _clauses(line):
+        if TAG.search(clause):
+            continue
+        clause = re.sub(r"\b(?:jse|gold|platinum|pgm|copper|oil|metals?)\s+(?:producers|miners|mining|shares|stocks|"
+                        r"counters|companies|names)\b", "companies", clause, flags=re.I)   # companies: no data to check
+        clause = re.sub(r"\bagainst the (?:us )?dollar\b|\b(?:us )?dollar[-\s](?:priced|denominated|based|costs?|"
+                        r"earnings|revenues?)\b", "abroad", clause, flags=re.I)   # the dollar as a yardstick, not a subject
+        period = _period_in(clause) or whole_period
+        seen, found = set(), {}
+        for key, sign, d, said in _claims(clause):
+            if (key, sign * d) in seen:
+                continue
+            seen.add((key, sign * d))
+            rand = sign < 0
+            way = ("strengthened" if d > 0 else "weakened") if rand else ("went up" if d > 0 else "went down")
+            periods = [period] if period else ["1D", "1M"]
+            got = [(p, facts.get(f"{key}.{KEY_OF[p]}")) for p in periods]
+            got = [(p, f) for p, f in got if f and f.direction]
+            if not got or any(f.direction == d * sign for _, f in got):
+                continue
+            actual = "; ".join(
+                (f"the rand {'weakened' if f.direction > 0 else 'strengthened'} {f.text}" if rand else
+                 f"{key} {'rose' if f.direction > 0 else 'fell'} {f.text}") + f" {PERIOD_WORDS[p]}" for p, f in got)
+            when = PERIOD_WORDS[period] if period else "(no period given: checked against the day and the month)"
+            found.setdefault((said, way, when), []).append(actual)
+        for (said, way, when), actual in found.items():
+            problems.append(f"'{clause.strip()}' says {said} {way} {when}, but " + "; ".join(actual))
     return problems
 
 
@@ -201,6 +295,10 @@ def run_canaries(lines: list[str], facts: dict[str, Fact], seed: int = 0) -> lis
             i = line.lower().index(phrase)
             planted["period swapped"] = line[:i] + other + line[i + len(phrase):]
             break
+    moved = [k for k, f in facts.items() if k.endswith(".1m") and f.direction and f.indicator in SAY]
+    if moved:
+        k = rng.choice(sorted(moved))
+        planted["untagged claim"] = f"{SAY[facts[k].indicator]} {'fell' if facts[k].direction > 0 else 'rose'} this month."
     for kind, bad in planted.items():
         out.append({"kind": kind, "caught": bool(check_line(bad, facts))})
     return out

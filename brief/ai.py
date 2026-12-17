@@ -119,6 +119,8 @@ SYSTEM_TAGS = SYSTEM.replace(
     "right before it, even in a list ('Gold rose {{gold.1d}} on the day and fell {{gold.1m}} this month'). "
     "Write about the rand only with rand.* tags "
     "('the rand strengthened {{rand.1m}} this month'). Names such as Top 40 and S&P 500 are fine. "
+    "A direction claim without a tag ('higher metal prices', 'a weaker rand') is checked too: it must agree with "
+    "the move for the period you say, or, with no period, with the day's or the month's move. "
 )
 
 
