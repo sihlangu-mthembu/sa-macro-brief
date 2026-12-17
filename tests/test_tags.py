@@ -41,6 +41,15 @@ def test_each_failure_kind_is_caught():
     assert tags.check_line(f"Oil {WORD[d]} {{{{gold.1d}}}} on the day", FACTS)             # wrong indicator
 
 
+def test_every_change_needs_its_own_direction_word():
+    # the first live run (17 Dec 2026) wrote "Rand 0.7% on the day, 2.4% this week": no directions at all
+    assert tags.check_line("The rand {{rand.1d}} on the day", FACTS)
+    d1, dm = FACTS["gold.1d"].direction, FACTS["gold.1m"].direction
+    assert tags.check_line(f"Gold {WORD[d1]} {{{{gold.1d}}}} on the day and {{{{gold.1m}}}} this month", FACTS)
+    assert tags.check_line(f"Gold {WORD[d1]} {{{{gold.1d}}}} on the day and {WORD[dm]} {{{{gold.1m}}}} this month",
+                           FACTS) == []
+
+
 def test_a_tag_alone_does_not_name_its_indicator():
     d = FACTS["brent.1d"].direction
     assert tags.check_line(f"Prices {WORD[d]} {{{{brent.1d}}}} on the day", FACTS)   # which prices? say Brent

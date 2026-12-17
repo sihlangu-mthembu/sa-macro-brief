@@ -115,7 +115,9 @@ SYSTEM_TAGS = SYSTEM.replace(
     "Rules: use ONLY the numbers and headlines provided and copy numbers exactly as given. ",
     "Rules: NEVER type a number. Every figure is written as a {{tag}} from the FACTS list and code fills it in. "
     "Put each tag right next to the indicator it belongs to, with the direction word and period the FACTS list "
-    "gives for it (e.g. 'Brent fell {{brent.1d}} on the day'). Write about the rand only with rand.* tags "
+    "gives for it (e.g. 'Brent fell {{brent.1d}} on the day'). EVERY change tag needs its own direction word "
+    "right before it, even in a list ('Gold rose {{gold.1d}} on the day and fell {{gold.1m}} this month'). "
+    "Write about the rand only with rand.* tags "
     "('the rand strengthened {{rand.1m}} this month'). Names such as Top 40 and S&P 500 are fine. "
 )
 

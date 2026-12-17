@@ -12,8 +12,8 @@ and code checks each line before filling the numbers in:
 2. no number is typed outside a tag (names like Top 40 or S&P 500 aside);
 3. each change tag sits next to its own indicator (no gold move in an oil sentence);
 4. the period words match the tag's period ("this month" with a .1m tag);
-5. the direction word next to each tag matches the data, and the rand is
-   written with rand.* tags, so "stronger" and "weaker" are never inverted.
+5. each change tag has its own direction word, it matches the data, and the
+   rand is written with rand.* tags, so "stronger" and "weaker" are never inverted.
 
 A line that fails goes back to the model once with the reasons; if it still
 fails it is dropped and recorded. Canaries plant known errors in a passing
@@ -151,6 +151,10 @@ def check_line(line: str, facts: dict[str, Fact]) -> list[str]:
                     problems.append(f"{{{{{name}}}}} is {PERIOD_WORDS[f.period]}, but the sentence says "
                                     f"{PERIOD_WORDS[said]}")
                 d = _direction_near(clause, m.start())
+                if f.direction and not d:
+                    problems.append(f"{{{{{name}}}}} needs its own direction word (e.g. "
+                                    f"{'strengthened/weakened' if f.indicator == 'rand' else 'rose/fell'}): "
+                                    "a figure without a direction can't be read")
                 if d and f.direction and d != f.direction:
                     problems.append(f"{{{{{name}}}}} moved {'up' if f.direction > 0 else 'down'}"
                                     f"{' (rand stronger)' if f.indicator == 'rand' and f.direction > 0 else ''}"
