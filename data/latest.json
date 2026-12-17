@@ -1,40 +1,35 @@
 {
-  "run": "2026-12-17T16:57:53+02:00",
+  "run": "2026-12-17T17:00:47+02:00",
   "brief": {
-    "headline": "Rand near yearly low as inflation pressures persist",
+    "headline": "Rand weaker as USD/ZAR rises, metals rally lifts JSE miners",
     "what_moved": [
-      "Rand 0.7% on the day, 2.4% this week and 4.7% this month",
-      "Top 40 0.2% on the day, 2.4% this week, 3.2% this month",
-      "Brent 1.0% on the day, 3.5% this week and 6.5% this month",
-      "Gold 1.4% on the day, 1.5% this week and 4.5% this month"
+      "USD/ZAR rose 0.7% on the day, making the rand weakened 0.7%",
+      "Top 40 slipped 0.1% on the day as miners weighed on the index",
+      "Gold rose 1.5% on the day and platinum rose 4.4% on the day",
+      "Brent rose 0.9% on the day, supporting inflation expectations"
     ],
     "so_what": [
-      "Importers face higher costs as a weaker rand lifts foreign\u2010currency prices",
-      "Miners benefit from stronger metal prices but transport costs rise with a weaker rand",
-      "Deal teams should factor higher financing costs and inflation risk into valuations",
-      "Borrowers see higher local\u2010currency debt service as rates stay elevated"
+      "Importers face higher costs as the rand weakens and oil prices climb",
+      "Exporters benefit from a stronger dollar, boosting rand earnings on commodity sales",
+      "Miners see improved margins from higher gold and platinum prices",
+      "Deal teams should factor currency risk and higher input costs in valuations"
     ],
     "watch": [
-      "SARB policy stance after recent inflation data",
+      "SARB policy stance as inflation data releases (Reuters)",
       "Global metal price trends influencing miner profitability",
-      "Potential tariff adjustments affecting import\u2010export cost dynamics"
+      "US interest rates impacting USD/ZAR trajectory"
     ],
     "headline_refs": [
       1,
-      2,
-      7
+      7,
+      10,
+      19
     ],
-    "fact_check": [
-      {
-        "field": "so_what",
-        "text": "Exporters gain rand\u2010price advantage but higher fuel costs may erode margins",
-        "reason": "second layer: says the rand strengthened on the day, but USD/ZAR moved +0.7% (rand weaker)"
-      }
-    ],
+    "fact_check": [],
     "tags": {
       "retried": true,
       "dropped": 0,
-      "second_layer_removed": 1,
+      "second_layer_removed": 0,
       "canaries": [
         {
           "kind": "typed number",
@@ -45,12 +40,16 @@
           "caught": true
         },
         {
+          "kind": "direction swapped",
+          "caught": true
+        },
+        {
           "kind": "period swapped",
           "caught": true
         }
       ]
     },
-    "engine": "AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; second-layer check removed 1; canaries 3/3 caught"
+    "engine": "AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; canaries 4/4 caught"
   },
   "errors": [],
   "headlines_sent_to_ai": [
@@ -68,9 +67,9 @@
     {
       "index": 1,
       "title": "South African rand steady near yearly low as markets assess producer inflation",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHJ6U181a2xvbDkycklKQ0ZTaWlsZk1ZMEZ5ZzItZF9QTjlHeWZPWGpMTHVidnp3Y3ZaU2ZtYm5ibkpOeUVidTd0UjZSbzEtTWo1a3BZM0trV25lY3lFZWxGLW9hVllvamFlaW16MTRwRWh4Xy1UdEQ0WXJfN0VBcHE0eGhnMGFiX3NxUUtTb0ZaMlFzSmVJcmdxNk1KLWhoN285VGI4WQ?oc=5",
-      "published": "2026-12-17T14:08:37+02:00",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQeXlZckFTMzJVOU9JOGJSZkJxNi00bEUwR0lHWlJxbUZHc25lVUF4QjhhVF9FRTdVcHlYMzRLc2VuVGlZU1pTU1ZUdUhKRDNxUlBsZ1ptMG9CdXBDcU9LVVlrQ3BYRF9iN0pOaDZGLXFob2pHbHF5aUstb05SU1RCbDdtcWhMRFJDS1FZN2RBbGpDam9VaGd4eTFrel9rNHNWZm5fcXZfVm0yZFROZVJtMmNIVlV6Q1VaeWFNVGE0YVE1QnJPbUZYT2haZ3pvYlpoclBjWjVzYUdiZ2hIWjBXTXp1YWJQX1pOY1d5VmszQW1BSDc0M0VLOVBVSi1jdGpBVUhWOW52SFdoRHRHazVsYzRQSjZ2T2RDSDB4U0tJbVFvM2puc2xQN2FhSHNnM2VvSWJ3d09RZlN4SzZadUJjOUxMSDRKV1pTSGU5bDRn?oc=5",
+      "published": "2026-12-17T14:09:59+02:00",
       "tags": [
         "Rates & inflation",
         "Rand & markets"
@@ -159,6 +158,16 @@
     },
     {
       "index": 10,
+      "title": "South African rand edges higher but remains near yearly low",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHJ6U181a2xvbDkycklKQ0ZTaWlsZk1ZMEZ5ZzItZF9QTjlHeWZPWGpMTHVidnp3Y3ZaU2ZtYm5ibkpOeUVidTd0UjZSbzEtTWo1a3BZM0trV25lY3lFZWxGLW9hVllvamFlaW16MTRwRWh4Xy1UdEQ0WXJfN0VBcHE0eGhnMGFiX3NxUUtTb0ZaMlFzSmVJcmdxNk1KLWhoN285VGI4WQ?oc=5",
+      "published": "2026-12-17T08:54:09+02:00",
+      "tags": [
+        "Rand & markets"
+      ]
+    },
+    {
+      "index": 11,
       "title": "SARB register adds 10 payment firms, drops 8 since October",
       "source": "tech dot africa",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DLVF2OUVJa05hMnF1UlZ3Y1AzV0lrV3YzMHR5OVJnUlFjYldtQ2pkWWdBZUJTNWZlazdLSFJDWmp6VTdEaXNEUmdYS3BDUVNDU0xkYk1fUDdMbmF5M01tNDltRkFGUQ?oc=5",
@@ -168,7 +177,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 12,
       "title": "R4.3bn of supplier invoices in finance programmes at 4 JSE firms",
       "source": "businessnewssouthafrica.co.za",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWtya0gxNGd6QUdZUjZQSmU3VlQwa0xaaE8yY0VQU2Itd05sMDJGMVJDZVBFVzB1OXZ0OHFuYUFCckpualZ2ZGo1ZC1lN1RDQXNHUTI2b2o5MURsaXVNVEt5X1E0NXh4aml0aXRNaWtLNFBTeHhTSWluLXBWOXdWZVkyTXNrY3hEQWFRVE41bFdiWko1anE1QTRBMHBuY1VRREdhc2hDZmozTW9Pak1EeWxFZEJqOUFVcW1vbTNJeFZwam5tbGZz?oc=5",
@@ -178,17 +187,17 @@
       ]
     },
     {
-      "index": 12,
-      "title": "England in South Africa T20I Series, 2009 schedule, live scores and results",
+      "index": 13,
+      "title": "Pakistan in South Africa T20I Match, 2007 schedule, live scores and results",
       "source": "Cricbuzz",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTTBMMXd1dWp3aDdkR3piLU5wVVlhNC1FUEpoUFRSM0toaUtrYWd5bmR5VWREMEI5bmhhZkVRSGVyMmoxckhVZkFTVGlBTjNqZGJWZDllODFsbUZ4c015cXNueGxyT3psaWRpMXV2eW5ka2ZBQkZVdTBQaDVSTlUzc3FrRllBaENGM1JUMWZyT1JLVUkwQUUw?oc=5",
-      "published": "2026-12-17T06:28:55+02:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZDdPc0h4UEpZV21FNk9XRVZxcU8yd0FWSUlDZzhHUnRaYXlJMWs1eGdRTE40bTZ6SUJmT1hmVUJYbmdDRUZCZzd6czQ5ejZWQ3M0LTRzSUhaRTM0UjNOOHNySmxYZndESkl0cFRGWG1xR05PQ3AyYW43ak5mN2lZS3hxWmRucnlFekFGVTRYNmhRLWFldVgw?oc=5",
+      "published": "2026-12-17T06:36:27+02:00",
       "tags": [
         "Deals & companies"
       ]
     },
     {
-      "index": 13,
+      "index": 14,
       "title": "AGOA ends 2027: what steps South African exporters must take now",
       "source": "IOL",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQelEybXFLdVpRdkw5TFhDTXBYMnl1STJ3Mm9xSGRndjB6b2M1YXhBaGloS3NSa3BBWEItNjRfLW5USGVMdGZmUWRQTUg3M3JtTDJuQW5VNlBFODJoc2hRVW9CV203dk84emNDa2paYjhKdmR5OUNOcUI2ZWdHYjJUTjNuRC14RWt3VFFPU1R3cmJVU21sQ1Rwb05FZlN5LWJVcWZEdjdKeV9TTUxKOVMwWjRMZUpDbUJBNWc4dA?oc=5",
@@ -198,21 +207,11 @@
       ]
     },
     {
-      "index": 14,
+      "index": 15,
       "title": "MTN Group stock: Tribunal approves IHS takeover with conditions",
       "source": "AD HOC NEWS",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbUNaMnJzS1NDbFVWRC1MV2lZNGItWHRsYllWbEJVRHItakxLcXp2V0dEUm5oV0dlWEN3dnVkVHpubjktaTBodjl0NTMzbjRNYWFNakpJU1hHV01reFJUTTJTVENNak81UUo0N1gwUEJBYWh6WGF2ejViLVNJcFNVNzlKRnViNGNMb0VNdkZyZGluVWF4RVZRVkRhOXZDVjcteENkSV9VRUFRc3oybUp0bm9oNGlNZi1ENzBDcjRR?oc=5",
       "published": "2026-12-17T01:20:11+02:00",
-      "tags": [
-        "Deals & companies"
-      ]
-    },
-    {
-      "index": 15,
-      "title": "World Cup, match results",
-      "source": "L'Unione Sarda",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQT1FmSzl0dzdrSzA5c3YtMjBzWFM2RW5iUFFsdlNSUHlnUEtJQmF2VG55N0J1VWEtaUxvSnI2MGJETEJrZ1pXRk8zN1RjbGpmd0RSWUE0OFhxN0NHLURBei12YVhlazYzaEw4bmI4OTNmc1FsQlVoUXBIVkwzcXQ5c2dPaTd5MVZzaGFGcDQ2TXZRajVnYVVwbWNIUXJoUnJveGd0STNuTEhHUHZ0Y1FhMGpLcWhKeFdVYlQtOUtMeWpUdFkzS0trQVE2ZkRuMV9JRFJOX2tNdUhmcHRvU2hmTFFld1otYUFhNDMwelZ1WUZIS29vNG9maGxieGTSAfwBQVVfeXFMUE9RZks5dHc3a0swOXN2LTIwc1hTNkVuYlBRbHZTUlB5Z1BLSUJhdlRueTdCdVVhLWlMb0pyNjBiRExCa2daV0ZPMzdUY2xqZndEUllBNDhYcTdDRy1EQXotdmFYZWs2M2hMOG5iODkzZnNRbEJVaFFwSFZMM3F0OXNnT2k3eTFWc2hhRnA0Nk12UWo1Z2FVcG1jSFFyaFJyb3hndEkzbkxIR1B2dGNRYTBqS3FoSnhXVWJULTlLTHlqVHRZM0tLa0FRNmZEbjFfSURSTl9rTXVIZnB0b1NoZkxRZXdaLWFBYTQzMHpWdVlGSEtvbzRvZmhsYnhk?oc=5",
-      "published": "2026-12-16T21:54:18+02:00",
       "tags": [
         "Deals & companies"
       ]
@@ -321,13 +320,13 @@
       "kind": "price",
       "group": "Rand",
       "date": "2026-12-17T00:00:00",
-      "value": 17.752500534057617,
+      "value": 17.747699737548828,
       "chg": {
-        "1D": 0.007262631984151113,
-        "1W": 0.023519197673075976,
-        "1M": 0.04659985764100116,
-        "YTD": 0.07036462158919443,
-        "1Y": 0.06090663214896841
+        "1D": 0.006990238643405311,
+        "1W": 0.023242408080452526,
+        "1M": 0.04631682636137824,
+        "YTD": 0.07007516362080302,
+        "1Y": 0.06061973189815584
       }
     },
     {
@@ -338,13 +337,13 @@
       "kind": "price",
       "group": "Rand",
       "date": "2026-12-17T00:00:00",
-      "value": 18.984159469604492,
+      "value": 18.97369956970215,
       "chg": {
-        "1D": 0.001575344009647539,
-        "1W": 0.004760139119542872,
-        "1M": 0.017669089175374575,
-        "YTD": -0.025804920928849562,
-        "1Y": -0.035006671363089104
+        "1D": 0.0010234956194266065,
+        "1W": 0.004206535969617731,
+        "1M": 0.01710837344689975,
+        "YTD": -0.026341683329563437,
+        "1Y": -0.03553836377960784
       }
     },
     {
@@ -355,13 +354,13 @@
       "kind": "price",
       "group": "Rand",
       "date": "2026-12-17T00:00:00",
-      "value": 22.60034942626953,
+      "value": 22.59256935119629,
       "chg": {
-        "1D": -0.0009482023193605471,
-        "1W": -0.0017302141456990716,
-        "1M": 0.010637928574237066,
-        "YTD": 0.012107008664897778,
-        "1Y": 0.005431016334457306
+        "1D": -0.0012921216916415013,
+        "1W": -0.0020738643137034884,
+        "1M": 0.010290020725209237,
+        "YTD": 0.011758595091238,
+        "1Y": 0.005084900943030712
       }
     },
     {
@@ -372,13 +371,13 @@
       "kind": "price",
       "group": "Equities",
       "date": "2026-12-17T00:00:00",
-      "value": 10017.0,
+      "value": 10021.0,
       "chg": {
-        "1D": -0.0017937219730941312,
-        "1W": -0.024349858770819077,
-        "1M": -0.032173913043478275,
-        "YTD": -0.07660398230088494,
-        "1Y": -0.06566551627646677
+        "1D": -0.0013951170901843613,
+        "1W": -0.023960261030485985,
+        "1M": -0.03178743961352659,
+        "YTD": -0.07623525073746318,
+        "1Y": -0.06529241675216868
       }
     },
     {
@@ -389,13 +388,13 @@
       "kind": "price",
       "group": "Equities",
       "date": "2026-12-17T00:00:00",
-      "value": 7114.2900390625,
+      "value": 7112.2998046875,
       "chg": {
-        "1D": 0.020104438057326757,
-        "1W": 0.009610380161280574,
-        "1M": -0.030820629125603904,
-        "YTD": 0.03926521642867575,
-        "1Y": 0.05844884987376764
+        "1D": 0.01981906215789553,
+        "1W": 0.009327939991857992,
+        "1M": -0.031091758653478685,
+        "YTD": 0.03897448026988526,
+        "1Y": 0.058152747061873455
       }
     },
     {
@@ -406,13 +405,13 @@
       "kind": "price",
       "group": "Equities",
       "date": "2026-12-17T00:00:00",
-      "value": 56.83000183105469,
+      "value": 56.79999923706055,
       "chg": {
-        "1D": 0.01754706148090035,
-        "1W": -0.0029824240165844396,
-        "1M": -0.02471252128705148,
-        "YTD": 0.03874982237357982,
-        "1Y": 0.08041831710346403
+        "1D": 0.017009861931861048,
+        "1W": -0.003508785314727203,
+        "1M": -0.025227410488328994,
+        "YTD": 0.038201429127441955,
+        "1Y": 0.07984792556611642
       }
     },
     {
@@ -423,13 +422,13 @@
       "kind": "price",
       "group": "Commodities",
       "date": "2026-12-17T00:00:00",
-      "value": 3689.800048828125,
+      "value": 3692.800048828125,
       "chg": {
-        "1D": 0.014015609353535297,
-        "1W": -0.014950077225163061,
-        "1M": -0.045132214830358564,
-        "YTD": -0.15003110598158298,
-        "1Y": -0.15640500898272747
+        "1D": 0.014840056962566628,
+        "1W": -0.014149180230957903,
+        "1M": -0.04435585748914739,
+        "YTD": -0.14934003691325637,
+        "1Y": -0.1557191222301768
       }
     },
     {
@@ -440,13 +439,13 @@
       "kind": "price",
       "group": "Commodities",
       "date": "2026-12-17T00:00:00",
-      "value": 1312.0999755859375,
+      "value": 1314.0999755859375,
       "chg": {
-        "1D": 0.04234185310640237,
-        "1W": 0.006829362145125417,
-        "1M": -0.0800027902764856,
-        "YTD": -0.3550749689919206,
-        "1Y": -0.32110518511145114
+        "1D": 0.04393066778897392,
+        "1W": 0.008364046057752539,
+        "1M": -0.07860046236422014,
+        "YTD": -0.35409192647533183,
+        "1Y": -0.3200703633333539
       }
     },
     {
@@ -457,13 +456,13 @@
       "kind": "price",
       "group": "Commodities",
       "date": "2026-12-17T00:00:00",
-      "value": 87.05999755859375,
+      "value": 86.97000122070312,
       "chg": {
-        "1D": 0.010211153983543442,
-        "1W": -0.03459750206280454,
-        "1M": -0.06527809610153823,
-        "YTD": 0.43073130224677847,
-        "1Y": 0.45878011249010364
+        "1D": 0.009166870651309278,
+        "1W": -0.03559546544255687,
+        "1M": -0.06624434409896551,
+        "YTD": 0.4292523155557779,
+        "1Y": 0.4572721309647949
       }
     },
     {
@@ -474,13 +473,13 @@
       "kind": "price",
       "group": "Commodities",
       "date": "2026-12-17T00:00:00",
-      "value": 5.435999870300293,
+      "value": 5.442500114440918,
       "chg": {
-        "1D": 0.04088080978958364,
-        "1W": -0.007123294066046726,
-        "1M": -0.09036144193773354,
-        "YTD": -0.03445830198884281,
-        "1Y": 0.013517246284364237
+        "1D": 0.042125471221952315,
+        "1W": -0.005936034841599103,
+        "1M": -0.08927371698405273,
+        "YTD": -0.033303729340797616,
+        "1Y": 0.01472918699421899
       }
     },
     {
@@ -491,13 +490,13 @@
       "kind": "yield",
       "group": "Global rates",
       "date": "2026-12-17T00:00:00",
-      "value": 4.974999904632568,
+      "value": 4.9770002365112305,
       "chg": {
-        "1D": 0.07999992370605469,
-        "1W": 0.046000003814697266,
-        "1M": -0.12800025939941406,
-        "YTD": 0.8119997978210449,
-        "1Y": 0.8239998817443848
+        "1D": 0.0820002555847168,
+        "1W": 0.048000335693359375,
+        "1M": -0.12599992752075195,
+        "YTD": 0.814000129699707,
+        "1Y": 0.8260002136230469
       }
     }
   ],
