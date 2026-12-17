@@ -1,65 +1,72 @@
-# SA Macro & Markets Brief: Wednesday 16 December 2026
+# SA Macro & Markets Brief: Thursday 17 December 2026
 
-**Rand weaker, oil up; inflation clouds rate outlook, funding boost for sugar growers**
+**USD/ZAR up 0.4% on the day, 2.1% week, 4.4% month, 6.7% YTD, 5.8% year**
 
 ### What moved
-- USD/ZAR 17.7186, 1D +0.6% (rand weaker)
-- Brent crude $83.84, 1Y +42.3% (higher fuel costs)
-- JSE Top 40 R100.35, 1M -4.6% (miners under pressure)
-- Prime lending rate 10.75, unchanged (cost of borrowing)
+- USD/ZAR up 0.4% on the day, 2.1% week, 4.4% month, 6.7% YTD, 5.8% year
+- JSE Top 40 down 0.1% on the day, 2.4% week, 3.1% month, 7.6% YTD, 6.5% year
 
 ### So what for business
-- Importers face higher costs as a weaker rand raises dollar‐priced inputs
-- Exporters gain some margin from a weaker rand but higher oil erodes profit
-- Borrowers see unchanged prime rate, but inflation risk may pressure future rates
-- Minerals exporters see lower equity prices, challenging financing for projects
+- Weaker rand lifts import bills for fuel, transport and inputs, squeezing margins for import‐dependent firms
+- JSE decline signals pressure on mining stocks, affecting equity financing and M&A valuations for resource companies
+- Borrowers face high prime rate of 10.75% amid elevated policy rate of 7.25%, raising financing costs
 
 ### Watch
-- Potential SARB rate move if inflation stays high
-- Impact of the R300m funding boost for Tongaat Hulett sugarcane growers
+- SARB policy rate unchanged at 7.25%; watch CPI 5.4% for inflation trends
+- Rand near yearly low per Reuters; monitor USD/ZAR for further weakness
+- Metal price recovery prospects – Reuters notes precious‐metals rebound importance
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.7186 R per $ | 16 Dec | +0.6% | +1.6% | +4.7% | +6.8% | +5.6% |
-| EUR/ZAR | 18.9506 R per € | 16 Dec | +0.1% | +0.1% | +1.6% | -2.8% | -3.9% |
-| GBP/ZAR | 22.6138 R per £ | 16 Dec | -0.1% | -0.3% | +1.1% | +1.3% | +0.7% |
-| JSE Top 40 (Satrix 40 ETF) | R100.35 (10,035c) | 15 Dec | -0.8% | -2.4% | -4.6% | -7.5% | -5.4% |
-| S&P 500 | 6,924 points | 16 Dec | +0.4% | -4.6% | -6.6% | +1.2% | +1.8% |
-| Emerging markets (MSCI EM ETF) | 55.35 $ | 16 Dec | +1.0% | -6.2% | -6.0% | +1.2% | +4.5% |
-| Gold | 3,647 $/oz | 16 Dec | -2.4% | -4.1% | -5.3% | -16.0% | -15.8% |
-| Platinum | 1,270 $/oz | 16 Dec | -2.7% | -6.3% | -12.3% | -37.6% | -32.1% |
-| Brent crude | 83.84 $/bbl | 16 Dec | +0.8% | -6.5% | -9.3% | +37.8% | +42.3% |
-| Copper | 5.32 $/lb | 16 Dec | +1.5% | -4.6% | -11.3% | -5.5% | +0.6% |
-| US 10-year Treasury yield | 4.87 % | 16 Dec | +0.03 pp | -0.07 pp | -0.25 pp | +0.71 pp | +0.72 pp |
+| USD/ZAR (up = weaker rand) | 17.7007 R per $ | 17 Dec | +0.4% | +2.1% | +4.4% | +6.7% | +5.8% |
+| EUR/ZAR | 18.9412 R per € | 17 Dec | -0.1% | +0.2% | +1.5% | -2.8% | -3.7% |
+| GBP/ZAR | 22.6271 R per £ | 17 Dec | +0.0% | -0.1% | +1.2% | +1.3% | +0.7% |
+| JSE Top 40 (Satrix 40 ETF) | R100.25 (10,025c) | 17 Dec | -0.1% | -2.4% | -3.1% | -7.6% | -6.5% |
+| S&P 500 | 6,974 points | 16 Dec | +1.2% | -3.9% | -6.0% | +1.9% | +2.6% |
+| Emerging markets (MSCI EM ETF) | 55.85 $ | 16 Dec | +1.9% | -5.3% | -5.2% | +2.1% | +5.4% |
+| Gold | 3,697 $/oz | 17 Dec | +1.6% | -1.3% | -4.3% | -14.8% | -15.5% |
+| Platinum | 1,305 $/oz | 17 Dec | +3.7% | +0.2% | -8.5% | -35.8% | -32.5% |
+| Brent crude | 85.91 $/bbl | 17 Dec | -0.3% | -4.7% | -7.8% | +41.2% | +44.0% |
+| Copper | 5.46 $/lb | 17 Dec | +4.5% | -0.3% | -8.7% | -3.0% | +1.8% |
+| US 10-year Treasury yield | 4.89 % | 16 Dec | +0.06 pp | -0.04 pp | -0.23 pp | +0.73 pp | +0.75 pp |
 
 ### SARB indicators
 | Indicator | Value | As of |
 |---|---:|---|
 | CPI | 5.4 | 2026-11-30 |
-| PPI | 8.1238 | 2026-10-31 |
-| SARB Policy Rate | 7.25 | 2026-12-15 |
-| Prime lending rate | 10.75 | 2026-12-15 |
-| 8.00% 2030 (R2030) (closing yields) | 7.77 | 2026-12-14 |
-| 6.25% 2036 (R209) (closing yields) | 8.59 | 2026-12-14 |
-| Sabor | 7.248 | 2026-12-14 |
-| Zaronia | 7.108 | 2026-12-14 |
-| Rand per US Dollar | 17.5563 | 2026-12-15 |
-| Rand per British Pound | 22.5493 | 2026-12-15 |
-| Rand per Euro | 18.8564 | 2026-12-15 |
-| Rand per Japanese Yen | 0.1085 | 2026-12-15 |
-| Nominal effective exchange rate | 95.9401 | 2026-12-15 |
+| PPI | 7.9304 | 2026-11-30 |
+| SARB Policy Rate | 7.25 | 2026-12-17 |
+| Prime lending rate | 10.75 | 2026-12-17 |
+| 8.00% 2030 (R2030) (closing yields) | 7.765 | 2026-12-15 |
+| 6.25% 2036 (R209) (closing yields) | 8.54 | 2026-12-15 |
+| Sabor | 7.259 | 2026-12-15 |
+| Zaronia | 7.121 | 2026-12-15 |
+| Rand per US Dollar | 17.6844 | 2026-12-17 |
+| Rand per British Pound | 22.5777 | 2026-12-17 |
+| Rand per Euro | 18.9029 | 2026-12-17 |
+| Rand per Japanese Yen | 0.1091 | 2026-12-17 |
+| Nominal effective exchange rate | 95.5379 | 2026-12-17 |
 
 ### Headlines
-- [Tycoon Stephen Saad moves $67m of Aspen shares to new firm](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVmtYamN6U1h4X2hMTGlkSFp2UHdyNmRJa0JQTlpwX1c2WmExVk1weDFJOGxIRTVEdXNjUWdqX3FqRjZTeU0wYURiZG9Vc2RsVVIzM2FVRktRbnVsNmhRWFNGeW8tamVSemQzWFQ0T0prelFCUGFiX3lKRXVMalZOQ0h5akRmamVPWUpZSFBmeExueXFoVWI2czJDdlVpeHNpNUdnWTRKdVZPLUVTOHdzc3R0TmUxMkVTU09sdk9Odw?oc=5) (Billionaires.Africa)
-- [MTN weighs $2.5 billion takeover bid for South Africa’s Telkom as due diligence begins](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQThFeFZwalpaRkNndGNfRVVYS2w4VUVnamRQRE5HQnc3RmRUbzZjNlc1ZnpyVVBoNDdqMnpmRnJVTEItYUZ2Sk1LMXRhNkhPV3RWRTVhQXh6MGxPRW1aa1VJRVB0T0FZdUpya1k3RXNmdTRVREJmVk5WYzZibVhkRzZ2d2ZFYTJkT3JwRk9kcjZmajVGSHlfUUpvU2MtOXVsMUdOQXlBZDY5YmhHVWJCaVd6TG1PNVo4VDhzTWNBdl90Z2kxbFhJ?oc=5) (Billionaires.Africa)
-- [Stronger rand threatens South African fruit export margins as U.S. tariffs rise](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeW5IZGx6Zm1NOFB3dXlVTFFmb2VPTktWNE0zZjlySDhpTy1YWEQtQnJjSTdkR2hjZ2E0QlpNSlhwQXpvU2pqb05hUnVjcVBZQjZuUzFSSFpoeVlHTGs3V3VnYldjWGtqS3poODkyemgzRDhUMW9BWmp3ZllMZXc5VU9MWjlGQVMxYkVfclpBemtaVUhfRV9UVDNTQUFsYmRjTVJKNC1EUUdDTzZPcDhWeTduMm9jOTF5Q1ZObkE5cjB4V0dDdHRlYk82UEJYQjJLUGc?oc=5) (FreshPlaza)
-- [IPL 2027 mini auction results: Complete list of players unsold](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGd6S0liU2xKRjlfYk4tcHBJWk1CbEluQmxXTW9IN2Fsbm4wOWhNTWRxdm9aTmFqWDZ1Y1dGbVg3S0wtR2JOem5nZVh0TWRpWkE4dU1yYzdiSHoxLVBrRTljbjJkXzE2WTA3SWpwenk0cDJSSDhJbWdkVF9OVWxNMGI0X0I3aEVyRGlmQUhpQQ?oc=5) (Yahoo Sports)
-- [Eskom reconnects Unit 2 of its Koeberg nuclear power station (South Africa)](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzV3WnZ6WHVUUmN2S2VfUGRsSGxhZXZOTTlDUW1ieFBrOW1Jd1RhNGNIZUdfOWtSQldHVkdieEsyMWdwaEE1NjFpMFlkMk93UnR3MjRmVC1ZelU3X1BfTmJnUkpER0VKS3M2SlduNmVOVWlXVkExeEFBNzdWZFJXbEVyazZNQ0dudUpjTS1BOEtTWUdfek9KSl9ia0ticmdnZmlNc213M3M2YjY3dGFXdjBWWm5oMXVLOFhWZmFqTGZ2Qkg3T0FtN19jMA?oc=5) (Enerdata)
-- [South Africa tour of Pakistan, 2021 schedule, live scores and results](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFRDM1dYbWY1NHc1a21EOGk4STlFY2RXR3ZkSDV3ejFieDA5ZjZCdGJhTm1PdXdUTDRxUUxNRzN2RGhKNjJ5d3hmSkk2S3pMTUxVcXhnZ3dDaWZ5dHk1S01uaWt2NXVhTC1iVzlOcVhxQi1ldVJwVkZaeTBBVTk5WXhCbVFodWNGREhQUlJ0a0w?oc=5) (Cricbuzz)
-- [South Africa’s Eskom seeks private partner for 3,000MW Richards Bay gas-fired power plant](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0phVnd2ZUJQYzk3b1lJeVBXbEVpYURNSEF0ZVF2QXhISmdmMVpWeFhKanhKS0RvWWlEUVhIUnNmTDdfdGtyS2JjamtSS3Bua2paWTc3U2kzUk4zLWhrXzktUC16cXQ0QWY3WFVEcC15eGVqN0FUVnQ5WFNKZXAtSVFGWlVYTUN2QWRNSlU1bUFDamxPb0pQaldSdi04Q3Yta3ZoNWVYcW0yN3FyZWlxal9YRElWblU?oc=5) (IntelliNews)
-- [Johannesburg owes Eskom $340 million in electricity debt, says new mayor](https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0xSQ2xXZno4Ny1FUUN1Y3FTV3phTWtSM3VRLVE4Y196V1d5bFlHNWJJa0k0bER0UmZ5NXFMYmZEcmIxaXZIamhtbk01Zm9CaFhmLVVndGtSQ2g4WUoxTjRETklVSGdDQWVTb2JscEwxbzZiU2xydTB2ejV1UjNaTGxtWVFrS2podVYtYlgzNEpFYjBBanc?oc=5) (Businessfront)
-- [Stats SA shares South Africa’s most popular baby name in past year](https://news.google.com/rss/articles/CBMikwFBVV95cUxNME9wSXFmR3B4SloycnQ2aEM5ejVvT2k4M19JWjZzZE01Nk9vLWVDUXVKRnYtY3V2N2prbjlRVHhYbDlYUGo3ODhZdU1CUlk5TnlGN0dvdGFGdVRTdG5KZUtkcmdfR0Q1U2pxWkNPNWhMTmtRRUJVTlNqWkVNY3NSclNqZldiYm9UQ1FCejJFT0pLaUk?oc=5) (Briefly News)
-- [Eat Out star chefs feature in new Woolies Supper Club takeover](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOXdibnNnZWVlY25GZWExaTE4X25FMWhkb0ZaMUxaU2R3NXBwQUZVZU1wSDJXckU5TGVXYjN4X0I0a2lDSXp0akg3ZWUwdTczcldSdlNaVTE0SjZxdlFGUGMzWEdyU3JuVGFXa25ybG1zUXItSDJwTWh0Z1lVYkdQbHdWNndaNGZqRnJDY0U5UGtReUY2V0plenBwOTlDOGtGbWpqdmkxRnlyZnZ2TmlRMWVR?oc=5) (News24)
+- [Nersa fixed charges inquiry: tariff hikes miss real bills](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0EtU296VF9OTHdJN1BjdGRjOW1DWG1CMVlWUlUwLUt5ZFZfRVRJZkpjMFZKdThZSWxyYXhSOVdCV1A3N191TGNvc01Qc2dfR3EwdFRiVmRIWjBwTEZ2NmV3bkJ0elFONllSbnd6SnBaZEtfYXU2MGZSczBHUjFRRXh0cnpoblV6RGJuZm5xQWZtZ19sd053aU1ialdlWDFqdzRiNmdyNl9IQ2FqTkcxY3BLYkpsV0U4WGJHU2MxaWExTTBpY3c?oc=5) (businessnewssouthafrica.co.za)
+- [Paramount Helium eyes new merger with Nasdaq-listed tech firm](https://news.google.com/rss/articles/CBMirgFBVV95cUxOalQzUTZzc0JrSlB2V0g2d1JiX2FhSHdSaXVWa2hzMU43UkpCWDBla19aaTU5YXcyVjl4QWFTZnpkdURLT3Nsd3hzU00xSDlyXzNkcl95bTFBdUl2Rjk5Q1ZHYy1YNk54cVctNlpIbFVRWXZVUjRBN3Ryb3NIbmdkdU9aR1pXYWoxWHQyMkpuOXZpcFdSakZ0VXNfSC1ac1htTGlrRl9GWTZHazRERVE?oc=5) (gasworld)
+- [Private equity exits, JSE liquidity, and capital allocation](https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-now/private-equity-exits-jse-liquidity-and-capital-allocation/) (Moneyweb)
+- [SARB research links rising public debt to weaker private investment](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVdqYlFTbGprYWxCTDAyY1ExN3p0UGZsbHhQUzZxSFM2UHE3bHlBN0Q4WWhlb1lqWGp4LWstRzlFV2k0UVJyTHNpTHNJNTZpRmdtSEVyOHRHZmlRSnplUmxGcVZJVWdyX1AteU5VLUZNM2tMbEo3Z3E4SFpBVG5JeUt4X1ZURjBncDBsUHNlT0lLSHQ4ZVRVbzd5SUtSUDRxMDhUUDFmbFNOb1l1UDNHVF9aLW1UcGRtZGtFUXJR?oc=5) (IOL)
+- [South African stocks rebound hinges on precious-metals recovery](https://www.moneyweb.co.za/news/markets/south-african-stocks-rebound-hinges-on-precious-metals-recovery/) (Moneyweb)
+- [The Rand Show 2027: Expect the unexpected](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSV9MSHBmTW9zazlONGVVTXk0UTRiWjFJemVSZHVhZ0MwOGgxVTFROXNvUjRxbU13THpPTDE4aG9PT3dQVVgxZkRFN3RacVQ5Tm5mdDE4Z3hFT1F4el9IMFZjYkRpdjRQd0o0bkFSNXhwdkpEbW9CcGtNUmZTaTF0bzlodUxfVVV0MkZ5UFNn?oc=5) (Bizcommunity)
+- [The Rand Found Its Feet While Markets Waited On Inflation](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVJZWWp4cjRqODBRWUJTX1JZTGlvNy1Uc0FubFlBV24tYV9iOGowNnl5OFBlSW1IZXpoVWVWZU1RZ25BbGZGbzdLSUZ4d0F3dm42T3ctcXMyT3NYU0Z6U0xjaldUb3JNUEJWUXFGbWlzWTFKUzM0dzFBNTljc1FqUGJYY1diUkNFT05JQXRkWQ?oc=5) (Finimize)
+- [South African rand edges higher but remains near yearly low](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHJ6U181a2xvbDkycklKQ0ZTaWlsZk1ZMEZ5ZzItZF9QTjlHeWZPWGpMTHVidnp3Y3ZaU2ZtYm5ibkpOeUVidTd0UjZSbzEtTWo1a3BZM0trV25lY3lFZWxGLW9hVllvamFlaW16MTRwRWh4Xy1UdEQ0WXJfN0VBcHE0eGhnMGFiX3NxUUtTb0ZaMlFzSmVJcmdxNk1KLWhoN285VGI4WQ?oc=5) (Reuters)
+- [SARB payment provider register: 10 firms added, 8 removed](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DLVF2OUVJa05hMnF1UlZ3Y1AzV0lrV3YzMHR5OVJnUlFjYldtQ2pkWWdBZUJTNWZlazdLSFJDWmp6VTdEaXNEUmdYS3BDUVNDU0xkYk1fUDdMbmF5M01tNDltRkFGUQ?oc=5) (tech dot africa)
+- [R4.3bn of supplier invoices in finance programmes at 4 JSE firms](https://news.google.com/rss/articles/CBMixwFBVV95cUxORWtya0gxNGd6QUdZUjZQSmU3VlQwa0xaaE8yY0VQU2Itd05sMDJGMVJDZVBFVzB1OXZ0OHFuYUFCckpualZ2ZGo1ZC1lN1RDQXNHUTI2b2o5MURsaXVNVEt5X1E0NXh4aml0aXRNaWtLNFBTeHhTSWluLXBWOXdWZVkyTXNrY3hEQWFRVE41bFdiWko1anE1QTRBMHBuY1VRREdhc2hDZmozTW9Pak1EeWxFZEJqOUFVcW1vbTNJeFZwam5tbGZz?oc=5) (businessnewssouthafrica.co.za)
 
-_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: every figure and direction matched the source data. Not investment advice._
+_AI analyst (openai/gpt-oss-120b via Groq), fact-checked by code: 4 line(s) removed (4 unsupported number(s), 0 wrong direction). Not investment advice._
+
+<details><summary>Lines removed by the fact-check</summary>
+
+- ~~Gold down 1.6% on the day, 1.3% week, 4.3% month, 14.8% YTD, 15.5% year~~ (says Gold fell on the day, but it moved +1.6%)
+- ~~Platinum down 3.7% on the day, up 0.2% week, down 8.5% month, 35.8% YTD, 32.5% year~~ (says Platinum fell on the day, but it moved +3.7%)
+- ~~Exporters earn more rand per dollar but higher oil prices and falling metal prices erode profitability for miners and commodity exporters~~ (says Brent crude rose on the day, but it moved -0.3%)
+- ~~Rand weaker, metals slide, JSE down as import costs rise~~ (says Gold fell on the day, but it moved +1.6%; says Platinum fell on the day, but it moved +3.7%; says Copper fell on the day, but it moved +4.5%)
+
+</details>
