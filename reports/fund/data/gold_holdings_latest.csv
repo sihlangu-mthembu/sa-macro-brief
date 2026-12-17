@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15409853448913877
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.049949682917718
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05034929171927227
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.15953974743527494
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26679441260952447
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.050091663246870435
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.031117335988480797
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09692281256241238
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14113651903130786
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.22754982005609856
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05048382082642415
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22661506694615152
 benchmark,STXPRO,Satrix Property,SA property,0.05,0.049862780059631163
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.22754982005609856
 benchmark,STX40,Satrix 40,SA equity,0.45,0.4454885121116946
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22661506694615152
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05048382082642415
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09692281256241239
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.05009166324687044
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.0311173359884808
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.1540985344891388
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05034929171927227
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14113651903130786
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26679441260952447
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.04994968291771801
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.15953974743527494

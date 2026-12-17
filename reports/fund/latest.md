@@ -1,15 +1,14 @@
 # Demo Balanced Fund (Reg 28): November 2026
 
-*Data to 2026-12-17 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261217T151150Z · code 6bf99ce*
+*Data to 2026-12-17 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261217T154950Z · code 79bd9ef*
 
-**Demo Balanced Fund outperformed its benchmark in November and year‑to‑date.**
+**Demo Balanced Fund outperformed its benchmark in November 2026.**
 
-- In November 2026 the fund returned 0.71% versus the benchmark’s 0.53%, delivering an active return of +0.18 percentage points.
-- Year to date the fund returned 1.70% against a benchmark decline of -0.16%, giving an active return of +1.86 percentage points.
-- In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13), SA equity added +0.08 percentage points (allocation -0.04, selection +0.13) and SA property added +0.09 percentage points through selection.
-- Commodities detracted -0.12 percentage points via allocation and offshore equity detracted -0.02 percentage points despite a +0.01 allocation effect, due to a -0.02 selection effect.
-- The 1‑year annualised tracking error is 3.25% and the maximum drawdown over the same period is -7.04%.
-- All Regulation 28 and mandate exposures are within limits, with the highest being offshore assets at 26.97% of the 27.0% maximum.
+- In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering an active return of +0.18 percentage points.
+- Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering an active return of +1.86 percentage points.
+- In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13) and SA equity added +0.08 percentage points (allocation -0.04, selection +0.13), while SA property contributed +0.09 percentage points through selection.
+- In November 2026 Commodities detracted -0.12 percentage points through allocation and Offshore equity detracted -0.02 percentage points (allocation +0.01, selection -0.02).
+- Tracking error (1 year, annualised) was 3.25% and maximum drawdown (1 year) was -7.04%; all Regulation 28 and mandate limits were within limits (PASS).
 
 | Period | Fund | Benchmark | Active |
 |---|---|---|---|
