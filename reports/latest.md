@@ -1,38 +1,35 @@
 # SA Macro & Markets Brief: Thursday 17 December 2026
 
-**Rand weaker as USD/ZAR rises, metals rally lifts JSE miners**
+**Rand weaker as USD/ZAR rises, metals up, Brent up**
 
 ### What moved
-- USD/ZAR rose 0.7% on the day, making the rand weakened 0.7%
-- Top 40 slipped 0.1% on the day as miners weighed on the index
-- Gold rose 1.5% on the day and platinum rose 4.4% on the day
-- Brent rose 0.9% on the day, supporting inflation expectations
+- USD/ZAR rose 0.2% on the day, making the rand weaker 0.2%.
+- JSE Top 40 fell 0.4% on the day, reflecting miner exposure to metal price moves.
+- Gold rose 2.3% on the day while Brent rose 1.6% on the day.
+- Gold down 3.7% this month and Brent down 6.0% this month, pressuring exporters.
 
 ### So what for business
-- Importers face higher costs as the rand weakens and oil prices climb
-- Exporters benefit from a stronger dollar, boosting rand earnings on commodity sales
-- Miners see improved margins from higher gold and platinum prices
-- Deal teams should factor currency risk and higher input costs in valuations
+- Importers will face higher costs as a weaker rand raises the price of imported inputs.
+- Deal teams should factor the weaker rand and volatile metal prices into valuation and financing assumptions.
 
 ### Watch
-- SARB policy stance as inflation data releases (Reuters)
-- Global metal price trends influencing miner profitability
-- US interest rates impacting USD/ZAR trajectory
+- SARB policy stance after recent research linking debt to investment (Reuters).
+- Metal price trends, especially gold and Brent, as they influence miner profitability (Finimize).
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.7477 R per $ | 17 Dec | +0.7% | +2.3% | +4.6% | +7.0% | +6.1% |
-| EUR/ZAR | 18.9737 R per € | 17 Dec | +0.1% | +0.4% | +1.7% | -2.6% | -3.6% |
-| GBP/ZAR | 22.5926 R per £ | 17 Dec | -0.1% | -0.2% | +1.0% | +1.2% | +0.5% |
-| JSE Top 40 (Satrix 40 ETF) | R100.21 (10,021c) | 17 Dec | -0.1% | -2.4% | -3.2% | -7.6% | -6.5% |
-| S&P 500 | 7,112 points | 17 Dec | +2.0% | +0.9% | -3.1% | +3.9% | +5.8% |
-| Emerging markets (MSCI EM ETF) | 56.80 $ | 17 Dec | +1.7% | -0.4% | -2.5% | +3.8% | +8.0% |
-| Gold | 3,693 $/oz | 17 Dec | +1.5% | -1.4% | -4.4% | -14.9% | -15.6% |
-| Platinum | 1,314 $/oz | 17 Dec | +4.4% | +0.8% | -7.9% | -35.4% | -32.0% |
-| Brent crude | 86.97 $/bbl | 17 Dec | +0.9% | -3.6% | -6.6% | +42.9% | +45.7% |
-| Copper | 5.44 $/lb | 17 Dec | +4.2% | -0.6% | -8.9% | -3.3% | +1.5% |
-| US 10-year Treasury yield | 4.98 % | 17 Dec | +0.08 pp | +0.05 pp | -0.13 pp | +0.81 pp | +0.83 pp |
+| USD/ZAR (up = weaker rand) | 17.6602 R per $ | 17 Dec | +0.2% | +1.8% | +4.1% | +6.5% | +5.5% |
+| EUR/ZAR | 18.9425 R per € | 17 Dec | -0.1% | +0.3% | +1.5% | -2.8% | -3.7% |
+| GBP/ZAR | 22.5934 R per £ | 17 Dec | -0.1% | -0.2% | +1.0% | +1.2% | +0.5% |
+| JSE Top 40 (Satrix 40 ETF) | R99.98 (9,998c) | 17 Dec | -0.4% | -2.6% | -3.4% | -7.8% | -6.7% |
+| S&P 500 | 7,197 points | 17 Dec | +3.2% | +2.1% | -2.0% | +5.1% | +7.1% |
+| Emerging markets (MSCI EM ETF) | 57.53 $ | 17 Dec | +3.0% | +0.9% | -1.3% | +5.2% | +9.4% |
+| Gold | 3,721 $/oz | 17 Dec | +2.3% | -0.7% | -3.7% | -14.3% | -14.9% |
+| Platinum | 1,317 $/oz | 17 Dec | +4.6% | +1.1% | -7.6% | -35.3% | -31.8% |
+| Brent crude | 87.52 $/bbl | 17 Dec | +1.6% | -2.9% | -6.0% | +43.8% | +46.6% |
+| Copper | 5.49 $/lb | 17 Dec | +5.1% | +0.3% | -8.1% | -2.5% | +2.4% |
+| US 10-year Treasury yield | 4.97 % | 17 Dec | +0.08 pp | +0.04 pp | -0.13 pp | +0.81 pp | +0.82 pp |
 
 ### SARB indicators
 | Indicator | Value | As of |
@@ -52,15 +49,21 @@
 | Nominal effective exchange rate | 95.5379 | 2026-12-17 |
 
 ### Headlines
-- [SARB research warns rising government debt is squeezing private investment](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbi1rWXNFN2ZmS3pabDNXdF9uU1NUSDVWc1ltbzBUMGdOUXNncjFnZ3NWMG1BVl9NYXlsVEEyM185eDc3eVR1eWNYSktWVE1nSFlUejVxeE1DN2RyR0tRcjk5UEhrTURZRm9HNTBkSjNIU0hQaGhWMFNOWV9NRzNJUDZXeGQzb09LZFVyYnl1cm4xZzN3LVFYZW0yZnFXcjRJcXdhSFIwNUZfT1VDQnN4ZmNhRjhXZmFC?oc=5) (IOL)
-- [South African rand steady near yearly low as markets assess producer inflation](https://news.google.com/rss/articles/CBMizgJBVV95cUxQeXlZckFTMzJVOU9JOGJSZkJxNi00bEUwR0lHWlJxbUZHc25lVUF4QjhhVF9FRTdVcHlYMzRLc2VuVGlZU1pTU1ZUdUhKRDNxUlBsZ1ptMG9CdXBDcU9LVVlrQ3BYRF9iN0pOaDZGLXFob2pHbHF5aUstb05SU1RCbDdtcWhMRFJDS1FZN2RBbGpDam9VaGd4eTFrel9rNHNWZm5fcXZfVm0yZFROZVJtMmNIVlV6Q1VaeWFNVGE0YVE1QnJPbUZYT2haZ3pvYlpoclBjWjVzYUdiZ2hIWjBXTXp1YWJQX1pOY1d5VmszQW1BSDc0M0VLOVBVSi1jdGpBVUhWOW52SFdoRHRHazVsYzRQSjZ2T2RDSDB4U0tJbVFvM2puc2xQN2FhSHNnM2VvSWJ3d09RZlN4SzZadUJjOUxMSDRKV1pTSGU5bDRn?oc=5) (www.marketscreener.com)
-- [South Africa’s Rand Stayed Near A Yearly Low On Softer Price Data](https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1pGQk5TclFIbG5yeDVtYzNxTG5RSGRmZ1hTOGtCVDF5WFNqYWNGVmpyUmFhZERGbUM2czc1MWlYeGVxT1B4SEpzeWxGSkc5cXBIbGJ3Smg3di10ZGtDQ1ZfQkxQX3dLY3hFdjZGazFJRFpBQUtEcjhPVVNReHg5Tmx1cGFCcnBpRkFnbjBKOHNja1NLNEYxSw?oc=5) (Finimize)
-- [A modern trade economy needs modern trade systems](https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFlzUVY1LUh1bUtlUXBGVWJwUTd2MDRZT0trdlk5ZDg1OV9lX0haZk9zb2hOSU9CMzNRZklTY0hJaGY1dG1pRWFpRkV5WnpYNW1LY0JvSC1hcGVRYm1iTUJ1S1BPS3MtaGtQeWlPOFRoOGw3eFVlWUxGb3EzcUhGOFlwaFVpcHpCYWNIWmJVdHJ3c21BSVAzaTFn?oc=5) (Bizcommunity)
-- [Judgment reserved in AfriForum’s case against Eskom and NERSA’s secret R54 billion settlement](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEl6WWxBa0lFV29UeTZmTURhV0ZOcDJmcW1GaHR2VVNWYl9rUmZmR2pwVVBrODdEWDJwRlFRT0FNSmUya0ttdWVsbkRtTzBwdFZBTV81QnZ2aVk2UDBjQm9USzNEbDZsUU8wZE15T2hyMmtVdzlZYWZZMzViNG5BUWVTc25UUGwwS0F6QUdLQmI5RVZDYWRNWUptRlQtaW1adDBZb2syYmJJOVIwcTREOF9wQVdQc3JsSDY2emhQQUxKc3hSa2xLLXUwUnM?oc=5) (AfriForum)
-- [Nersa fixed charges inquiry: tariff hikes miss real bills](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0EtU296VF9OTHdJN1BjdGRjOW1DWG1CMVlWUlUwLUt5ZFZfRVRJZkpjMFZKdThZSWxyYXhSOVdCV1A3N191TGNvc01Qc2dfR3EwdFRiVmRIWjBwTEZ2NmV3bkJ0elFONllSbnd6SnBaZEtfYXU2MGZSczBHUjFRRXh0cnpoblV6RGJuZm5xQWZtZ19sd053aU1ialdlWDFqdzRiNmdyNl9IQ2FqTkcxY3BLYkpsV0U4WGJHU2MxaWExTTBpY3c?oc=5) (businessnewssouthafrica.co.za)
-- [Private equity exits, JSE liquidity, and capital allocation](https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-now/private-equity-exits-jse-liquidity-and-capital-allocation/) (Moneyweb)
-- [South African stocks rebound hinges on precious-metals recovery](https://www.moneyweb.co.za/news/markets/south-african-stocks-rebound-hinges-on-precious-metals-recovery/) (Moneyweb)
-- [The Rand Show 2027: Expect the unexpected](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSV9MSHBmTW9zazlONGVVTXk0UTRiWjFJemVSZHVhZ0MwOGgxVTFROXNvUjRxbU13THpPTDE4aG9PT3dQVVgxZkRFN3RacVQ5Tm5mdDE4Z3hFT1F4el9IMFZjYkRpdjRQd0o0bkFSNXhwdkpEbW9CcGtNUmZTaTF0bzlodUxfVVV0MkZ5UFNn?oc=5) (Bizcommunity)
-- [The Rand Found Its Feet While Markets Waited On Inflation](https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVJZWWp4cjRqODBRWUJTX1JZTGlvNy1Uc0FubFlBV24tYV9iOGowNnl5OFBlSW1IZXpoVWVWZU1RZ25BbGZGbzdLSUZ4d0F3dm42T3ctcXMyT3NYU0Z6U0xjaldUb3JNUEJWUXFGbWlzWTFKUzM0dzFBNTljc1FqUGJYY1diUkNFT05JQXRkWQ?oc=5) (Finimize)
+- [The market moments that defined 2026 – and what comes next](https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/the-market-moments-that-defined-2026-and-what-comes-next/) (Moneyweb)
+- [South Africa's Nersa Clears 8.83% Eskom Tariff Hike for April 2027](https://news.google.com/rss/articles/CBMidkFVX3lxTE5zR3hvQjRpVFpVbGtJWXppNXQyLW5IUnV0VVVVWW9lS21leDhLdmpvbmFtekxMLWs2ei00VTJ3aUpod3N1cXNmTEtrVkpCc0dMY3RrZHF5UFB1ME4zLTROSE1aQUk0YmZuZGNyZklDZzh1UElXNlE?oc=5) (BigGo Finance)
+- [South Africa tour of Sri Lanka, 2027 schedule, live scores and results](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGZqb2lhcUhDdGJZMXkxbVNISWUyWWRPNERjbmtmYzdoZHVLLU5CZ1NyMzRYUWRaTWJCOTdTSU5ZS215WldUeExQblpVSE13YjVWeF80R0U2RGhKYzFlTkZzRTFOWmg0M0FPd2E2eGF0QXdOM2ZKa1BIZEd1OFpMQUNpMGpxelcwRWZtYXItSkplMlk?oc=5) (Cricbuzz)
+- [Disrupting the e-hailing market, one ride at a time](https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/disrupting-the-e-hailing-market-one-ride-at-a-time/) (Moneyweb)
+- [2026 market disruptions, investment insights, and festive consumer tips](https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/2026-market-disruptions-investment-insights-and-festive-consumer-tips/) (Moneyweb)
+- [Hoeveel baat private maatskappye by Transnet se probleme?](https://www.moneyweb.co.za/moneyweb-radio/rsg-geldsake/hoeveel-baat-private-maatskappye-by-transnet-se-probleme/) (Moneyweb)
+- [Eskom electricity price hikes for 2027 APPROVED: Here’s what you’ll pay](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFdoTEdGOUpzUGtLVFpJbnZtN18wdW9WNGhXWjVSY3JrMVVtS2JwMU9SXzlyWUhESXJQbU0yNWVqelV4T3dBRGpOendEYTQzMXJsc3AzdFdQNGFjVDE1M0g1cFNXMExGX2Q1YzM5ZW9FZU52Nk1zYzkxQm15WDBHQmMzR05QNDVEYWstMVBPbjR5cXBXZklsenFVcHkzeEhzUjlRdlkxZ2JHdw?oc=5) (The South African)
+- [Eskom is spending R4 billion less on diesel than it did a year ago](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklNc2htTmxHaWp6aXdHTFR1Z1pUX1hZSkRFMDJCbEVIVk1hZHlJQ3JBMHRqSEliSVRxTDV3WGFQUm1FTVRIbkYwVFJJdUUzNDBIaEJwb3d4RGcwMlhjd29GZ3hDSUVnU3Q3d2t0V3o3WnJsUVRaY0lKN09obWFxZldaU3dlUURSbjFtUzROUFNfaWxaUTQzazRuTXF4VFFYQ0dmNWN1N09vekk?oc=5) (Daily Investor)
+- [Here are South Africa’s official electricity price increases coming in 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzhTMFFlRWNTbHJsSWxaTEY4b0xSVTVhNDJLTjVhMFZudnQ2OWl2RGlaelNjX09pX2d6OTR6Vm5RTHQyZUNYRE4ySTdDYXhQSzl5ZEcwUnNueXRONl9NOFE0YTd5bUhYcWY1R1E1c2xGdjQ0M1c4RUdLbl9CWmVwNUp2Z2gzYlkxbUJOdGlsb080bmtUX0NVSXQ3ay1qMFVvLWhnNy1tcXVmWDV6Y2VWYW5JZ2J0c0VoWkstMUFwWU1tdw?oc=5) (MyBroadband)
+- [MTN and IHS extend $6.2 billion takeover deadline for a second time](https://news.google.com/rss/articles/CBMidkFVX3lxTE1MWlZzRXNxSUpEWTQ5ZzRHd2o1a2JjNTBGeTNQYTVnTERpd1pnczUxUzVPUE53dDlkZ084STJ3T1B3WG1DTFozaVpqcGt0ZU1aa2FzV1pYNmhFc2lnOEpKM3N6aTQyYVFheW44OFRzeWVrVGljaXc?oc=5) (Condia)
 
-_AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; canaries 4/4 caught. Not investment advice._
+_AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; second-layer check removed 1; canaries 5/5 caught. Not investment advice._
+
+<details><summary>Lines removed by the fact-check</summary>
+
+- ~~Exporters gain some currency head‐room, but falling metal prices erode earnings for mining firms.~~ (second layer: says Gold fell on the day, but it moved +2.3%; says Platinum fell on the day, but it moved +4.6%; says Copper fell on the day, but it moved +5.1%)
+
+</details>
