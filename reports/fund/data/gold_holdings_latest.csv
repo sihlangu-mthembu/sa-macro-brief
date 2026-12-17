@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.22421858873785508
-benchmark,STX40,Satrix 40,SA equity,0.45,0.4532605970762539
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.2223521963851797
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.050367390582792666
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.04980122721791873
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26211217416883525
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09804258053173513
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16241056962213193
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.04967294323317326
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14467189855211615
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.031052441156701447
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05038986239023208
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15167140947706287
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.049976120868011745
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.15701016863863157
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09507552233139059
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.1516665908703804
+benchmark,STX40,Satrix 40,SA equity,0.45,0.4403939672486854
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.0516393511251331
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.05100302533793983
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.2215732624329252
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.05148794251693129
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.25670645304649614
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.23729261444738747
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.028917068377746408
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.049737130533062265
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15610349466432447
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05139340842896612

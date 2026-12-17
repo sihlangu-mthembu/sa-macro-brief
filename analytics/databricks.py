@@ -31,18 +31,42 @@ VOLUME = f"/Volumes/{CATALOG}/{SCHEMA}/landing"
 H = {"Authorization": f"Bearer {TOKEN}"}
 
 
+class Unavailable(Exception):
+    """Databricks couldn't run the cross-check (access, quota, warehouse state). This is not a
+    data problem: the DuckDB report is still valid, so the run warns instead of failing.
+    A *disagreement* between the two engines is a data problem, and still fails."""
+
+
 def api(method, path, **kw):
     r = requests.request(method, HOST + path, headers={**H, **kw.pop("headers", {})}, timeout=120, **kw)
     if r.status_code >= 400:
-        raise SystemExit(f"Databricks {method} {path}: HTTP {r.status_code} {r.text[:300]}")
+        raise Unavailable(f"{method} {path}: HTTP {r.status_code} {r.text[:300]}")
     return r.json() if r.text else {}
 
 
-def warehouse_id() -> str:
+def warehouse_id(wait_s: int = 300) -> str:
+    """A running SQL warehouse: start a stopped one and wait for it, rather than sending
+    statements to a warehouse that can't take them."""
     whs = api("GET", "/api/2.0/sql/warehouses").get("warehouses", [])
-    if not whs:
-        raise SystemExit("No SQL warehouse in this workspace")
-    return (next((w for w in whs if w.get("state") == "RUNNING"), None) or whs[0])["id"]
+    usable = [w for w in whs if w.get("state") not in ("DELETED", "DELETING")]
+    print("SQL warehouses:", ", ".join(f"{w.get('name')} ({w.get('state')})" for w in whs) or "none")
+    if not usable:
+        raise Unavailable("no usable SQL warehouse in this workspace")
+    w = next((w for w in usable if w.get("state") == "RUNNING"), usable[0])
+    if w.get("state") != "RUNNING":
+        if w.get("state") in ("STOPPED", "STOPPING"):
+            api("POST", f"/api/2.0/sql/warehouses/{w['id']}/start")
+        t0 = time.time()
+        while time.time() - t0 < wait_s:
+            state = api("GET", f"/api/2.0/sql/warehouses/{w['id']}").get("state")
+            if state == "RUNNING":
+                break
+            if state in ("DELETED", "DELETING"):
+                raise Unavailable(f"warehouse {w.get('name')} is {state}")
+            time.sleep(10)
+        else:
+            raise Unavailable(f"warehouse {w.get('name')} did not start within {wait_s}s (state {state})")
+    return w["id"]
 
 
 class DatabricksSQL:
@@ -130,5 +154,19 @@ def main():
         raise SystemExit("DuckDB and Databricks disagree")
 
 
+def run() -> int:
+    try:
+        main()
+    except Unavailable as e:
+        msg = (f"Databricks cross-check skipped: {e}. The DuckDB report is unaffected. Check the workspace: "
+               "trial or Free Edition usage limit, a stopped or deleted SQL warehouse, or an expired token.")
+        print(f"::warning::{msg}")
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+                f.write(f"\n> **Warning:** {msg}\n")
+        return 0
+    return 0
+
+
 if __name__ == "__main__":
-    main()
+    raise SystemExit(run())

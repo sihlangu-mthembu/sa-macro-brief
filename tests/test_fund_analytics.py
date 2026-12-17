@@ -324,3 +324,23 @@ def test_commentary_period_and_words():
     assert commentary.check_sentence("The fund returned 9.39% year to date.", facts) is None
     assert "ytd figure" in commentary.check_sentence("The fund returned 9.39% this month.", facts)
     assert "words" in commentary.check_sentence("The fund returned about nine percent this year.", facts)
+
+
+def test_databricks_unavailable_warns_but_disagreement_fails(monkeypatch, capsys):
+    """An unreachable or out-of-quota workspace must not block the report; engines disagreeing must."""
+    import pytest
+    from analytics import databricks
+
+    class R:
+        status_code, text = 400, '{"error_code":"BAD_REQUEST"}'
+    monkeypatch.setattr(databricks, "HOST", "https://example.invalid")
+    monkeypatch.setattr(databricks, "TOKEN", "x")
+    monkeypatch.setattr(databricks.requests, "request", lambda *a, **k: R())
+    assert databricks.run() == 0
+    assert "cross-check skipped" in capsys.readouterr().out
+
+    def disagree():
+        raise SystemExit("DuckDB and Databricks disagree")
+    monkeypatch.setattr(databricks, "main", disagree)
+    with pytest.raises(SystemExit):
+        databricks.run()
