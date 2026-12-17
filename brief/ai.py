@@ -10,7 +10,7 @@ import time
 
 import requests
 
-from . import config
+from . import config, tags
 from .analyse import fmt_change, fmt_value
 from .factcheck import fact_check as verify
 
@@ -99,6 +99,137 @@ PROVIDERS = [
 
 
 def write_brief(snap, sarb, news, errors: list[str]) -> dict:
+    """Tags first (the model never types a number); the older write-then-fact-check
+    path is kept as a fallback, and then the rule-based brief."""
+    if os.environ.get("BRIEF_MODE", "tags") == "tags":
+        try:
+            data = write_brief_tagged(snap, sarb, news, errors)
+            if data:
+                return data
+        except Exception as e:  # never lose the morning brief to the new path
+            errors.append(f"AI tags mode: {type(e).__name__}: {str(e)[:160]}; used the fact-check path")
+    return write_brief_checked(snap, sarb, news, errors)
+
+
+SYSTEM_TAGS = SYSTEM.replace(
+    "Rules: use ONLY the numbers and headlines provided and copy numbers exactly as given. ",
+    "Rules: NEVER type a number. Every figure is written as a {{tag}} from the FACTS list and code fills it in. "
+    "Put each tag right next to the indicator it belongs to, with the direction word and period the FACTS list "
+    "gives for it (e.g. 'Brent fell {{brent.1d}} on the day'). Write about the rand only with rand.* tags "
+    "('the rand strengthened {{rand.1m}} this month'). Names such as Top 40 and S&P 500 are fine. "
+)
+
+
+def _provider():
+    return next(((k, url, model, label) for k, url, model, label in PROVIDERS if os.environ.get(k)), None)
+
+
+def _ask(provider, messages) -> dict:
+    """One model call with the retries the free APIs need. Returns parsed JSON or raises."""
+    key, url, model, label = provider
+    model = os.environ.get("AI_MODEL") or model
+    body = {"model": model, "temperature": 0.1, "max_tokens": 4000,
+            "response_format": {"type": "json_object"}, "messages": messages}
+    if label == "Groq" and "gpt-oss" in model:
+        body["reasoning_effort"] = "low"
+    headers = {"Authorization": f"Bearer {os.environ[key]}", "Content-Type": "application/json"}
+    last = None
+    for i, b in enumerate([body, body, {k: v for k, v in body.items() if k != "response_format"}]):
+        if i:
+            time.sleep(4 * i)
+        try:
+            r = requests.post(url, json=b, headers=headers, timeout=90)
+            if r.status_code != 200:
+                last = f"HTTP {r.status_code}: {r.text[:160]}"
+                continue
+            choice = r.json()["choices"][0]
+            if choice.get("finish_reason") == "length":
+                last = "reply cut off at the token limit"
+                continue
+            content = re.sub(r"^```(?:json)?|```$", "", (choice["message"].get("content") or "").strip()).strip()
+            return _parse(content)
+        except Exception as e:
+            last = f"{type(e).__name__}: {e}"[:200]
+    raise RuntimeError(last or "no reply")
+
+
+def _check_all(data: dict, facts) -> dict[str, list[str]]:
+    problems = {}
+    for field in ("what_moved", "so_what", "watch"):
+        for line in data.get(field, []):
+            p = tags.check_line(str(line), facts)
+            if p:
+                problems[str(line)] = p
+    head = str(data.get("headline", ""))
+    if head and tags.check_line(head, facts):
+        problems[head] = tags.check_line(head, facts)
+    return problems
+
+
+def write_brief_tagged(snap, sarb, news, errors: list[str]) -> dict | None:
+    provider = _provider()
+    if not provider:
+        return None
+    facts = tags.build_facts(snap, sarb)
+    headlines = "\n".join(f"[{i}] {n['title']} ({n['source']})" for i, n in enumerate(news))
+    user = (SA_CONTEXT + "\n\nFACTS (use these tags for every figure; never type a number):\n"
+            + tags.facts_for_prompt(facts) + "\n\nHEADLINES (last 36 hours):\n" + headlines + "\n\n" + SCHEMA)
+    messages = [{"role": "system", "content": SYSTEM_TAGS}, {"role": "user", "content": user}]
+    data = _ask(provider, messages)
+    problems = _check_all(data, facts)
+    retried = False
+    if problems:                      # one chance to fix, with the exact reasons
+        retried = True
+        feedback = "\n".join(f"- {line!r}: {'; '.join(p)}" for line, p in problems.items())
+        messages += [{"role": "assistant", "content": json.dumps(data)},
+                     {"role": "user", "content": "These lines failed the checks. Fix them and return the whole "
+                                                 "JSON again:\n" + feedback}]
+        try:
+            data = _ask(provider, messages)
+        except Exception as e:
+            errors.append(f"AI tags retry: {e}")
+        problems = _check_all(data, facts)
+
+    report = []
+    for field in ("what_moved", "so_what", "watch"):
+        keep = []
+        for line in data.get(field, []):
+            line = str(line)
+            if line in problems:
+                report.append({"field": field, "text": line, "reason": "; ".join(problems[line])})
+            else:
+                keep.append(line)
+        data[field] = keep
+    canaries = tags.run_canaries([l for f in ("what_moved", "so_what", "watch") for l in data[f]], facts)
+    for field in ("what_moved", "so_what", "watch"):
+        data[field] = [tags.fill(l, facts) for l in data[field]]
+    head = str(data.get("headline", ""))
+    if not head or head in problems:
+        if head:
+            report.append({"field": "headline", "text": head, "reason": "; ".join(problems[head])})
+        data["headline"] = data["what_moved"][0] if data["what_moved"] else ""
+    else:
+        data["headline"] = tags.fill(head, facts)
+    if not data["headline"] or not data["what_moved"]:
+        errors.append("AI tags mode: nothing passed the checks; used the fact-check path")
+        return None
+
+    second = verify(data, snap, sarb, [n["title"] for n in news])    # the old checker, as a second layer
+    data["fact_check"] = report + [dict(r, reason="second layer: " + r["reason"]) for r in second]
+    caught = sum(c["caught"] for c in canaries)
+    model = os.environ.get("AI_MODEL") or provider[2]
+    data["tags"] = {"retried": retried, "dropped": len(report), "second_layer_removed": len(second),
+                    "canaries": canaries}
+    data["engine"] = (f"AI analyst ({model} via {provider[3]}) writing with tags: every number filled by code"
+                      + (f"; {len(report)} line(s) dropped" if report else "")
+                      + (f"; second-layer check removed {len(second)}" if second else "")
+                      + (f"; canaries {caught}/{len(canaries)} caught" if canaries else ""))
+    if canaries and caught < len(canaries):
+        errors.append(f"Tag checks missed {len(canaries) - caught} planted error(s): check brief/tags.py")
+    return data
+
+
+def write_brief_checked(snap, sarb, news, errors: list[str]) -> dict:
     provider = next(((k, url, model, label) for k, url, model, label in PROVIDERS if os.environ.get(k)), None)
     if not provider:
         errors.append("AI: no GROQ_API_KEY or GEMINI_API_KEY secret set, used rule-based brief")

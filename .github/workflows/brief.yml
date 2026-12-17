@@ -29,8 +29,11 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Fact-check regression tests
-        run: python tests/test_factcheck.py
+      - name: Fact-check and tag tests
+        run: |
+          pip install pytest
+          python tests/test_factcheck.py
+          python -m pytest -q tests/test_tags.py
 
       - name: Build the brief
         env:

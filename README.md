@@ -98,9 +98,11 @@ Every weekday 06:15 SAST (GitHub Actions cron)
 Clean & compute ── drops bad price ticks; 1D / 1W / 1M / YTD / 1Y changes
    │
    ▼
-AI analyst ── headline, what moved, so-what for business, what to watch (JSON, facts only)
-   │            ├─ code fact-check: drops any line quoting a number not in the data
-   │            └─ rule-based fallback if the AI is unavailable
+AI analyst ── headline, what moved, so-what for business, what to watch (JSON)
+   │            ├─ writes {{tags}}, never numbers: code checks each line, then fills the figures
+   │            ├─ canaries: planted errors every run prove the checks still catch them
+   │            ├─ the claim-level fact-check runs again on the filled text as a second layer
+   │            └─ fallbacks: the older write-then-fact-check path, then a rule-based brief
    ▼
 Excel workbook ── committed to reports/, history appended to data/history.csv
                   (optional: emailed with the .xlsx attached)
@@ -124,7 +126,9 @@ Built like an analyst's model: blue = source data, black = formulas, green = cro
 
 ## Design decisions
 - **Rules and code do the maths, AI does the words.** The AI only sees numbers the code has already computed, plus a short brief on how SA's economy works (net oil importer, metals exporter, what a weaker rand means). If it fails, a rule-based brief still goes out.
-- **The AI is fact-checked by code, claim by claim** ([`brief/factcheck.py`](brief/factcheck.py)):
+- **The AI never types a number** ([`brief/tags.py`](brief/tags.py)). It writes "Brent fell {{brent.1d}} on the day" and "the rand strengthened {{rand.1m}} this month"; code fills in the figures. Before filling, each line must pass: every tag exists; no number typed outside a tag; each tag sits next to its own indicator; the period words match the tag ("this month" with `.1m`); the direction word matches the data; and the rand is written with its own `rand.*` tags, so "stronger" and "weaker" can't be inverted. A failing line goes back to the model once with the reasons, then is dropped and listed. Each run plants four errors (a typed number, an unknown tag, a swapped direction, a swapped period) in a passing line and records whether all four were caught.
+  - *Why:* when the model typed its own numbers, the fact-check removed **21 lines over 26 AI runs** (20 Nov to 17 Dec 2026), most of them the rand's direction inverted. Tags stop those errors being written in the first place, instead of catching them afterwards.
+- **The claim-level fact-check still runs, as a second layer** ([`brief/factcheck.py`](brief/factcheck.py)):
   - *Numbers are tied to their indicator.* "Gold up 2.3%" fails if 2.3% was Brent's move. A figure with no indicator must come from the SARB data or a headline the AI was given.
   - *Directions are checked.* "Oil rebounds" or "rand slips" fails if that indicator moved the other way over the period the sentence names ("today", "this month", "YTD"; "today" if none).
   - *News claims must be attributed.* "Reuters reports the rand slipped" passes only if a headline actually says so.
@@ -153,7 +157,8 @@ Everything lives in [`brief/config.py`](brief/config.py): the tickers, news quer
 | `brief/fetch.py` | Data collection with retries and bad-tick cleaning |
 | `brief/analyse.py` | Snapshot, change maths, history |
 | `brief/ai.py` | AI analyst prompt, provider choice, rule-based fallback |
-| `brief/factcheck.py` | Claim-level fact-check: numbers tied to indicators, direction vs. data, attribution |
+| `brief/tags.py` | Tags: facts table, line checks (tags, typed numbers, indicator, period, direction, rand mirror), filling, canaries |
+| `brief/factcheck.py` | Claim-level fact-check: numbers tied to indicators, direction vs. data, attribution (second layer) |
 | `tests/test_factcheck.py` | Regression tests built from the real 3 Dec 2026 brief (run before every brief) |
 | `brief/excel.py` | Workbook builder (openpyxl) |
 | `brief/main.py` | Orchestration, Markdown brief, optional email |
