@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.15701016863863154
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09507552233139058
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.15166659087038034
-benchmark,STX40,Satrix 40,SA equity,0.45,0.4403939672486853
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.051639351125133084
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.051003025337939815
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22157326243292513
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.05148794251693128
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.2567064530464961
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.23729261444738742
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.0289170683777464
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04973713053306226
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15610349466432444
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05139340842896611
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04997688312320335
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.030691580208685804
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04997199271649512
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16107076052854064
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26843884230656107
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.04972435609012758
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09703993513991319
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.13967933389252712
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15340631599394622
+benchmark,STX40,Satrix 40,SA equity,0.45,0.44601542958294393
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.05014631194175989
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22575869867340617
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.04994930970818588
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.2281302500937042

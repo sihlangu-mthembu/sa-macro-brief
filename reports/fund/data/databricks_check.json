@@ -16,7 +16,7 @@
    "rows_duckdb": 2,
    "rows_databricks": 2,
    "rows_matched": 2,
-   "max_abs_difference": 2.4424906541753444e-15,
+   "max_abs_difference": 5.551115123125783e-16,
    "status": "PASS"
   },
   {
@@ -24,7 +24,7 @@
    "rows_duckdb": 144,
    "rows_databricks": 144,
    "rows_matched": 144,
-   "max_abs_difference": 8.673617379884035e-19,
+   "max_abs_difference": 3.0357660829594124e-18,
    "status": "PASS"
   },
   {
@@ -70,5 +70,5 @@
    "status": "WARN"
   }
  ],
- "run_at": "2026-12-17T15:51:56Z"
+ "run_at": "2026-12-18T10:47:39Z"
 }
