@@ -1,36 +1,45 @@
 {
-  "run": "2026-12-17T23:30:41+02:00",
+  "run": "2026-12-18T12:35:51+02:00",
   "brief": {
-    "headline": "Rand weaker as USD/ZAR rises, metals up, Brent up",
+    "headline": "Rand weaker as oil moves and electricity tariffs rise, pressuring businesses",
     "what_moved": [
-      "USD/ZAR rose 0.2% on the day, making the rand weaker 0.2%.",
-      "JSE Top 40 fell 0.4% on the day, reflecting miner exposure to metal price moves.",
-      "Gold rose 2.3% on the day while Brent rose 1.6% on the day.",
-      "Gold down 3.7% this month and Brent down 6.0% this month, pressuring exporters."
+      "USD/ZAR rose 0.1% on the day, making the rand weaker 0.1%",
+      "Brent fell 2.7% on the day, yet oil\u2010price concerns linger",
+      "JSE Top 40 climbed 0.2% on the day, led by mining stocks"
     ],
     "so_what": [
-      "Importers will face higher costs as a weaker rand raises the price of imported inputs.",
-      "Deal teams should factor the weaker rand and volatile metal prices into valuation and financing assumptions."
+      "Importers face higher costs as a weaker rand raises import prices",
+      "Exporters benefit from a stronger dollar\u2010denominated revenue stream",
+      "Miners see share\u2010price support from the Top 40 rise",
+      "Deal teams should factor higher electricity costs into transaction models"
     ],
     "watch": [
-      "SARB policy stance after recent research linking debt to investment (Reuters).",
-      "Metal price trends, especially gold and Brent, as they influence miner profitability (Finimize)."
+      "Further oil price swings could amplify rand volatility (Reuters)",
+      "Implementation of the new electricity tariffs may pressure consumer demand"
     ],
     "headline_refs": [
-      12,
-      20
+      8,
+      9,
+      0,
+      2,
+      3,
+      10,
+      11,
+      18,
+      20,
+      21
     ],
     "fact_check": [
       {
-        "field": "so_what",
-        "text": "Exporters gain some currency head\u2010room, but falling metal prices erode earnings for mining firms.",
-        "reason": "second layer: says Gold fell on the day, but it moved +2.3%; says Platinum fell on the day, but it moved +4.6%; says Copper fell on the day, but it moved +5.1%"
+        "field": "what_moved",
+        "text": "Eskom electricity tariffs approved for 2027\u201128 (headline)",
+        "reason": "a number was typed instead of using a tag"
       }
     ],
     "tags": {
       "retried": true,
-      "dropped": 0,
-      "second_layer_removed": 1,
+      "dropped": 1,
+      "second_layer_removed": 0,
       "canaries": [
         {
           "kind": "typed number",
@@ -54,83 +63,238 @@
         }
       ]
     },
-    "engine": "AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; second-layer check removed 1; canaries 5/5 caught"
+    "engine": "AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; 1 line(s) dropped; canaries 5/5 caught"
   },
   "errors": [],
   "headlines_sent_to_ai": [
     {
       "index": 0,
-      "title": "The market moments that defined 2026 \u2013 and what comes next",
-      "source": "Moneyweb",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/the-market-moments-that-defined-2026-and-what-comes-next/",
-      "published": "2026-12-17T21:48:56+02:00",
-      "tags": [
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 1,
-      "title": "South Africa's Nersa Clears 8.83% Eskom Tariff Hike for April 2027",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zR3hvQjRpVFpVbGtJWXppNXQyLW5IUnV0VVVVWW9lS21leDhLdmpvbmFtekxMLWs2ei00VTJ3aUpod3N1cXNmTEtrVkpCc0dMY3RrZHF5UFB1ME4zLTROSE1aQUk0YmZuZGNyZklDZzh1UElXNlE?oc=5",
-      "published": "2026-12-17T21:39:37+02:00",
+      "title": "Eskom gets approval to raise electricity tariffs for 2027 and 2028",
+      "source": "Businessfront",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHdFekVVeFk5NDhBeFZMYk5zMmVZSWlTcU5QdXZLdGkxQmNZV0tRY2JwQUJPVjdUYkFPVjkwcGx5eVBLVW5hdzhfUm5qQmduNjBoS3NrN1FXLVJTbVVncjM5TlhpdmNUZ0xUNllHZ2hFdjdqcHRjcGxWTE53bWFYcDVMQl9TSGVhZ01n?oc=5",
+      "published": "2026-12-18T11:53:05+02:00",
       "tags": [
         "Energy & logistics",
         "Trade & global"
       ]
     },
     {
-      "index": 2,
-      "title": "South Africa tour of Sri Lanka, 2027 schedule, live scores and results",
-      "source": "Cricbuzz",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGZqb2lhcUhDdGJZMXkxbVNISWUyWWRPNERjbmtmYzdoZHVLLU5CZ1NyMzRYUWRaTWJCOTdTSU5ZS215WldUeExQblpVSE13YjVWeF80R0U2RGhKYzFlTkZzRTFOWmg0M0FPd2E2eGF0QXdOM2ZKa1BIZEd1OFpMQUNpMGpxelcwRWZtYXItSkplMlk?oc=5",
-      "published": "2026-12-17T20:23:54+02:00",
-      "tags": [
-        "Deals & companies"
-      ]
-    },
-    {
-      "index": 3,
-      "title": "Disrupting the e-hailing market, one ride at a time",
-      "source": "Moneyweb",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/disrupting-the-e-hailing-market-one-ride-at-a-time/",
-      "published": "2026-12-17T19:50:01+02:00",
-      "tags": [
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 4,
-      "title": "2026 market disruptions, investment insights, and festive consumer tips",
-      "source": "Moneyweb",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/2026-market-disruptions-investment-insights-and-festive-consumer-tips/",
-      "published": "2026-12-17T19:30:48+02:00",
-      "tags": [
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 5,
-      "title": "Hoeveel baat private maatskappye by Transnet se probleme?",
-      "source": "Moneyweb",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/rsg-geldsake/hoeveel-baat-private-maatskappye-by-transnet-se-probleme/",
-      "published": "2026-12-17T19:30:05+02:00",
+      "index": 1,
+      "title": "Bad turn for petrol prices in South Africa",
+      "source": "BusinessTech",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR2FaUkJnaVlhREgzWHM3ZWhzd0RqYWd6SWVtcmxxT0ZhczZXMExzR0xYOGxIOS1EYWp5M0hxU3R5MVV2c0llMHB4bTE2dkRGTWw3ZTEySjlOSko4RGk3VE5jWGRWYUx6NHA4M3llY292WWJvcVRiM3RfVTk4OUtvMFlOLXBFdHNPalFQZ19vTWxUSnVGSDJwMw?oc=5",
+      "published": "2026-12-18T11:01:48+02:00",
       "tags": [
         "Energy & logistics"
       ]
     },
     {
+      "index": 2,
+      "title": "NERSA approves Eskom electricity tariff hikes of up to 8.84% in 2027",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaG9OWVdlZFZoUEduNkZpYjV6Si1CVmwxQUpmdWtteWtzTzAzRkR1eGtzcjlLcXk2XzlCNjNmLW5ab1NpVTJBV2V5SGl4LVRvMjdlRFk5U1l3NmlHYzJmc2t4QlI5elpXd2JESlNMZklYaVRpSUxFN0RKREU4TGgyU2JwRlhuZnMtZTRaTkhaS3BTZ2dWQ3NiWENTc19qTjhiNlhKQzZodUIyWE5pVXBN?oc=5",
+      "published": "2026-12-18T10:09:01+02:00",
+      "tags": [
+        "Energy & logistics",
+        "Trade & global"
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Eskom hits South Africans with another massive electricity price hike for 2027",
+      "source": "BusinessTech",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUkJ1bWt0NXRWOGR6b1Q5UFBZVGJMcDEwZ182ZHFTa0RYUmRJdUZ2RXRxOUpMYjUwMWZkbERNejBqUk1XY2dGRk1EMDJqTEE5Ti1NUFBxbWduSVJXZWVPSVhLd1Q0TFQzWnc2QmxfQmw5ZUs0YjA3Qko2TkU4SHZ4WHpfdmxVY2dOLWJ1bVAyZjZ0WmVXWmhmMW1mbXVLRzQwOXZLcWl2N3E1WHlNdEpoZm5uZHN3WHlKdVF0LS11M2ZCdFk?oc=5",
+      "published": "2026-12-18T10:06:46+02:00",
+      "tags": [
+        "Energy & logistics"
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Anglo faces fine, legal fallout over mine pollution in Chile",
+      "source": "Moneyweb",
+      "link": "https://www.moneyweb.co.za/news/companies-and-deals/anglo-faces-fine-legal-fallout-over-mine-pollution-in-chile/",
+      "published": "2026-12-18T09:49:48+02:00",
+      "tags": [
+        "Mining & commodities"
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Bitcoin\u2019s world of peril deepens as safe bonds offer nearly 5%",
+      "source": "Moneyweb",
+      "link": "https://www.moneyweb.co.za/news-fast-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/",
+      "published": "2026-12-18T09:48:17+02:00",
+      "tags": [
+        "Rand & markets"
+      ]
+    },
+    {
       "index": 6,
-      "title": "Eskom electricity price hikes for 2027 APPROVED: Here\u2019s what you\u2019ll pay",
-      "source": "The South African",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFdoTEdGOUpzUGtLVFpJbnZtN18wdW9WNGhXWjVSY3JrMVVtS2JwMU9SXzlyWUhESXJQbU0yNWVqelV4T3dBRGpOendEYTQzMXJsc3AzdFdQNGFjVDE1M0g1cFNXMExGX2Q1YzM5ZW9FZU52Nk1zYzkxQm15WDBHQmMzR05QNDVEYWstMVBPbjR5cXBXZklsenFVcHkzeEhzUjlRdlkxZ2JHdw?oc=5",
-      "published": "2026-12-17T17:30:41+02:00",
+      "title": "Eskom chairman gets another job",
+      "source": "Daily Investor",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MLXM0TWJTbUZzSzhzYUROYjBZaDBiczhCTE5qR0F6LWFya0NCVHFEUnRhNldLdnY5RVVLMXpiaXFaNHpJcWxSSmZESTYwdUxyeVVaNVRhcWYwNFZSanBsVDBzZk1RUUNtQlIxel9OdUJNRWRwWmIwc3g4QlFSY2s?oc=5",
+      "published": "2026-12-18T09:43:39+02:00",
       "tags": [
         "Energy & logistics"
       ]
     },
     {
       "index": 7,
+      "title": "Eskom data centre demand: surplus, sales fall, 2035 outlook",
+      "source": "businessnewssouthafrica.co.za",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRU5ZNGVvN2p4ZDEwS3B4NmltYi1wT1V3UEFpY09jQ2YzMzhrS2tXenUzWjlIa2tLSTV6VU9zbWE2U0JkNWJRQWxIX2FvZENReG5ZbnlqR3VRWU8tMEZZUXZJbmNydGRqMEtkby1PU1ZLSnBjdEdyb2xMRjVMMlBrV0doeGRZX2lYSE9IRGVHZkxwWllRZUl3S3dadkt2SVVFSUFzd25OTE9YTHJfRU5uRnZRUjhaUQ?oc=5",
+      "published": "2026-12-18T09:30:00+02:00",
+      "tags": [
+        "Energy & logistics"
+      ]
+    },
+    {
+      "index": 8,
+      "title": "South African rand under pressure as oil gains, year-end caution looms",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZFZJVHo2c2JhMzQyc2hCT3J6cVlaYzh3Q21fQTNEODY5VjdjMy1pTTBzeEhyWWlkdzd6dmhCdFdZQ0pQWnVIelJJTy0tS0Z5WVZBMXFJRVg0MjRNSmxvdUtZRmRFZFRVZ05pQnRsT1NDZVJ4ckIxMUhYcTB2SW44dG84ZTl0MVBxSmc3RDlRVEQ4RmJvUjVVMUh0NlpoTU4wQm5EZjFzM2twaDZpMEs3ZHFXejJlUQ?oc=5",
+      "published": "2026-12-18T09:12:38+02:00",
+      "tags": [
+        "Rand & markets"
+      ]
+    },
+    {
+      "index": 9,
+      "title": "South Africa\u2019s Rand Slips As Oil Rises And Liquidity Thins",
+      "source": "Finimize",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHIxMzBmU1dxNmdXVWZUQ2pILW0tZnNOckxZLVFZS2p6emtnOWctd2RqX0Y3SGUzZXEyV1VWLWVPZ2w4bGQybmxtYzkwZ18teGpMUXpiMFRwbXhwcTltMU9kcUtMWkktbTN1cjZGc2RNaEpTYlJnTXk3MmVWalZRZU9UMFh6YTFNTkltYzBVQQ?oc=5",
+      "published": "2026-12-18T09:02:27+02:00",
+      "tags": [
+        "Rand & markets"
+      ]
+    },
+    {
+      "index": 10,
+      "title": "Eskom gets nearly 9% hike, expert warns more pressure on consumers",
+      "source": "ECR",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2trUTYyR2dVeGlicE9XcHFrRy1XTFhwUUVfMXRhVlJlRVB4OHoxbU5USFZHeHhUNldYRG5yVDVWVEJ4Y2ZiU2dBbHJ4bzhUcld5VVlzaVJxWVZ1cHZvMDctdEdzelBYaDVHV1JKOW5aSjdVWG5ETkttZXAzcUt5UHd4clhnUzNKaHE1Vw?oc=5",
+      "published": "2026-12-18T08:52:00+02:00",
+      "tags": [
+        "Energy & logistics"
+      ]
+    },
+    {
+      "index": 11,
+      "title": "NERSA approves huge Eskom electricity price increases",
+      "source": "Daily Investor",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk1QdDB4QWpvVFo3SEZYdjAzVWRsUmszM0tCX0lKQjlzMi11QVVINjd5ejVwazVMMFYzWlR4clVMRm0zOWxZUElveUt2WTU1bG45VmVqSWt4Mzg3eEdpel9JTVFoMHEyOGhuMnhtbDVmd1l2ZUMzU1kzNkFSUDNaRUhSYWc0aHFxYTgtSkFxNGVvRWRT?oc=5",
+      "published": "2026-12-18T08:31:02+02:00",
+      "tags": [
+        "Energy & logistics"
+      ]
+    },
+    {
+      "index": 12,
+      "title": "ICC World Test Championship Final 2025 schedule, live scores and results",
+      "source": "Cricbuzz",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOTVFRXNLbmxqX3BocmFzN1NXbm1KVEhGVDkwMUtQeWctdXlFN3NxZFRxTU0yYkkwRzVub3JLclMyVHh6YVdsMlVUbG5vazRRazJCU1hQNUFJN25yaC1sZDlBUnBwSGJzWFRzRmJVT0tjU05qdFlyVVNVemtKVXF2blNPeUJWQzJFaTRMYm5fWFFxdV9kc2c?oc=5",
+      "published": "2026-12-18T06:02:45+02:00",
+      "tags": [
+        "Deals & companies"
+      ]
+    },
+    {
+      "index": 13,
+      "title": "The rand once bought $1.40 and now buys about 6 cents",
+      "source": "IOL",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUpRMW5Ia0NseVFBeEtOR0V3bUQ3YUJPUGhteWdkUmowX1JpdkEtZ2tsTnNtTi11aG43aTNQakNjVV9wbFB6a0oyVFNFelN5M1c3cW5FS2hNc2UtUEd0WGk3ODFCT3R6RUNUZ0tMWk1ZeENiMXp3dEp6dUExalhtV3pkMmkxcnZseW9QUHotdFhCN2kxZHJfQ21rY3NQSm8?oc=5",
+      "published": "2026-12-18T05:50:00+02:00",
+      "tags": [
+        "Rand & markets"
+      ]
+    },
+    {
+      "index": 14,
+      "title": "SA economy grows 0.4% in third quarter as mining slump persists",
+      "source": "Windhoek Observer",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEdreE5pTlp5UkVjXzFjXzVMd29UOGdfYlhadUNLVVd2eGRhenpzVEhMOEJISDZEY1EzdmJYWXpkQjRZNFVXX3VUbm1OUi1qaWl6dHNuUXl6WW1HTDFWN2JaYlBhUUg5aVdBTndyZFk1QU5raEp1dE5INXhQNVpaeWkyQmZUSXhHVmo2U1g0cWNMMm8?oc=5",
+      "published": "2026-12-18T04:55:40+02:00",
+      "tags": [
+        "Mining & commodities"
+      ]
+    },
+    {
+      "index": 15,
+      "title": "Municipal electricity cross-subsidies are \u2018killing industry\u2019",
+      "source": "Moneyweb",
+      "link": "https://www.moneyweb.co.za/news/south-africa/municipal-electricity-cross-subsidies-are-killing-industry/",
+      "published": "2026-12-18T04:04:32+02:00",
+      "tags": [
+        "Energy & logistics"
+      ]
+    },
+    {
+      "index": 16,
+      "title": "Transnet lifts \u2018force majeure\u2019 at ports and opens up new opportunities for the private sector",
+      "source": "Moneyweb",
+      "link": "https://www.moneyweb.co.za/news/economy/transnet-lifts-force-majeure-at-ports-and-opens-up-new-opportunities-for-the-private-sector/",
+      "published": "2026-12-18T04:02:14+02:00",
+      "tags": [
+        "Energy & logistics"
+      ]
+    },
+    {
+      "index": 17,
+      "title": "City's rail takeover faces being derailed",
+      "source": "Daily Voice",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1p6M0lfNnY2SVR6UjB5RU9vTVh1U1VKT0Z5U09KalU1bXhSZVRYd1RlYll2c0F4ZkR2V0NwMGlZMUdnWEg0RXVIYmpTMWVJRnVSam5qOExpNWswNFhwaDdQXzExeUk1RFRDRUx2cmdvb0x5bHNoYUVZRmg0djEzR3doWjRkVjJHYlE?oc=5",
+      "published": "2026-12-18T03:14:23+02:00",
+      "tags": [
+        "Energy & logistics",
+        "Deals & companies"
+      ]
+    },
+    {
+      "index": 18,
+      "title": "NERSA approves 8.83% Eskom tariff increase for direct customers in 2027/28",
+      "source": "Green Building Africa",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlVabmRLYWNiTlJMZ0tNeHE2M0FFaG5pYk5aMHA2SENMSnNwQk13dFFqdkI2WE9waE0wcWFwREhBaGtQQ1VwSVcwRVpEWXpMaDY5bjJrVEhIdHNVLVR4d0ltdDRMYmRwbTlIcVg2OXBuZkwzTHdrNGg0V2hqdzNudl9KOTBybnJjNEZ4bWZYTGpyUWJpZDVJdG8yX3ZFSHFhc0pVNGUtQVpPUnVnYzRBQ3hB?oc=5",
+      "published": "2026-12-18T02:23:23+02:00",
+      "tags": [
+        "Energy & logistics",
+        "Trade & global"
+      ]
+    },
+    {
+      "index": 19,
+      "title": "MTN Group\u2019s IHS Towers acquisition is again postponed",
+      "source": "Developing Telecoms",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVDdtWFNwbzhhS1ZnQXRnbXVMWXhyR3BQZDJjUGJmSk4wSXEwN1BxZ3E0eDlxUFJrc1M0eXphSmtNT0FuaXVqQ1JkRGpxTm5NMmVhRFRNQUFHckUyZGJtVl9UdkN3RFliMEtyZFlRSF9Sa2tsZ2RxSmlBUkFNaFkyMVVfQ3M4ZGJwekt3VkpXcVlOb1pBM19UZ0FDTXVvSHN1RDlCdDdwUVB0UGs2cDV0N0VqNWgzZVdJMkpCemw1NjA3RjhncnZYNUlfSHI1aU52TFh4Qw?oc=5",
+      "published": "2026-12-17T23:57:11+02:00",
+      "tags": [
+        "Deals & companies"
+      ]
+    },
+    {
+      "index": 20,
+      "title": "NERSA Approves 8.83% Eskom and 8.84% Municipal Tariff Increases: how 5 outlets framed it",
+      "source": "NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQREc0RTBNNVBnXzJxUnd2bk52UnRpYzJkclBrX0RHd1VoZ3BsTTQtY2J5VDJFSG9BdHpEeUJPN0lNNTNyZ3NtM0d6ODdDRHQyZ3VQSkNSWFFCajVkRGRKLTNvWk5IQ3ZiQ3RhWkZDZmU3VTVyY1d3Q3NJQTI2amxfVVZnWVpHMXQ1d1pSUE5Zb3NURWl4N1I3MXpGNGhLXzNzenFDRWRmeW1rRkJJQlpZR0pqY1FZSG40WXhpQ3lMM3BXanlpV01kMEUzeWdxQQ?oc=5",
+      "published": "2026-12-17T22:26:53+02:00",
+      "tags": [
+        "Energy & logistics",
+        "Trade & global"
+      ]
+    },
+    {
+      "index": 21,
+      "title": "South Africa's Nersa Clears 8.83% Eskom Tariff Hike for April 2027",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zR3hvQjRpVFpVbGtJWXppNXQyLW5IUnV0VVVVWW9lS21leDhLdmpvbmFtekxMLWs2ei00VTJ3aUpod3N1cXNmTEtrVkpCc0dMY3RrZHF5UFB1ME4zLTROSE1aQUk0YmZuZGNyZklDZzh1UElXNlE?oc=5",
+      "published": "2026-12-17T21:35:00+02:00",
+      "tags": [
+        "Energy & logistics",
+        "Trade & global"
+      ]
+    },
+    {
+      "index": 22,
       "title": "Eskom is spending R4 billion less on diesel than it did a year ago",
       "source": "Daily Investor",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVklNc2htTmxHaWp6aXdHTFR1Z1pUX1hZSkRFMDJCbEVIVk1hZHlJQ3JBMHRqSEliSVRxTDV3WGFQUm1FTVRIbkYwVFJJdUUzNDBIaEJwb3d4RGcwMlhjd29GZ3hDSUVnU3Q3d2t0V3o3WnJsUVRaY0lKN09obWFxZldaU3dlUURSbjFtUzROUFNfaWxaUTQzazRuTXF4VFFYQ0dmNWN1N09vekk?oc=5",
@@ -140,7 +304,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 23,
       "title": "Here are South Africa\u2019s official electricity price increases coming in 2027",
       "source": "MyBroadband",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzhTMFFlRWNTbHJsSWxaTEY4b0xSVTVhNDJLTjVhMFZudnQ2OWl2RGlaelNjX09pX2d6OTR6Vm5RTHQyZUNYRE4ySTdDYXhQSzl5ZEcwUnNueXRONl9NOFE0YTd5bUhYcWY1R1E1c2xGdjQ0M1c4RUdLbl9CWmVwNUp2Z2gzYlkxbUJOdGlsb080bmtUX0NVSXQ3ay1qMFVvLWhnNy1tcXVmWDV6Y2VWYW5JZ2J0c0VoWkstMUFwWU1tdw?oc=5",
@@ -150,166 +314,13 @@
       ]
     },
     {
-      "index": 9,
+      "index": 24,
       "title": "MTN and IHS extend $6.2 billion takeover deadline for a second time",
       "source": "Condia",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MWlZzRXNxSUpEWTQ5ZzRHd2o1a2JjNTBGeTNQYTVnTERpd1pnczUxUzVPUE53dDlkZ084STJ3T1B3WG1DTFozaVpqcGt0ZU1aa2FzV1pYNmhFc2lnOEpKM3N6aTQyYVFheW44OFRzeWVrVGljaXc?oc=5",
       "published": "2026-12-17T15:11:44+02:00",
       "tags": [
         "Deals & companies"
-      ]
-    },
-    {
-      "index": 10,
-      "title": "A modern trade economy needs modern trade systems",
-      "source": "Bizcommunity",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFlzUVY1LUh1bUtlUXBGVWJwUTd2MDRZT0trdlk5ZDg1OV9lX0haZk9zb2hOSU9CMzNRZklTY0hJaGY1dG1pRWFpRkV5WnpYNW1LY0JvSC1hcGVRYm1iTUJ1S1BPS3MtaGtQeWlPOFRoOGw3eFVlWUxGb3EzcUhGOFlwaFVpcHpCYWNIWmJVdHJ3c21BSVAzaTFn?oc=5",
-      "published": "2026-12-17T14:49:34+02:00",
-      "tags": [
-        "Trade & global"
-      ]
-    },
-    {
-      "index": 11,
-      "title": "South Africa\u2019s Rand Stayed Near A Yearly Low On Softer Price Data",
-      "source": "Finimize",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc1pGQk5TclFIbG5yeDVtYzNxTG5RSGRmZ1hTOGtCVDF5WFNqYWNGVmpyUmFhZERGbUM2czc1MWlYeGVxT1B4SEpzeWxGSkc5cXBIbGJ3Smg3di10ZGtDQ1ZfQkxQX3dLY3hFdjZGazFJRFpBQUtEcjhPVVNReHg5Tmx1cGFCcnBpRkFnbjBKOHNja1NLNEYxSw?oc=5",
-      "published": "2026-12-17T14:13:02+02:00",
-      "tags": [
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 12,
-      "title": "South African rand steady near yearly low as markets assess producer inflation",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeHJ6U181a2xvbDkycklKQ0ZTaWlsZk1ZMEZ5ZzItZF9QTjlHeWZPWGpMTHVidnp3Y3ZaU2ZtYm5ibkpOeUVidTd0UjZSbzEtTWo1a3BZM0trV25lY3lFZWxGLW9hVllvamFlaW16MTRwRWh4Xy1UdEQ0WXJfN0VBcHE0eGhnMGFiX3NxUUtTb0ZaMlFzSmVJcmdxNk1KLWhoN285VGI4WQ?oc=5",
-      "published": "2026-12-17T14:08:37+02:00",
-      "tags": [
-        "Rates & inflation",
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 13,
-      "title": "Eskom\u2019s data centre hopes run ahead of the numbers",
-      "source": "TechCentral",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hQVB1ZkNBdU9SeVhKYWpxNmhnbm94ZXhmb3Y3TC1FbGp4Y3ZIeV91NWJHanNCcVdRbUtTMWNRTXJCaWdacFo4RFVDbXBjSGtfalZTMURWWUk1OExPVlZMNEhzLUsyZHFsYTA0MHJpM1VkZHBKb3c?oc=5",
-      "published": "2026-12-17T14:07:40+02:00",
-      "tags": [
-        "Energy & logistics"
-      ]
-    },
-    {
-      "index": 14,
-      "title": "IDC moves to take control of ArcelorMittal SA in proposed JSE delisting",
-      "source": "EWN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUTB0NVBtVG9LTUd5T3V3YWFHZUdfTS1uN1lpaWE4eVpienpSV0JsalN6cUM2YWNWaXgyZFZKZDJZY1FZV3NVSk5RRTZaZXBUOFBKeHdfU0x0RjRjTjI1VjNUUUVraE1YSFNxS2FDME9PYl8xRG5lZ2ZmVjVZcXZtOWhiWkdaaEFZcmtDczV5VzFIOW1jRWE2bmg0THBEUldJZEdWbzBWS053aHJyaDU5Q0pEdi1ha2s?oc=5",
-      "published": "2026-12-17T13:10:47+02:00",
-      "tags": [
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 15,
-      "title": "Judgment reserved in AfriForum\u2019s case against Eskom and NERSA\u2019s secret R54 billion settlement",
-      "source": "AfriForum",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEl6WWxBa0lFV29UeTZmTURhV0ZOcDJmcW1GaHR2VVNWYl9rUmZmR2pwVVBrODdEWDJwRlFRT0FNSmUya0ttdWVsbkRtTzBwdFZBTV81QnZ2aVk2UDBjQm9USzNEbDZsUU8wZE15T2hyMmtVdzlZYWZZMzViNG5BUWVTc25UUGwwS0F6QUdLQmI5RVZDYWRNWUptRlQtaW1adDBZb2syYmJJOVIwcTREOF9wQVdQc3JsSDY2emhQQUxKc3hSa2xLLXUwUnM?oc=5",
-      "published": "2026-12-17T13:10:40+02:00",
-      "tags": [
-        "Energy & logistics"
-      ]
-    },
-    {
-      "index": 16,
-      "title": "Nersa fixed charges inquiry: tariff hikes miss real bills",
-      "source": "businessnewssouthafrica.co.za",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0EtU296VF9OTHdJN1BjdGRjOW1DWG1CMVlWUlUwLUt5ZFZfRVRJZkpjMFZKdThZSWxyYXhSOVdCV1A3N191TGNvc01Qc2dfR3EwdFRiVmRIWjBwTEZ2NmV3bkJ0elFONllSbnd6SnBaZEtfYXU2MGZSczBHUjFRRXh0cnpoblV6RGJuZm5xQWZtZ19sd053aU1ialdlWDFqdzRiNmdyNl9IQ2FqTkcxY3BLYkpsV0U4WGJHU2MxaWExTTBpY3c?oc=5",
-      "published": "2026-12-17T12:30:00+02:00",
-      "tags": [
-        "Trade & global"
-      ]
-    },
-    {
-      "index": 17,
-      "title": "Paramount Helium eyes new merger with Nasdaq-listed tech firm",
-      "source": "gasworld",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalQzUTZzc0JrSlB2V0g2d1JiX2FhSHdSaXVWa2hzMU43UkpCWDBla19aaTU5YXcyVjl4QWFTZnpkdURLT3Nsd3hzU00xSDlyXzNkcl95bTFBdUl2Rjk5Q1ZHYy1YNk54cVctNlpIbFVRWXZVUjRBN3Ryb3NIbmdkdU9aR1pXYWoxWHQyMkpuOXZpcFdSakZ0VXNfSC1ac1htTGlrRl9GWTZHazRERVE?oc=5",
-      "published": "2026-12-17T11:07:29+02:00",
-      "tags": [
-        "Deals & companies"
-      ]
-    },
-    {
-      "index": 18,
-      "title": "SARB research links rising public debt to weaker private investment",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVdqYlFTbGprYWxCTDAyY1ExN3p0UGZsbHhQUzZxSFM2UHE3bHlBN0Q4WWhlb1lqWGp4LWstRzlFV2k0UVJyTHNpTHNJNTZpRmdtSEVyOHRHZmlRSnplUmxGcVZJVWdyX1AteU5VLUZNM2tMbEo3Z3E4SFpBVG5JeUt4X1ZURjBncDBsUHNlT0lLSHQ4ZVRVbzd5SUtSUDRxMDhUUDFmbFNOb1l1UDNHVF9aLW1UcGRtZGtFUXJR?oc=5",
-      "published": "2026-12-17T10:58:51+02:00",
-      "tags": [
-        "Rates & inflation",
-        "Fiscal & policy"
-      ]
-    },
-    {
-      "index": 19,
-      "title": "The Rand Show 2027: Expect the unexpected",
-      "source": "Bizcommunity",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSV9MSHBmTW9zazlONGVVTXk0UTRiWjFJemVSZHVhZ0MwOGgxVTFROXNvUjRxbU13THpPTDE4aG9PT3dQVVgxZkRFN3RacVQ5Tm5mdDE4Z3hFT1F4el9IMFZjYkRpdjRQd0o0bkFSNXhwdkpEbW9CcGtNUmZTaTF0bzlodUxfVVV0MkZ5UFNn?oc=5",
-      "published": "2026-12-17T10:17:34+02:00",
-      "tags": [
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 20,
-      "title": "The Rand Found Its Feet While Markets Waited On Inflation",
-      "source": "Finimize",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVJZWWp4cjRqODBRWUJTX1JZTGlvNy1Uc0FubFlBV24tYV9iOGowNnl5OFBlSW1IZXpoVWVWZU1RZ25BbGZGbzdLSUZ4d0F3dm42T3ctcXMyT3NYU0Z6U0xjaldUb3JNUEJWUXFGbWlzWTFKUzM0dzFBNTljc1FqUGJYY1diUkNFT05JQXRkWQ?oc=5",
-      "published": "2026-12-17T09:00:45+02:00",
-      "tags": [
-        "Rates & inflation",
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 21,
-      "title": "SARB register adds 10 payment firms, drops 8 since October",
-      "source": "tech dot africa",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DLVF2OUVJa05hMnF1UlZ3Y1AzV0lrV3YzMHR5OVJnUlFjYldtQ2pkWWdBZUJTNWZlazdLSFJDWmp6VTdEaXNEUmdYS3BDUVNDU0xkYk1fUDdMbmF5M01tNDltRkFGUQ?oc=5",
-      "published": "2026-12-17T08:25:00+02:00",
-      "tags": [
-        "Rates & inflation"
-      ]
-    },
-    {
-      "index": 22,
-      "title": "R4.3bn of supplier invoices in finance programmes at 4 JSE firms",
-      "source": "businessnewssouthafrica.co.za",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWtya0gxNGd6QUdZUjZQSmU3VlQwa0xaaE8yY0VQU2Itd05sMDJGMVJDZVBFVzB1OXZ0OHFuYUFCckpualZ2ZGo1ZC1lN1RDQXNHUTI2b2o5MURsaXVNVEt5X1E0NXh4aml0aXRNaWtLNFBTeHhTSWluLXBWOXdWZVkyTXNrY3hEQWFRVE41bFdiWko1anE1QTRBMHBuY1VRREdhc2hDZmozTW9Pak1EeWxFZEJqOUFVcW1vbTNJeFZwam5tbGZz?oc=5",
-      "published": "2026-12-17T07:02:32+02:00",
-      "tags": [
-        "Rand & markets"
-      ]
-    },
-    {
-      "index": 23,
-      "title": "England in South Africa T20I Series, 2009 schedule, live scores and results",
-      "source": "Cricbuzz",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTTBMMXd1dWp3aDdkR3piLU5wVVlhNC1FUEpoUFRSM0toaUtrYWd5bmR5VWREMEI5bmhhZkVRSGVyMmoxckhVZkFTVGlBTjNqZGJWZDllODFsbUZ4c015cXNueGxyT3psaWRpMXV2eW5ka2ZBQkZVdTBQaDVSTlUzc3FrRllBaENGM1JUMWZyT1JLVUkwQUUw?oc=5",
-      "published": "2026-12-17T06:28:55+02:00",
-      "tags": [
-        "Deals & companies"
-      ]
-    },
-    {
-      "index": 24,
-      "title": "AGOA ends 2027: what steps South African exporters must take now",
-      "source": "IOL",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQelEybXFLdVpRdkw5TFhDTXBYMnl1STJ3Mm9xSGRndjB6b2M1YXhBaGloS3NSa3BBWEItNjRfLW5USGVMdGZmUWRQTUg3M3JtTDJuQW5VNlBFODJoc2hRVW9CV203dk84emNDa2paYjhKdmR5OUNOcUI2ZWdHYjJUTjNuRC14RWt3VFFPU1R3cmJVU21sQ1Rwb05FZlN5LWJVcWZEdjdKeV9TTUxKOVMwWjRMZUpDbUJBNWc4dA?oc=5",
-      "published": "2026-12-17T06:00:00+02:00",
-      "tags": [
-        "Trade & global"
       ]
     }
   ],
@@ -321,14 +332,14 @@
       "unit": "R per $",
       "kind": "price",
       "group": "Rand",
-      "date": "2026-12-17T00:00:00",
-      "value": 17.66020965576172,
+      "date": "2026-12-18T00:00:00",
+      "value": 17.72330093383789,
       "chg": {
-        "1D": 0.002026121623139643,
-        "1W": 0.01819817343061847,
-        "1M": 0.04115884273153858,
-        "YTD": 0.06480005952461032,
-        "1Y": 0.05539123984222649
+        "1D": 0.0010054099089487067,
+        "1W": 0.004517788189666527,
+        "1M": 0.048089600410026856,
+        "YTD": 0.0686040685347229,
+        "1Y": 0.057054895991374366
       }
     },
     {
@@ -338,14 +349,14 @@
       "unit": "R per \u20ac",
       "kind": "price",
       "group": "Rand",
-      "date": "2026-12-17T00:00:00",
-      "value": 18.9424991607666,
+      "date": "2026-12-18T00:00:00",
+      "value": 18.999250411987305,
       "chg": {
-        "1D": -0.0006225904431612639,
-        "1W": 0.0025552157058545966,
-        "1M": 0.015435837362582916,
-        "YTD": -0.02794277000915457,
-        "1Y": -0.03712432741006266
+        "1D": 0.005900644544837297,
+        "1W": 0.0011883300620669779,
+        "1M": 0.02248756801089713,
+        "YTD": -0.025030510988213406,
+        "1Y": -0.034889611954290856
       }
     },
     {
@@ -355,14 +366,14 @@
       "unit": "R per \u00a3",
       "kind": "price",
       "group": "Rand",
-      "date": "2026-12-17T00:00:00",
-      "value": 22.5933895111084,
+      "date": "2026-12-18T00:00:00",
+      "value": 22.661909103393555,
       "chg": {
-        "1D": -0.0012558664011093068,
-        "1W": -0.0020376374021462418,
-        "1M": 0.010326696472961583,
-        "YTD": 0.01179532415146678,
-        "1Y": 0.005121387733497462
+        "1D": 0.003383072493602368,
+        "1W": -0.004977388032846419,
+        "1M": 0.014672976842070806,
+        "YTD": 0.014863823592544456,
+        "1Y": 0.010879143308728745
       }
     },
     {
@@ -372,14 +383,14 @@
       "unit": "ZAc",
       "kind": "price",
       "group": "Equities",
-      "date": "2026-12-17T00:00:00",
-      "value": 9998.0,
+      "date": "2026-12-18T00:00:00",
+      "value": 10020.0,
       "chg": {
-        "1D": -0.003687095166915788,
-        "1W": -0.026200448037401403,
-        "1M": -0.03400966183574883,
-        "YTD": -0.07835545722713866,
-        "1Y": -0.06743773901688277
+        "1D": 0.0022004400880175634,
+        "1W": -0.016200294550810068,
+        "1M": 0.005115859163406622,
+        "YTD": -0.07632743362831862,
+        "1Y": -0.06738644825018614
       }
     },
     {
@@ -423,14 +434,14 @@
       "unit": "$/oz",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-17T00:00:00",
-      "value": 3720.800048828125,
+      "date": "2026-12-18T00:00:00",
+      "value": 3664.199951171875,
       "chg": {
-        "1D": 0.0225349013135272,
-        "1W": -0.006674141618376317,
-        "1M": -0.037109855637843414,
-        "YTD": -0.14289005894220763,
-        "1Y": -0.1493175125397045
+        "1D": -0.018850785798607106,
+        "1W": -0.021235676212543297,
+        "1M": -0.020764839573396254,
+        "YTD": -0.15592825119370823,
+        "1Y": -0.16045367140064726
       }
     },
     {
@@ -440,14 +451,14 @@
       "unit": "$/oz",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-17T00:00:00",
-      "value": 1317.300048828125,
+      "date": "2026-12-18T00:00:00",
+      "value": 1293.4000244140625,
       "chg": {
-        "1D": 0.04647282946521991,
-        "1W": 0.0108195965197595,
-        "1M": -0.07635668634981341,
-        "YTD": -0.3525190224486975,
-        "1Y": -0.3184146105920931
+        "1D": -0.02000304852049639,
+        "1W": 0.0040366972824807945,
+        "1M": -0.04904047670697176,
+        "YTD": -0.3642663925219649,
+        "1Y": -0.3385834700004794
       }
     },
     {
@@ -457,14 +468,14 @@
       "unit": "$/bbl",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-17T00:00:00",
-      "value": 87.5199966430664,
+      "date": "2026-12-18T00:00:00",
+      "value": 87.22000122070312,
       "chg": {
-        "1D": 0.015548808692799954,
-        "1W": -0.029496602939761862,
-        "1M": -0.06033930409502064,
-        "YTD": 0.43829086011050267,
-        "1Y": 0.46648787190901175
+        "1D": -0.027213945368568027,
+        "1W": 0.028901789249240473,
+        "1M": -0.05144095578601848,
+        "YTD": 0.4333607790934775,
+        "1Y": 0.45804081687833276
       }
     },
     {
@@ -474,14 +485,14 @@
       "unit": "$/lb",
       "kind": "price",
       "group": "Commodities",
-      "date": "2026-12-17T00:00:00",
-      "value": 5.489999771118164,
+      "date": "2026-12-18T00:00:00",
+      "value": 5.44350004196167,
       "chg": {
-        "1D": 0.05122066663891012,
-        "1W": 0.0027397016889267878,
-        "1M": -0.08132531370236618,
-        "YTD": -0.024866845555411965,
-        "1Y": 0.02358528014793637
+        "1D": 0.005913344726083292,
+        "1W": 0.01011321276936128,
+        "1M": -0.038165929048452285,
+        "YTD": -0.03312612232473611,
+        "1Y": 0.014348298251540825
       }
     },
     {
@@ -492,13 +503,13 @@
       "kind": "yield",
       "group": "Global rates",
       "date": "2026-12-17T00:00:00",
-      "value": 4.970999717712402,
+      "value": 4.9710001945495605,
       "chg": {
-        "1D": 0.07599973678588867,
-        "1W": 0.04199981689453125,
-        "1M": -0.13200044631958008,
-        "YTD": 0.8079996109008789,
-        "1Y": 0.8199996948242188
+        "1D": 0.07600021362304688,
+        "1W": 0.04200029373168945,
+        "1M": -0.13199996948242188,
+        "YTD": 0.8080000877380371,
+        "1Y": 0.820000171661377
       }
     }
   ],
@@ -522,7 +533,7 @@
     {
       "name": "SARB Policy Rate",
       "value": 7.25,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "section": "Interest rates",
       "code": "MMRD002A",
       "unit": "%"
@@ -530,79 +541,79 @@
     {
       "name": "Prime lending rate",
       "value": 10.75,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "section": "Interest rates",
       "code": "MMRD000A",
       "unit": "%"
     },
     {
       "name": "8.00% 2030 (R2030) (closing yields)",
-      "value": 7.765,
-      "date": "2026-12-15",
+      "value": 7.79,
+      "date": "2026-12-17",
       "section": "Interest rates",
       "code": "MMRD708A",
       "unit": "%"
     },
     {
       "name": "6.25% 2036 (R209) (closing yields)",
-      "value": 8.54,
-      "date": "2026-12-15",
+      "value": 8.59,
+      "date": "2026-12-17",
       "section": "Interest rates",
       "code": "MMRD709A",
       "unit": "%"
     },
     {
       "name": "Sabor",
-      "value": 7.259,
-      "date": "2026-12-15",
+      "value": 7.242,
+      "date": "2026-12-17",
       "section": "Interest rates",
       "code": "MMRD851A",
       "unit": "%"
     },
     {
       "name": "Zaronia",
-      "value": 7.121,
-      "date": "2026-12-15",
+      "value": 7.108,
+      "date": "2026-12-17",
       "section": "Interest rates",
       "code": "MMRD855A",
       "unit": "%"
     },
     {
       "name": "Rand per US Dollar",
-      "value": 17.6844,
-      "date": "2026-12-17",
+      "value": 17.7141,
+      "date": "2026-12-18",
       "section": "Exchange rates",
       "code": "EXCX135D",
       "unit": "R"
     },
     {
       "name": "Rand per British Pound",
-      "value": 22.5777,
-      "date": "2026-12-17",
+      "value": 22.6608,
+      "date": "2026-12-18",
       "section": "Exchange rates",
       "code": "EXCZ001D",
       "unit": "R"
     },
     {
       "name": "Rand per Euro",
-      "value": 18.9029,
-      "date": "2026-12-17",
+      "value": 18.9957,
+      "date": "2026-12-18",
       "section": "Exchange rates",
       "code": "EXCZ002D",
       "unit": "R"
     },
     {
       "name": "Rand per Japanese Yen",
-      "value": 0.1091,
-      "date": "2026-12-17",
+      "value": 0.1098,
+      "date": "2026-12-18",
       "section": "Exchange rates",
       "code": "EXCZ120D",
       "unit": "R"
     },
     {
       "name": "Nominal effective exchange rate",
-      "value": 95.5379,
-      "date": "2026-12-17",
+      "value": 95.2101,
+      "date": "2026-12-18",
       "section": "Nominal Effective",
       "code": "EER5504A",
       "unit": "index"
