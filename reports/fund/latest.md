@@ -1,22 +1,22 @@
 # Demo Balanced Fund (Reg 28): November 2026
 
-*Data to 2026-12-18 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261218T104537Z · code 1ae1492*
+*Data to 2026-12-21 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261221T121609Z · code 305c729*
 
 **Demo Balanced Fund outperformed its benchmark in November and YTD.**
 
-- In November 2026 the fund returned 0.71% versus the benchmark 0.53%, outpacing it by 0.18 percentage points.
-- Year to date the fund returned 1.70% versus the benchmark -0.16%, outpacing it by 1.86 percentage points.
-- South African bonds added 0.15 percentage points through both allocation (+0.03) and selection (+0.13) and South African equity added 0.08 points despite a -0.04 allocation, driven by a +0.13 selection effect; South African property contributed +0.09 points via selection.
-- Offshore equity detracted 0.02 points as a -0.02 selection effect outweighed a +0.01 allocation effect, and commodities detracted 0.12 points through a negative allocation effect.
-- The 1‑year annualised tracking error was 3.25% and the 1‑year maximum drawdown was -7.04%. All Regulation 28 and mandate limits are within their prescribed ranges.
+- In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering an active return of +0.18 percentage points.
+- Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering an active return of +1.86 percentage points.
+- In November 2026 SA bonds added +0.15 pp through both allocation (+0.03 pp) and selection (+0.13 pp); SA equity added +0.08 pp despite a -0.04 pp allocation, driven by a +0.13 pp selection; SA property contributed +0.09 pp via selection; Offshore equity detracted -0.02 pp as a negative selection (-0.02 pp) outweighed a small positive allocation (+0.01 pp); Commodities detracted -0.12 pp through allocation.
+- Year to date SA bonds added +0.53 pp (allocation +0.04 pp, selection +0.54 pp), SA equity added +1.03 pp (allocation +0.30 pp, selection +0.83 pp), Offshore equity added +0.66 pp (allocation +0.50 pp, selection +0.14 pp), while Commodities detracted -0.35 pp via allocation and SA property detracted -0.02 pp via selection.
+- Tracking error (1‑year annualised) is 3.25% and the 1‑year maximum drawdown is -7.04%; all Regulation 28 and mandate limits are within their thresholds (PASS).
 
 | Period | Fund | Benchmark | Active |
 |---|---|---|---|
-| MTD | 0.37% | 0.03% | +0.34% |
-| QTD | 0.24% | -0.30% | +0.54% |
-| YTD | 2.07% | -0.13% | +2.20% |
-| 1 year | 3.07% | 0.98% | +2.10% |
-| Since inception | 28.27% | 23.76% | +4.51% |
+| MTD | 1.38% | 1.10% | +0.28% |
+| QTD | 1.25% | 0.77% | +0.48% |
+| YTD | 3.10% | 0.94% | +2.16% |
+| 1 year | 4.11% | 2.05% | +2.06% |
+| Since inception | 29.56% | 25.08% | +4.48% |
 
 | Control | Status |
 |---|---|
@@ -43,20 +43,20 @@
 
 | Limit | Exposure | Limit | Status |
 |---|---|---|---|
-| Offshore assets | 26.84% | 45% | PASS |
-| Equities (SA + offshore) | 66.62% | 75% | PASS |
-| Property | 4.97% | 25% | PASS |
-| Commodities | 3.07% | 10% | PASS |
-| Offshore assets (fund mandate) | 26.84% | 28% | PASS |
-| SA equity (fund mandate) | 39.78% | 35% | PASS |
-| Cash (fund mandate) | 5.00% | 2% | PASS |
-| Fund of funds: largest single underlying portfolio | 26.84% | 75% | PASS |
+| Offshore assets | 27.19% | 45% | PASS |
+| Equities (SA + offshore) | 67.03% | 75% | PASS |
+| Property | 4.95% | 25% | PASS |
+| Commodities | 3.04% | 10% | PASS |
+| Offshore assets (fund mandate) | 27.19% | 28% | PASS |
+| SA equity (fund mandate) | 39.84% | 35% | PASS |
+| Cash (fund mandate) | 4.95% | 2% | PASS |
+| Fund of funds: largest single underlying portfolio | 27.19% | 75% | PASS |
 | Fund of funds: number of underlying portfolios | 7 | 2 | PASS |
 
 | Return with flows | Time-weighted (daily) | Time-weighted (Modified Dietz) | Money-weighted (IRR) |
 |---|---|---|---|
-| YTD | 2.07% | 2.09% | 1.97% |
-| Since inception | 28.27% | 28.58% | 27.99% |
+| YTD | 3.10% | 3.12% | 3.06% |
+| Since inception | 29.56% | 29.87% | 29.44% |
 
 Review queue: 7 items for an analyst
 

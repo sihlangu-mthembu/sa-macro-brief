@@ -4,15 +4,15 @@
  "commentary": {
   "headline": "Demo Balanced Fund outperformed its benchmark in November and YTD.",
   "performance": [
-   "In November 2026 the fund returned 0.71% versus the benchmark 0.53%, outpacing it by 0.18 percentage points.",
-   "Year to date the fund returned 1.70% versus the benchmark -0.16%, outpacing it by 1.86 percentage points."
+   "In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering an active return of +0.18 percentage points.",
+   "Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering an active return of +1.86 percentage points."
   ],
   "attribution": [
-   "South African bonds added 0.15 percentage points through both allocation (+0.03) and selection (+0.13) and South African equity added 0.08 points despite a -0.04 allocation, driven by a +0.13 selection effect; South African property contributed +0.09 points via selection.",
-   "Offshore equity detracted 0.02 points as a -0.02 selection effect outweighed a +0.01 allocation effect, and commodities detracted 0.12 points through a negative allocation effect."
+   "In November 2026 SA bonds added +0.15 pp through both allocation (+0.03 pp) and selection (+0.13 pp); SA equity added +0.08 pp despite a -0.04 pp allocation, driven by a +0.13 pp selection; SA property contributed +0.09 pp via selection; Offshore equity detracted -0.02 pp as a negative selection (-0.02 pp) outweighed a small positive allocation (+0.01 pp); Commodities detracted -0.12 pp through allocation.",
+   "Year to date SA bonds added +0.53 pp (allocation +0.04 pp, selection +0.54 pp), SA equity added +1.03 pp (allocation +0.30 pp, selection +0.83 pp), Offshore equity added +0.66 pp (allocation +0.50 pp, selection +0.14 pp), while Commodities detracted -0.35 pp via allocation and SA property detracted -0.02 pp via selection."
   ],
   "risk_and_compliance": [
-   "The 1\u2011year annualised tracking error was 3.25% and the 1\u2011year maximum drawdown was -7.04%. All Regulation 28 and mandate limits are within their prescribed ranges."
+   "Tracking error (1\u2011year annualised) is 3.25% and the 1\u2011year maximum drawdown is -7.04%; all Regulation 28 and mandate limits are within their thresholds (PASS)."
   ]
  },
  "removed": [],
