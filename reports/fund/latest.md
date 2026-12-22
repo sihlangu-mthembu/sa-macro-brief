@@ -1,22 +1,22 @@
 # Demo Balanced Fund (Reg 28): November 2026
 
-*Data to 2026-12-21 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261221T121609Z · code 305c729*
+*Data to 2026-12-22 · AI (openai/gpt-oss-120b via Groq), checked by code · run 20261222T120029Z · code 09c0f0a*
 
 **Demo Balanced Fund outperformed its benchmark in November and YTD.**
 
 - In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering an active return of +0.18 percentage points.
 - Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering an active return of +1.86 percentage points.
-- In November 2026 SA bonds added +0.15 pp through both allocation (+0.03 pp) and selection (+0.13 pp); SA equity added +0.08 pp despite a -0.04 pp allocation, driven by a +0.13 pp selection; SA property contributed +0.09 pp via selection; Offshore equity detracted -0.02 pp as a negative selection (-0.02 pp) outweighed a small positive allocation (+0.01 pp); Commodities detracted -0.12 pp through allocation.
-- Year to date SA bonds added +0.53 pp (allocation +0.04 pp, selection +0.54 pp), SA equity added +1.03 pp (allocation +0.30 pp, selection +0.83 pp), Offshore equity added +0.66 pp (allocation +0.50 pp, selection +0.14 pp), while Commodities detracted -0.35 pp via allocation and SA property detracted -0.02 pp via selection.
-- Tracking error (1‑year annualised) is 3.25% and the 1‑year maximum drawdown is -7.04%; all Regulation 28 and mandate limits are within their thresholds (PASS).
+- In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13) and SA equity added +0.08 (allocation -0.04, selection +0.13) while Commodities detracted -0.12 and Offshore equity detracted -0.02 percentage points.
+- Year to date SA equity added +1.03 percentage points (allocation +0.30, selection +0.83), SA bonds added +0.53 (allocation +0.04, selection +0.54) and Offshore equity added +0.66 (allocation +0.50, selection +0.14) while Commodities detracted -0.35 and SA property detracted -0.02 percentage points.
+- Tracking error (1 year annualised) is 3.26% and maximum drawdown (1 year) is -7.04%; all Regulation 28 and mandate limits are within limits (PASS).
 
 | Period | Fund | Benchmark | Active |
 |---|---|---|---|
-| MTD | 1.38% | 1.10% | +0.28% |
-| QTD | 1.25% | 0.77% | +0.48% |
-| YTD | 3.10% | 0.94% | +2.16% |
-| 1 year | 4.11% | 2.05% | +2.06% |
-| Since inception | 29.56% | 25.08% | +4.48% |
+| MTD | 1.44% | 1.37% | +0.07% |
+| QTD | 1.31% | 1.04% | +0.27% |
+| YTD | 3.16% | 1.21% | +1.95% |
+| 1 year | 4.18% | 2.33% | +1.85% |
+| Since inception | 29.64% | 25.42% | +4.22% |
 
 | Control | Status |
 |---|---|
@@ -43,20 +43,20 @@
 
 | Limit | Exposure | Limit | Status |
 |---|---|---|---|
-| Offshore assets | 27.19% | 45% | PASS |
-| Equities (SA + offshore) | 67.03% | 75% | PASS |
-| Property | 4.95% | 25% | PASS |
-| Commodities | 3.04% | 10% | PASS |
-| Offshore assets (fund mandate) | 27.19% | 28% | PASS |
-| SA equity (fund mandate) | 39.84% | 35% | PASS |
+| Offshore assets | 27.20% | 45% | PASS |
+| Equities (SA + offshore) | 66.90% | 75% | PASS |
+| Property | 5.00% | 25% | PASS |
+| Commodities | 2.99% | 10% | PASS |
+| Offshore assets (fund mandate) | 27.20% | 28% | PASS |
+| SA equity (fund mandate) | 39.70% | 35% | PASS |
 | Cash (fund mandate) | 4.95% | 2% | PASS |
-| Fund of funds: largest single underlying portfolio | 27.19% | 75% | PASS |
+| Fund of funds: largest single underlying portfolio | 27.20% | 75% | PASS |
 | Fund of funds: number of underlying portfolios | 7 | 2 | PASS |
 
 | Return with flows | Time-weighted (daily) | Time-weighted (Modified Dietz) | Money-weighted (IRR) |
 |---|---|---|---|
-| YTD | 3.10% | 3.12% | 3.06% |
-| Since inception | 29.56% | 29.87% | 29.44% |
+| YTD | 3.16% | 3.18% | 3.13% |
+| Since inception | 29.64% | 29.95% | 29.52% |
 
 Review queue: 7 items for an analyst
 
