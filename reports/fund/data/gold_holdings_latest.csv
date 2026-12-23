@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15209825050007728
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09854101541922636
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.13684672267737152
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.04998600186054726
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.049495237013684024
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16159529015954915
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04948408831889179
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.02991331509655902
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.27204007895409354
-benchmark,STX40,Satrix 40,SA equity,0.45,0.4473192547855746
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.049394209524861
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.0495182700436264
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22323152746740274
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.2305367381785353
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04945160086230807
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22220244301237568
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.050022933145105135
+benchmark,STX40,Satrix 40,SA equity,0.45,0.4474654655224111
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.23085755745780015
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04925962124783415
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.029910025914774666
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16229511427939064
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09852913524239681
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.049257339803779956
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15090652067103405
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.27111177316048213
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.05016989887072318
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.1385605708095843
