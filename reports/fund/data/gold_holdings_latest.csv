@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04945160086230807
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22220244301237568
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.050022933145105135
-benchmark,STX40,Satrix 40,SA equity,0.45,0.4474654655224111
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.23085755745780015
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04925962124783415
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.029910025914774666
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16229511427939064
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09852913524239681
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.049257339803779956
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.15090652067103405
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.27111177316048213
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.05016989887072318
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.1385605708095843
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04894047600884759
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.2198664392778357
+benchmark,STX40,Satrix 40,SA equity,0.45,0.45138958364813525
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.22985363357493133
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.04994986749025025
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14112759086450574
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09838703317402739
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.14987747650520333
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26987643844744885
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.048930205531371444
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04866969856127166
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.05018690532030489
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.030095931447015705
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16284872014885116
