@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04894047600884759
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.2198664392778357
-benchmark,STX40,Satrix 40,SA equity,0.45,0.45138958364813525
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.22985363357493133
 benchmark,STXPRO,Satrix Property,SA property,0.05,0.04994986749025025
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14112759086450574
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09838703317402739
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.14987747650520333
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.26987643844744885
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.048930205531371444
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04866969856127166
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.05018690532030489
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.030095931447015705
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16284872014885116
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04894047600884759
+benchmark,STX40,Satrix 40,SA equity,0.45,0.45138958364813525
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.2198664392778357
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.22985363357493133
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.030095931447015698
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16284872014885113
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.2698764384474488
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.05018690532030488
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.048669698561271645
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14112759086450571
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09838703317402736
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.1498774765052033
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04893020553137144
