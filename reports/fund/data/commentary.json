@@ -2,17 +2,17 @@
  "month": "November 2026",
  "source": "AI (openai/gpt-oss-120b via Groq), checked by code",
  "commentary": {
-  "headline": "Demo Balanced Fund outperformed benchmark in November and YTD",
+  "headline": "Demo Balanced Fund outperformed its benchmark in November and year\u2011to\u2011date.",
   "performance": [
-   "In November 2026 the fund returned 0.71% versus the benchmark 0.53%, outpacing it by 0.18 percentage points.",
-   "Year to date the fund returned 1.70% versus the benchmark -0.16%, outpacing it by 1.86 percentage points."
+   "In November 2026 the fund returned 0.71% versus the benchmark 0.53%, delivering an active return of +0.18 percentage points.",
+   "Year to date the fund returned 1.70% versus the benchmark -0.16%, delivering an active return of +1.86 percentage points."
   ],
   "attribution": [
-   "SA bonds added 0.15 percentage points through a positive allocation effect of 0.03 and selection effect of 0.13; SA equity added 0.08 percentage points driven by a selection effect of 0.13 offset by a -0.04 allocation effect; SA property added 0.09 percentage points via selection.",
-   "Commodities detracted 0.12 percentage points through a negative allocation effect; Offshore equity detracted 0.02 percentage points through a negative selection effect."
+   "In November 2026 SA bonds added +0.15 percentage points (allocation +0.03, selection +0.13), SA equity added +0.08 percentage points (allocation -0.04, selection +0.13) and SA property added +0.09 percentage points through selection.",
+   "Commodities detracted -0.12 percentage points via allocation and offshore equity detracted -0.02 percentage points despite a +0.01 allocation effect, due to a -0.02 selection effect."
   ],
   "risk_and_compliance": [
-   "Tracking error (1 year annualised) is 3.25% and maximum drawdown (1 year) is -7.04%; all Regulation 28 and mandate limits are within limits (PASS)."
+   "The 1\u2011year annualised tracking error was 3.25% and the maximum drawdown over the same period was -7.04%; all Regulation\u202f28 and mandate limits remain within their thresholds."
   ]
  },
  "removed": [],

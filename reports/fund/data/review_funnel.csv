@@ -1,7 +1,7 @@
 stage,checked,what,for_review
-Prices,5445,price-days cleaned and checked,1
+Prices,5456,price-days cleaned and checked,1
 Calculations,20,reconciliation and data-quality controls,0
-Compliance,4455,rule-days checked,1
+Compliance,4464,rule-days checked,2
 Attribution,144,linked effects computed under 3 methods,1
-Flows,495,"fund-value days, flows and months checked",4
+Flows,496,"fund-value days, flows and months checked",4
 Commentary,6,AI sentences checked against the data,0
