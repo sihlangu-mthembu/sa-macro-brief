@@ -1,35 +1,30 @@
-# SA Macro & Markets Brief: Friday 25 December 2026
+# SA Macro & Markets Brief: Monday 28 December 2026
 
-**Rand strengthens as US dollar eases, while metal prices lift miner sentiment**
+**Rand weaker as US attacks on Cuba push USD/ZAR up**
 
 ### What moved
-- USD/ZAR fell 0.3% on the day, making the rand stronger 0.3% on the day
-- Top 40 rose 1.5% on the day, driven by miner exposure
-- Gold rose 0.8% on the day, supporting mining equities
-- Brent rose 0.2% on the day, hinting at higher fuel costs
+- USD/ZAR rose 0.5% on the day, making the rand weaker 0.5%.
+- JSE Top 40 slipped 1.2% on the day, reflecting miner exposure.
+- Brent fell 2.6% on the day, tightening fuel cost outlook.
+- Gold fell 1.1% on the day, reducing metal price support.
 
 ### So what for business
-- Importers benefit from a stronger rand reducing dollar‐denominated input costs
-- Exporters face slightly lower foreign‐currency earnings as the rand gains
-- Miners gain from higher gold and Brent prices, offsetting modest rand strength
-- Deal teams see lower financing costs as the rand’s short‐term rally eases debt service
-
-### Watch
-- Eskom tariff hikes could raise operating costs for energy‐intensive firms
+- Miners see mixed signals: weaker rand helps revenue while falling gold pressures valuations.
+- Deal teams should factor currency risk into M&A pricing and financing structures.
 
 ### Markets
 | Indicator | Latest | As of | 1D | 1W | 1M | YTD | 1Y |
 |---|---:|---|---:|---:|---:|---:|---:|
-| USD/ZAR (up = weaker rand) | 17.7337 R per $ | 25 Dec | -0.3% | +0.4% | +1.1% | +6.9% | +6.4% |
-| EUR/ZAR | 18.9680 R per € | 25 Dec | -0.1% | +0.1% | -1.3% | -2.7% | -3.6% |
-| GBP/ZAR | 22.6671 R per £ | 25 Dec | -0.1% | +0.3% | -1.4% | +1.5% | +0.6% |
-| JSE Top 40 (Satrix 40 ETF) | R104.63 (10,463c) | 24 Dec | +1.5% | +4.7% | +5.4% | -3.5% | -5.2% |
+| USD/ZAR (up = weaker rand) | 17.8641 R per $ | 28 Dec | +0.5% | +0.6% | +2.0% | +7.7% | +7.4% |
+| EUR/ZAR | 19.0715 R per € | 28 Dec | +0.5% | +0.7% | -0.7% | -2.1% | -2.6% |
+| GBP/ZAR | 22.8320 R per £ | 28 Dec | +0.7% | +0.7% | -0.6% | +2.2% | +1.7% |
+| JSE Top 40 (Satrix 40 ETF) | R103.33 (10,333c) | 28 Dec | -1.2% | +1.4% | +2.0% | -4.7% | -6.4% |
 | S&P 500 | 7,431 points | 24 Dec | +0.7% | +3.3% | +3.2% | +8.6% | +7.2% |
 | Emerging markets (MSCI EM ETF) | 57.11 $ | 24 Dec | +0.3% | -0.7% | +0.7% | +4.4% | +4.9% |
-| Gold | 3,647 $/oz | 24 Dec | +0.8% | -2.4% | +2.4% | -16.0% | -19.0% |
-| Platinum | 1,379 $/oz | 24 Dec | +2.6% | +4.5% | +9.5% | -32.2% | -38.5% |
-| Brent crude | 90.80 $/bbl | 24 Dec | +0.2% | +1.3% | -0.7% | +49.2% | +45.9% |
-| Copper | 5.45 $/lb | 24 Dec | +0.8% | +0.8% | +1.7% | -3.1% | -0.8% |
+| Gold | 3,608 $/oz | 28 Dec | -1.1% | -0.8% | -0.9% | -16.9% | -20.8% |
+| Platinum | 1,367 $/oz | 28 Dec | -0.8% | +3.9% | +4.1% | -32.8% | -44.6% |
+| Brent crude | 88.40 $/bbl | 28 Dec | -2.6% | -2.4% | -7.4% | +45.3% | +45.8% |
+| Copper | 5.49 $/lb | 28 Dec | +0.6% | +1.3% | -0.5% | -2.5% | -4.8% |
 | US 10-year Treasury yield | 5.03 % | 24 Dec | +0.00 pp | +0.06 pp | +0.12 pp | +0.86 pp | +0.89 pp |
 
 ### SARB indicators
@@ -37,34 +32,37 @@
 |---|---:|---|
 | CPI | 5.4 | 2026-11-30 |
 | PPI | 7.9304 | 2026-11-30 |
-| SARB Policy Rate | 7.25 | 2026-12-24 |
-| Prime lending rate | 10.75 | 2026-12-24 |
-| 8.00% 2030 (R2030) (closing yields) | 7.84 | 2026-12-23 |
-| 6.25% 2036 (R209) (closing yields) | 8.625 | 2026-12-23 |
-| Sabor | 7.085 | 2026-12-23 |
-| Zaronia | 7.109 | 2026-12-23 |
-| Rand per US Dollar | 17.7528 | 2026-12-24 |
-| Rand per British Pound | 22.6588 | 2026-12-24 |
-| Rand per Euro | 18.9556 | 2026-12-24 |
-| Rand per Japanese Yen | 0.1096 | 2026-12-24 |
-| Nominal effective exchange rate | 95.0968 | 2026-12-24 |
+| SARB Policy Rate | 7.25 | 2026-12-28 |
+| Prime lending rate | 10.75 | 2026-12-28 |
+| 8.00% 2030 (R2030) (closing yields) | 7.835 | 2026-12-24 |
+| 6.25% 2036 (R209) (closing yields) | 8.605 | 2026-12-24 |
+| Sabor | 7.107 | 2026-12-24 |
+| Zaronia | 7.115 | 2026-12-24 |
+| Rand per US Dollar | 17.897 | 2026-12-28 |
+| Rand per British Pound | 22.8294 | 2026-12-28 |
+| Rand per Euro | 19.1095 | 2026-12-28 |
+| Rand per Japanese Yen | 0.1099 | 2026-12-28 |
+| Nominal effective exchange rate | 94.419 | 2026-12-28 |
 
 ### Headlines
-- [NERSA Approves 8.83% Eskom and 8.84% Municipal Electricity Tariff Increases for 202728](https://news.google.com/rss/articles/CBMivgFBVV95cUxObEk2SlJyX1hmbnZIclRVRmZ4WFBiMV80Z3RZTnpITDRhcThBQ2NuQ2VVZjRFejBmdHFHSkRXX3hiLThDMklCeVZiQWg2NW90Ym9ZMERZTnRONnR6by1XZy1GSlNnNDdYR1BETU1NMlBkX1h5UHZwWGtpQWVhdE50TjBqNUVJZUVBNFY1ajVXajZTQ1dUSmV5S25uWDdCMWZadzQyYzlYOUt6UXgxY21RbkZoaExndmxqSThFSnJR?oc=5) (SolarQuarter)
-- [Eskom tariff hikes: South African households and businesses face another cost-of-living blow](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5) (IOL)
-- [Eskom reports 6-year high in power generation as South Africa heads into festive season](https://news.google.com/rss/articles/CBMixAFBVV95cUxPT3pKQlJPUXYtLVdNd2dhcjU3WEhJZzZiZ3h1bHl3TVhlRHEtSDRHUHNpZy1tdTFyb3kyRk00TWZ0Q0dPR3c2VWJzTTNxaXhTRFY4U1pCMnItWm9XcDhJdDk5U2hXR2FPNnkwaG40NXhmTFV6YTR5UFlsdURyakNuTzRreF9YV0lmemx0UkxkaXZ6aVRYeWk0TkZ3clhqSy1vY3FTT29XeXF4elFEa3ZOdThCSGxCMW9pR2gwc09QRkM0Nmp1?oc=5) (Bona Magazine)
-- [Bad news for petrol prices in South Africa in January](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkVrWDZWQVo5RmZ2MHJ2bXNqN25XRnhJV2d3TEozS2hiUGtlMGlOdlUxcFVYUGowQ3Q3bDQyQTNqQ3dHR2F2Y1VjUGoxTkxHWVU0Sk5GQ1p5dVVmbnJVR2ZtbjB1c3BVWWNsMFdreFVyX2N6a0xKcDBKUncteG5nZXNURDNGcHlRRWVFMjZfTlcwUDhUSVRSMWJUVGRsTTBZQlE?oc=5) (BusinessTech)
-- [Major financial boost: FIFA to channel over 450 million rand into South African football](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0hNTFZUbnFNQnFjbVJRRmxzOXlyeVZ2OFg5YkJpZmtlMkczX3Q1WkhER0Rra3lMU21BS04wX3RHWGVvajJ5R3ZiOTNWQ0tzWlBuSUFGd0p5ZXBwX2pNdDQ5VlA0MnlpLWpoaUZQZ2M5WFFjNDBEc0xDTnNYQ0cyNl9pU3h6MXdrekhKTkFDeTRxN2JnaGRONDBPa0JvajBjM2dSWkQ3UlRLTEE5WGxZLW4tUnVYQlhS?oc=5) (Dailysports)
-- [Januworry fuel prices: Big diesel cut on the cards but petrol faces uncertain outlook](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHNuNkdGLWo4eXppZDFaN3RkZ3pUaHVjX2stUDF1VFA0aThTV0pMUFBlcDZoX1F1VGZ6dFlLUEd0Z2E4MHduMVBpMjloVUdnem53enhxZk44dTlHcXlNaUZuakp0ZE0zM2E5amdScTFJYk9lNzkxV1pQMGpHYnVvWHpVX2VTNHQ2U2p2TUdFa3NSZ0hDQXZwdGhfVEpERzJNSUxQQkplYi10UGFMeDBGOUNCa2Q5VTQwN29panBNZDNOSVBRN0V5dVVhaw?oc=5) (IOL)
-- [South Africa's October trade figures show mixed signals for business activity](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUVJKa1lSX2taTnQxenEtZ2VLZWl4TUhiNWU3OWtjemZpc0JxWGl4RzU0Sjd1VjFiTlFucjJJZGJSTUZzdTRVNkNDUGdPX0wxYVhXT2FNSjk5NWRLVndVel9xTUc3SVhTbVlWUk16STg1akoxYlZXanZranJ4LTFmWmlRMlVOTlJjLXp0SEt1MUVpcEh4Ynh1ek5PVmlMX0FaZFlGT2Y5TzBVeWRoY1luOWUwbzNvOEd6Y2c5MUROeGtIc1pCYWdLdHNn?oc=5) (IOL)
-- [Eskom reports stronger power supply during 2026 festive season](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbzFuSWxkaVNMU3ZzQzhZRE9qN09BRk4xMl95OU80UHVhek5QR0gzZnl5RUdqd2FNTDZlT09TRlR5YTJSVGluTGhEa3E1bVdjSzFpcW9YSEVOT2gxeFRKSVdKd25sbE51YVpmU3loY3VpMXJmX3llajVYc2xRdnBQZXRqOWhjOGhzTFp6NjhFYXljYXB0bnd6eWxERklTd25hMFRiTm1lV2hWbTc3NmN1SUd0ZFBOTDZXVkd6WjhxaVNzREs3WUZTUmpCUGJvWlRtaUl3ZWpyQ0FfeWhm?oc=5) (The Citizen)
-- [Two months left for DCS takeover of Limpopo maximum-security prison in 2027](https://news.google.com/rss/articles/CBMiywFBVV95cUxQemtfaGtXSDhmRWhJZkJWWUZqLVdFRFo2NS05QmdsSlVKQnE4ZHBDcTVwLVhsenR4aUY4YzZBMGRJQ3R0T3JGTnJITFhISkVhVGVxUnBndW5KTW10anNUSVpPaXZCNW9pM19JV0ZkQ2dVdnJheEVCcVB4ZUdWMEtxLTRjQW10ZEVWRWJ4eDQ0a09OQURYRVAxR3RsU0xLRkhocGNGaEpzcDBaaEFQeVhObVQ2bkNISG9PanVHc3BwaFBiMUM5bHU3TlR4UQ?oc=5) (IOL)
-- [Eskom Receives R1.4 Billion Battery Storage Financing: What It Means for South Africa’s Power Grid](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMS1pUVExd21xM3pKSHJjQVc3anFpeWdSUjczVXk4UzVya0JoN1M1T0NuWmExRkpYUFFJQ3Nvb2tmX001QmpURERzbHBzSmpzcXdUby1WX3doVjR3RDZNWXpoMzJHTlVQVmx1MWlOYkZBampwRUo5aXVGSlBqQV9MV3EzYU5nQmJYMWVRbXMtSFFCaFM3TUM2Y3ZSVzhRSEE?oc=5) (The Voice of Africa)
+- [Rand hits year low as US strikes on Cuba rattle global markets](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzF0Y0tNNHpYTVVMZXJqTzh1RnozS0tjcjI5dXBvN1JZUXh2UUJ0WHVJWUFyM055d01fZ2VzODJlcHpSQzRMdlZxRXhVd1JTX1hIQ2VHbVZqcHU5OEVESFNOWktNRXd4ajY3cW1LcHlVeV8yS1A5eTFoR1hXbnhCckxoY1JkZ3hZVFpjeVpHdHZQSFo0Q3BVaWptTFlHTlE?oc=5) (thenational.co.za)
+- [Petrol ends 2026 nearly R6/l higher: January 2027 fuel forecast | Consumer](https://news.google.com/rss/articles/CBMidkFVX3lxTE1QU3RFd2pybVB3SjlzRE9BdVV3MjVHSEJIeUtHWG8xcWVuVjhfQWNYalpTZUVHYW9HVi15bUhCY0tfX1lUSVJUME1lMGFNUVlETEs3eFA2YmYzNEQ2SzRtd2JPWVNub2NSdUwzQlA0QXBDMHFtMlE?oc=5) (NOWinSA)
+- [Rand approaches R18 to the dollar as 2026 draws to a close](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNazZhV0dtclNPRlJVako1ekJkQ3hlZWhRZzRFWWxnOGZXcDdoTkNhOU9IZTdXbWFoOEVZaml0UWdENnVJY0pyRWFaZjhONHdKLV82VnZLVExGa2I0Vkpwa3ROcGR1TW42eEtoZm1KXzBVa2NkSnYwVENxOThRcW9ZSkpvMGdlUlM4TmRR?oc=5) (Townpress Newspaper)
+- [World's largest economy faces $562 million deficit with East African nation despite stripping its trade preferences as Trump's South Africa AGOA cutoff nears](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYXRMYUNPb2lUY2ZOYmd0WG1QanNjRGJYaFlnYnVEelRUVEhHR0trOWxjVG9yV2hIZ3lvMkNodHA1Tnlaa181U2NCamhIVXhKNnoweVBpYlR0cE51RmJzMExpTkR2aXk2aVM0OVVOMWNKYnFoSmo1Tk5YQ3c4Q09xM3FKeHVDc2RjMDA4RkttODB4NG1uNDFiNXZIOFIxeGhQRDFFdW1JMWgxcXIyY1R6Wmk5X3NWN2xyZ1d5UGVnX2VoMFRfN3dybUFxaklUNGtkSVhsTmRvMA?oc=5) (Business Insider Africa)
+- [Master of the High Court arrested in multi-million-rand Mzabane Makhoba trust fund case](https://news.google.com/rss/articles/CBMiywFBVV95cUxOeUxaUDFKbEFHTjlDcjIybjhvQnFSQnFWVjNFTzR5R1djdzhQY1JDcjZyREFCeHFUSmtHQ3h0RG5kdDdXOVdUWld3MW9JSnZrY0lLZTNMdXFKakltVmVkUzlZblR1ZzhuWFlhREN4X01KWTQ3V3E4Rk56TmpxWDBvcDhMRDdjSFVwcGZEWW5zVWtaU0UxTnd4ZG5QdWhNOXhlZVV2TXpSVndmVXFuTHJKVlBNZ1ZaOXc5T2dFOVBFUTFZOW1fS05JZGxhbw?oc=5) (IOL)
+- ["Big deal": US envoy dismisses South Africa's Africa ranking](https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2d0bG44X1ZrdGFnSFotY3Q4SHVHaEpnZkxTRGVNUzVsd0oyeXpLZ2YzbmRqR2ZKamtnYTUxaUs3eVMyTDRnakZlZmpwU1BqZmpRRjNuWlcwWlVxLTlDekQ3dWVUSi1SaVEtcy15aEdoLXRkNF9MM3dWZl9mZWg5dEdIb0dLd2szUDNWQkJWX0hsUWpaNUE1TVpLdnVXR19Vbmg5VkVuVjBPa25JVW40dQ?oc=5) (Briefly News)
+- [The multi-billion-rand South African company no one wanted to buy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHRBTVk1ZkVFX2ZFR3ZTRmJUR1dHOEk3bVJxWl9nRHN5bVVNOW1YR3lfMHFtNHQwUEExYm5HTDA4LXVrT1FTT0ZOTW1CcnllSTl1SDdZNXZ5ZWxEbGFHU1ZDN2c2VjFvMVNzdXZNREI1dXFZUTdmSVg3bGZkT3gyazk2V08xVUlmVVI4cUFnWHZlR2FHZ1Vud3JkWE90QzZvLVF5TjVhemw3QQ?oc=5) (Daily Investor)
+- [Rand takes a hit as the United States launches attacks on Cuba](https://news.google.com/rss/articles/CBMirwFBVV95cUxPNl9mbDBTeTlrTkNkenR4UTkyTDlQZXB4Rmtwd09Lb3JBc2ZYOHBBeHd4RTRnZUJKXzVnRFI5cVE3ZFVMaFMwX0ZjYURlanZfZGkyZFpOaFBuaGZNSXdPV1U1amowc1JPY0pYVmJKWDRsQVRuOGNxRVZxNFVXcHRtVTdBNzYyMF9NNFBYWTZkTnpKXzZrTnhnaEV1ZVpLNGdDNUJscHUzVnBVeU9IUmNr?oc=5) (BusinessTech)
+- [Watch – After years of load shedding, Eskom has spare power for data centres](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQU04M0pZOHp5ZWYzTlJxVTdCbjBvaW5mdHI2dHVlTXVweXJkNC1GeFpOaTBvS2xkcUJ1Zk54M2pZN1lYWFk3NkhxWXIwUWtUc1hwd3pxUGctS19PTi1WVTd2NDA5NmdGaG4teGU2Tk1wR0lDWUdENGlWXzBHZm5qM29sdXJMRGZMVDAtRlg0dENrZ3dFOTFYVDBQa2RldUQ3Y2NreGNrb2F1RDJlUnE0Sjg4U210WFU2WGVHVzlLMFQ?oc=5) (Daily Maverick)
+- [Rand takes a hit to reach worst 2026 level after US attack on Cuba](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYVJfcHU5ZDRlX2tuNzNJdlF1ZEl2bG1fV3c4MkxuMUFHYzkwWU5CemZOb1BMR0VQTm5RY2QyMGRoSDBCdFZPblRXSExXN3Bna3lnenpEWTdKaXNhUTVObjBaWWVyWlQxOWRUdzdSLUdaZ3dHSlJHaDVSaC11Rmh0bTdZcXc4U2ZDNmdFUWZJdncwcGViRkduV2hYYUVURjBBRWduaG14MzVib3pYWDBJc1pxTWUtLW8?oc=5) (News24)
 
-_AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; 1 line(s) dropped; canaries 5/5 caught. Not investment advice._
+_AI analyst (openai/gpt-oss-120b via Groq) writing with tags: every number filled by code; 4 line(s) dropped; canaries 5/5 caught. Not investment advice._
 
 <details><summary>Lines removed by the fact-check</summary>
 
-- ~~Potential diesel price pressure from higher Brent {{brent.1d}}~~ ({{brent.1d}}: the sentence must say the period (on the day))
+- ~~Importers face higher dollar costs as the rand weakens {{rand.1d}}.~~ ({{rand.1d}}: the sentence must say the period (on the day))
+- ~~Exporters benefit from a weaker rand {{rand.1d}} but face volatile commodity prices.~~ ({{rand.1d}}: the sentence must say the period (on the day))
+- ~~Brent trend after US‑Cuba tensions – watch Brent {{brent.1d}} (headlines 0,7).~~ (a number was typed instead of using a tag; {{brent.1d}}: the sentence must say the period (on the day); {{brent.1d}} needs its own direction word (e.g. rose/fell): a figure without a direction can't be read)
+- ~~S&P 500 movement – watch S&P 500 {{sp500.1d}} (headline 12).~~ (a number was typed instead of using a tag; {{sp500.1d}}: the sentence must say the period (on the day); {{sp500.1d}} needs its own direction word (e.g. rose/fell): a figure without a direction can't be read)
 
 </details>
