@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-benchmark,STX40,Satrix 40,SA equity,0.45,0.44388583736971504
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.050035914141143036
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.23863815791149895
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04872013985487632
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.21871995072276657
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.04989691216222076
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09689812234504044
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.1491003539452016
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.048720583774922145
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.1616539801907548
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.2782215432696253
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.029623510512136852
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.13717363738364707
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.048711356416451
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.04980944468699324
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09865343511062524
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.02960473304070135
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.14982230706980343
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14009125566028596
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.27209565936990937
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16185833891615348
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04895598006645987
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.049108846079068215
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04900675464745042
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.05000762662443944
+benchmark,STX40,Satrix 40,SA equity,0.45,0.4488774619377218
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.23214087089670538
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.21996728589368297
