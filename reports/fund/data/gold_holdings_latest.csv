@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.04980944468699324
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09865343511062524
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.02960473304070135
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.14982230706980343
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14009125566028596
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.27209565936990937
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16185833891615348
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04895598006645987
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.049108846079068215
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04900675464745042
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.05000762662443944
-benchmark,STX40,Satrix 40,SA equity,0.45,0.4488774619377218
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.23214087089670538
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.21996728589368297
+benchmark,STX40,Satrix 40,SA equity,0.45,0.4472140535503681
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22010452692254143
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04904610710841309
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.05038752979288432
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.2332477826257931
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.1502397972591304
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.2744102926645188
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16078373844853183
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.02946160815011613
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.0491011855168965
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09885247441880912
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.13801975207864767
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.05003823897180044
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04909291249154911
