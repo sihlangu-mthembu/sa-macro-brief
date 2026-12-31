@@ -1,15 +1,15 @@
 side,instrument_id,name,asset_class,target_weight,weight
-benchmark,STX40,Satrix 40,SA equity,0.45,0.4472140535503681
-benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.22010452692254143
-benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04904610710841309
-benchmark,STXPRO,Satrix Property,SA property,0.05,0.05038752979288432
-benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.2332477826257931
-portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.1502397972591304
-portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.2744102926645188
-portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16078373844853183
-portfolio,GLD,NewGold (gold),Commodities,0.03,0.02946160815011613
-portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.0491011855168965
-portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09885247441880912
-portfolio,STXRES,Satrix Resources,SA equity,0.14,0.13801975207864767
-portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.05003823897180044
-portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04909291249154911
+benchmark,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04929234851857691
+benchmark,STXWDM,Satrix MSCI World (rand),Offshore equity,0.23,0.2325735535854161
+benchmark,STXPRO,Satrix Property,SA property,0.05,0.049965702105685204
+benchmark,STXGOV,Satrix SA Government Bond,SA bonds,0.22,0.2195706326532432
+benchmark,STX40,Satrix 40,SA equity,0.45,0.44859776313707855
+portfolio,STX500,Satrix S&P 500 (rand),Offshore equity,0.27,0.27300472333142206
+portfolio,GLD,NewGold (gold),Commodities,0.03,0.029957249463790716
+portfolio,STXRES,Satrix Resources,SA equity,0.14,0.14035824811559722
+portfolio,CASH,Cash (accrues at the SARB repo rate),Cash,0.05,0.04921684180290467
+portfolio,STXILB,Satrix Inflation-Linked Bond,SA bonds,0.05,0.04894455844918045
+portfolio,CSPROP,CoreShares SA Property,SA property,0.05,0.049966742102296006
+portfolio,STXFIN,Satrix Financials,SA equity,0.1,0.09804117766247486
+portfolio,STXIND,Satrix Industrials,SA equity,0.16,0.16103253321535602
+portfolio,STXGOV,Satrix SA Government Bond,SA bonds,0.15,0.14947792585697797
